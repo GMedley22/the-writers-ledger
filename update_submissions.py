@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/2.1'
+AGENT='WritersLedgerPersonalMonitor/2.2'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -129,6 +129,8 @@ def extract(text):
         if 0<a<=b<=1000000: out.update(minWords=a,maxWords=b)
     m=unique(r'\b(?:pay(?:s|ment)?\s*(?:is|of|:)?\s*)(?:\$\s*\d+(?:\.\d+)?|\d+(?:\.\d+)?\s*(?:cents|¢))\s*(?:per word|/word)')
     if m and not re.search(r'\b(?:unpaid|no payment|non-paying|prize|winner)\b',text,re.I): out.update(payment=m.group(0),paid=True)
+    flat=unique(r'\b(?:pay(?:s|ment)?\s*(?:is|of|:)?\s*)?\$\s*\d+(?:\.\d+)?\s*(?:USD\s*)?per\s+(?:accepted\s+)?(?:story|piece|manuscript)\b')
+    if flat and not m and not re.search(r'\b(?:prize|winner|unpaid|non-paying|reprints)\b',text,re.I): out.update(payment=flat.group(0),paid=True)
     if re.search(r'\b(?:no submission fees?|no reading fees?|no entry fees?)\b',text,re.I) and not re.search(r'\b(?:submission|reading|entry) fee\s*(?:of|is|:)?\s*\$',text,re.I): out['fee']=0
     for key,term in [('reprints','reprints'),('simultaneous','simultaneous submissions')]:
         yes=re.search(r'\b'+term+r'\s+(?:are\s+)?(?:accepted|allowed|welcome)\b',text,re.I)
@@ -153,11 +155,11 @@ def anthology_genres(title):
 
 def enrich_anthologies(existing):
     # Limit additional requests per run. Older leads are retained for favorites/history.
-    candidates=[r for r in existing.values() if r.get('kind')=='lead' and r.get('published') and 0 <= (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(r['published'])).days <=30 and anthology_title(r['name'])]
+    candidates=[r for r in existing.values() if r.get('kind')=='lead' and r.get('published') and 0 <= (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(r['published'])).days <=30 and (anthology_title(r['name']) or (re.search(r'\b(?:call for submissions|open call|submission call|novella|novel|drabble|flash fiction)\b',r['name'],re.I) and not re.search(r'\b(?:roundup|round-up|weekly|monthly|\d+\s+(?:calls|markets|publishers))\b',r['name'],re.I)))]
     seen={}
     for r in sorted(candidates,key=lambda x:x['published'],reverse=True):
         r['genres']=anthology_genres(r['name'])
-        r['publicationType']='Anthology announcement'
+        r['publicationType']='Anthology announcement' if anthology_title(r['name']) else 'Submission announcement'
         # Only merge identical normalized titles, not merely similar themes.
         key=re.sub(r'[^a-z0-9]+',' ',r['name'].lower()).strip()
         if key in seen and r['url']==seen[key]['url']:
@@ -176,6 +178,44 @@ def enrich_anthologies(existing):
         except Exception as e:
             r['sourceHealth']='unavailable'; print('Anthology unavailable:',r['name'],str(e))
 
+
+DIRECTORY='https://duotrope.com/duosuma/submit/opportunities/fiction'
+class Links(HTMLParser):
+    def __init__(self): super().__init__(convert_charrefs=True); self.links=[]; self.href=None; self.words=[]
+    def handle_starttag(self,tag,attrs):
+        if tag=='a': self.href=dict(attrs).get('href'); self.words=[]
+    def handle_data(self,data):
+        if self.href: self.words.append(data)
+    def handle_endtag(self,tag):
+        if tag=='a' and self.href:
+            self.links.append((self.href,' '.join(' '.join(self.words).split()))); self.href=None
+
+def discover_portals(existing):
+    try:
+        parser=Links(); parser.feed(permitted_get(DIRECTORY)); count=0; seen=set()
+        for href,title in parser.links:
+            url=urllib.parse.urljoin(DIRECTORY,href)
+            u=urllib.parse.urlsplit(url)
+            # Only individual Duosuma project submission links, not navigation or profiles.
+            if u.scheme!='https' or u.netloc not in ('duotrope.com','www.duotrope.com'): continue
+            if not re.search(r'/duosuma/(?:submit|project)/[^/]+',u.path,re.I): continue
+            if re.search(r'/duosuma/submit/(?:opportunities|calendar|login|register|help|about)(?:/|$)',u.path,re.I): continue
+            if not re.search(r'\d',u.path) or len(title)<3 or len(title)>180: continue
+            if title.lower() in ('submit','submit now','learn more','read more','details'): continue
+            url=urllib.parse.urlunsplit((u.scheme,u.netloc,u.path,u.query,''))
+            if url in seen: continue
+            seen.add(url); ident='portal-'+hashlib.sha256(url.encode()).hexdigest()[:20]
+            row=existing.setdefault(ident,dict(id=ident,name=title,url=url,genres=anthology_genres(title),kind='portalLead',added=TODAY,creationDateV21=True,firstSeenUnknown=False))
+            row.update(status='review',source='Duosuma public fiction directory',submissionUrl=url,checked=TODAY,sourceHealth='reachable',evidence='Listed in fiction submission directory; individual call and eligibility not independently verified',lastListed=TODAY)
+            count+=1
+            if count>=180: break
+        print('Directory candidate links:',count)
+    except Exception as e: print('Directory unavailable:',str(e))
+    for row in existing.values():
+        if row.get('kind')=='portalLead' and row.get('lastListed')!=TODAY:
+            row.update(status='review',sourceHealth='unknown',evidence='Not refreshed in directory today; availability unknown')
+
+
 def main():
     rows=json.loads(P.read_text())
     # One-time migration: legacy market creation dates were unreliable.
@@ -193,7 +233,9 @@ def main():
         existing[ident]['creationDateV21']=True
     discover(existing)
     enrich_anthologies(existing)
+    discover_portals(existing)
     for r in existing.values():
+        if r.get('kind')=='portalLead': continue
         if r.get('kind')=='lead':
             r['status']='closed' if r.get('duplicateOf') or (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(r['published'])).days>30 else 'review'
             continue

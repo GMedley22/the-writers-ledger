@@ -68,8 +68,8 @@
       "Science fiction",
       "Fantasy"
     ],
-    "minWords": null,
-    "maxWords": null,
+    "minWords": 1000,
+    "maxWords": 22000,
     "paid": null,
     "payment": null,
     "fee": null,
@@ -77,7 +77,12 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-asimov-s",
@@ -96,7 +101,9 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-analog",
@@ -105,8 +112,8 @@
     "genres": [
       "Science fiction"
     ],
-    "minWords": null,
-    "maxWords": null,
+    "minWords": 40000,
+    "maxWords": 80000,
     "paid": null,
     "payment": null,
     "fee": null,
@@ -114,7 +121,14 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "simultaneous": "No",
+    "extractedKeys": [
+      "minWords",
+      "maxWords",
+      "simultaneous"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-alfred-hitchcock-s-mystery-magazine",
@@ -134,7 +148,9 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-ellery-queen-s-mystery-magazine",
@@ -145,8 +161,8 @@
       "Crime",
       "Suspense"
     ],
-    "minWords": null,
-    "maxWords": null,
+    "minWords": 2500,
+    "maxWords": 8000,
     "paid": null,
     "payment": null,
     "fee": null,
@@ -154,7 +170,12 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-beneath-ceaseless-skies",
@@ -173,7 +194,9 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-nightmare",
@@ -212,7 +235,9 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-flash-fiction-online",
@@ -239,8 +264,8 @@
     "genres": [
       "All genres"
     ],
-    "minWords": null,
-    "maxWords": null,
+    "minWords": 401,
+    "maxWords": 1000,
     "paid": null,
     "payment": null,
     "fee": null,
@@ -248,7 +273,12 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-craft",
@@ -257,8 +287,8 @@
     "genres": [
       "Literary fiction"
     ],
-    "minWords": null,
-    "maxWords": null,
+    "minWords": 1500,
+    "maxWords": 2500,
     "paid": null,
     "payment": null,
     "fee": null,
@@ -266,7 +296,12 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-strange-horizons",
@@ -286,7 +321,14 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "reprints": "No",
+    "simultaneous": "No",
+    "extractedKeys": [
+      "reprints",
+      "simultaneous"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-clockhouse",
@@ -295,8 +337,8 @@
     "genres": [
       "Literary fiction"
     ],
-    "minWords": null,
-    "maxWords": null,
+    "minWords": 751,
+    "maxWords": 3500,
     "paid": null,
     "payment": null,
     "fee": null,
@@ -304,7 +346,14 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "simultaneous": "Yes",
+    "extractedKeys": [
+      "minWords",
+      "maxWords",
+      "simultaneous"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-baffling",
@@ -324,7 +373,9 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-abyss-apex",
@@ -343,7 +394,12 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "simultaneous": "No",
+    "extractedKeys": [
+      "simultaneous"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "lead-98e2515303ccfbeab376",

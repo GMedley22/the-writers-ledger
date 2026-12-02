@@ -515,7 +515,13 @@
     "added": "2026-12-02",
     "source": "Horror Tree",
     "published": "2026-11-30",
-    "kind": "lead"
+    "kind": "lead",
+    "publicationType": "Anthology announcement",
+    "anthologyChecked": "2026-12-02",
+    "announcementHints": {
+      "simultaneous": "No"
+    },
+    "sourceHealth": "reachable"
   },
   {
     "id": "lead-70ffc6ab19b3eec1a2ff",
@@ -555,7 +561,14 @@
     "added": "2026-12-02",
     "source": "Horror Tree",
     "published": "2026-11-27",
-    "kind": "lead"
+    "kind": "lead",
+    "publicationType": "Anthology announcement",
+    "anthologyChecked": "2026-12-02",
+    "announcementHints": {
+      "reprints": "Yes",
+      "deadline": "2027-05-31"
+    },
+    "sourceHealth": "reachable"
   },
   {
     "id": "lead-17df5363eceddf6c0b08",
@@ -575,7 +588,14 @@
     "added": "2026-12-02",
     "source": "Horror Tree",
     "published": "2026-11-27",
-    "kind": "lead"
+    "kind": "lead",
+    "publicationType": "Anthology announcement",
+    "anthologyChecked": "2026-12-02",
+    "announcementHints": {
+      "reprints": "Yes",
+      "deadline": "2027-05-31"
+    },
+    "sourceHealth": "reachable"
   },
   {
     "id": "lead-04d7a7a220bccd32a25c",

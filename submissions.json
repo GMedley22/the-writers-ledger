@@ -16,9 +16,11 @@
     "payment": "$200 original fiction; reprints unpaid",
     "fee": 0,
     "deadline": null,
-    "verified": "2026-12-01",
-    "status": "open",
-    "url": "https://www.unchartedmag.com/submit/"
+    "verified": null,
+    "status": "review",
+    "url": "https://www.unchartedmag.com/submit/",
+    "checked": "2026-12-02",
+    "evidence": null
   },
   {
     "id": "phantom-flash-2026",
@@ -34,9 +36,11 @@
     "payment": "$0.05/word for winner",
     "fee": null,
     "deadline": "2026-12-15",
-    "verified": "2026-12-01",
-    "status": "open",
-    "url": "https://www.thephantompulse.com/submissions/"
+    "verified": null,
+    "status": "review",
+    "url": "https://www.thephantompulse.com/submissions/",
+    "checked": "2026-12-02",
+    "evidence": null
   },
   {
     "id": "uncharted-excerpt-2026",
@@ -50,8 +54,295 @@
     "payment": "$1,000 each for three winners",
     "fee": 20,
     "deadline": "2026-12-13",
-    "verified": "2026-12-01",
-    "status": "open",
-    "url": "https://www.unchartedmag.com/2026-uncharted-magazine-novel-excerpt-prize-judged-by-liz-shipton/"
+    "verified": null,
+    "status": "review",
+    "url": "https://www.unchartedmag.com/2026-uncharted-magazine-novel-excerpt-prize-judged-by-liz-shipton/",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-clarkesworld",
+    "name": "Clarkesworld",
+    "url": "https://clarkesworldmagazine.com/submissions/",
+    "genres": [
+      "Science fiction",
+      "Fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-asimov-s",
+    "name": "Asimov’s",
+    "url": "https://www.asimovs.com/contact-us/writers-guidelines/",
+    "genres": [
+      "Science fiction",
+      "Fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-analog",
+    "name": "Analog",
+    "url": "https://www.analogsf.com/contact-us/writers-guidelines/",
+    "genres": [
+      "Science fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-alfred-hitchcock-s-mystery-magazine",
+    "name": "Alfred Hitchcock’s Mystery Magazine",
+    "url": "https://www.alfredhitchcockmysterymagazine.com/contact-us/writers-guidelines/",
+    "genres": [
+      "Mystery",
+      "Crime",
+      "Thriller"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-ellery-queen-s-mystery-magazine",
+    "name": "Ellery Queen’s Mystery Magazine",
+    "url": "https://www.elleryqueenmysterymagazine.com/contact-us/writers-guidelines/",
+    "genres": [
+      "Mystery",
+      "Crime",
+      "Suspense"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-beneath-ceaseless-skies",
+    "name": "Beneath Ceaseless Skies",
+    "url": "https://www.beneath-ceaseless-skies.com/submissions/",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-nightmare",
+    "name": "Nightmare",
+    "url": "https://www.nightmare-magazine.com/submissions/",
+    "genres": [
+      "Horror",
+      "Dark fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-apex",
+    "name": "Apex",
+    "url": "https://apex-magazine.com/submission-guidelines/",
+    "genres": [
+      "Horror",
+      "Science fiction",
+      "Fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-flash-fiction-online",
+    "name": "Flash Fiction Online",
+    "url": "https://www.flashfictiononline.com/submission-guidelines/",
+    "genres": [
+      "All genres"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-fractured-lit",
+    "name": "Fractured Lit",
+    "url": "https://fracturedlit.com/submit/",
+    "genres": [
+      "All genres"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-craft",
+    "name": "CRAFT",
+    "url": "https://www.craftliterary.com/submit/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-strange-horizons",
+    "name": "Strange Horizons",
+    "url": "https://strangehorizons.com/submit/fiction-submission-guidelines/",
+    "genres": [
+      "Speculative fiction",
+      "Science fiction",
+      "Fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-clockhouse",
+    "name": "CLOCKHOUSE",
+    "url": "https://www.clockhouse.net/submit.html",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-baffling",
+    "name": "Baffling",
+    "url": "https://www.bafflingmag.com/submissions",
+    "genres": [
+      "Science fiction",
+      "Fantasy",
+      "Horror"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
+  },
+  {
+    "id": "market-abyss-apex",
+    "name": "Abyss & Apex",
+    "url": "https://www.abyssapexzine.com/submissions/",
+    "genres": [
+      "Science fiction",
+      "Fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "checked": "2026-12-02",
+    "evidence": null
   }
 ]

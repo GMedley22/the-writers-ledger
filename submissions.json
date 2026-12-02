@@ -1219,10 +1219,10 @@
     "status": "review",
     "added": null,
     "checked": "2026-12-02",
-    "sourceHealth": "reachable",
+    "sourceHealth": "unavailable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "evidence": "No explicit current fiction availability found",
+    "evidence": "The read operation timed out",
     "firstSeenUnknown": true,
     "creationDateV21": true
   },

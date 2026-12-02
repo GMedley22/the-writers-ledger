@@ -20,7 +20,9 @@
     "status": "review",
     "url": "https://www.unchartedmag.com/submit/",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "phantom-flash-2026",
@@ -40,7 +42,9 @@
     "status": "review",
     "url": "https://www.thephantompulse.com/submissions/",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "uncharted-excerpt-2026",
@@ -58,7 +62,9 @@
     "status": "review",
     "url": "https://www.unchartedmag.com/2026-uncharted-magazine-novel-excerpt-prize-judged-by-liz-shipton/",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-clarkesworld",
@@ -82,7 +88,9 @@
       "minWords",
       "maxWords"
     ],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-asimov-s",
@@ -103,7 +111,9 @@
     "checked": "2026-12-02",
     "evidence": null,
     "extractedKeys": [],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-analog",
@@ -128,7 +138,9 @@
       "maxWords",
       "simultaneous"
     ],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-alfred-hitchcock-s-mystery-magazine",
@@ -150,7 +162,9 @@
     "checked": "2026-12-02",
     "evidence": null,
     "extractedKeys": [],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-ellery-queen-s-mystery-magazine",
@@ -175,7 +189,9 @@
       "minWords",
       "maxWords"
     ],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-beneath-ceaseless-skies",
@@ -196,7 +212,9 @@
     "checked": "2026-12-02",
     "evidence": null,
     "extractedKeys": [],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-nightmare",
@@ -215,7 +233,9 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "added": "2026-12-02",
+    "sourceHealth": "unavailable"
   },
   {
     "id": "market-apex",
@@ -237,7 +257,9 @@
     "checked": "2026-12-02",
     "evidence": null,
     "extractedKeys": [],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-flash-fiction-online",
@@ -255,7 +277,9 @@
     "verified": null,
     "status": "review",
     "checked": "2026-12-02",
-    "evidence": null
+    "evidence": null,
+    "added": "2026-12-02",
+    "sourceHealth": "unavailable"
   },
   {
     "id": "market-fractured-lit",
@@ -278,7 +302,9 @@
       "minWords",
       "maxWords"
     ],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-craft",
@@ -301,7 +327,9 @@
       "minWords",
       "maxWords"
     ],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-strange-horizons",
@@ -328,7 +356,9 @@
       "reprints",
       "simultaneous"
     ],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-clockhouse",
@@ -353,7 +383,9 @@
       "maxWords",
       "simultaneous"
     ],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-baffling",
@@ -375,7 +407,9 @@
     "checked": "2026-12-02",
     "evidence": null,
     "extractedKeys": [],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "market-abyss-apex",
@@ -399,7 +433,9 @@
     "extractedKeys": [
       "simultaneous"
     ],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "added": "2026-12-02",
+    "sourceHealth": "reachable"
   },
   {
     "id": "lead-98e2515303ccfbeab376",
@@ -680,5 +716,823 @@
     "source": "Publishing ... and Other Forms of Insanity",
     "published": "2026-11-26",
     "kind": "lead"
+  },
+  {
+    "id": "market-the-dark",
+    "name": "The Dark",
+    "url": "https://www.thedarkmagazine.com/submission-guidelines/",
+    "genres": [
+      "Horror",
+      "Dark fantasy"
+    ],
+    "minWords": 2000,
+    "maxWords": 6000,
+    "paid": true,
+    "payment": "pay 5 cents/word",
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [
+      "minWords",
+      "maxWords",
+      "payment",
+      "paid"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-lightspeed",
+    "name": "Lightspeed",
+    "url": "https://www.lightspeedmagazine.com/submissions/",
+    "genres": [
+      "Science fiction",
+      "Fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "evidence": null,
+    "sourceHealth": "unavailable"
+  },
+  {
+    "id": "market-uncanny",
+    "name": "Uncanny",
+    "url": "https://www.uncannymagazine.com/submissions/",
+    "genres": [
+      "Science fiction",
+      "Fantasy"
+    ],
+    "minWords": 750,
+    "maxWords": 10000,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-escape-pod",
+    "name": "Escape Pod",
+    "url": "https://escapepod.org/guidelines/",
+    "genres": [
+      "Science fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-pseudopod",
+    "name": "PseudoPod",
+    "url": "https://pseudopod.org/submissions/",
+    "genres": [
+      "Horror"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-podcastle",
+    "name": "PodCastle",
+    "url": "https://podcastle.org/guidelines/",
+    "genres": [
+      "Fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": true,
+    "payment": "pay $0.08 per word",
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "reprints": "Yes",
+    "extractedKeys": [
+      "payment",
+      "paid",
+      "reprints"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-cast-of-wonders",
+    "name": "Cast of Wonders",
+    "url": "https://www.castofwonders.org/submissions/",
+    "genres": [
+      "Speculative fiction",
+      "Young adult"
+    ],
+    "minWords": 1500,
+    "maxWords": 6000,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-the-deadlands",
+    "name": "The Deadlands",
+    "url": "https://thedeadlands.com/submissions/",
+    "genres": [
+      "Horror",
+      "Speculative fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "evidence": null,
+    "sourceHealth": "unavailable"
+  },
+  {
+    "id": "market-solarpunk-magazine",
+    "name": "Solarpunk Magazine",
+    "url": "https://solarpunkmagazine.com/submissions/",
+    "genres": [
+      "Science fiction",
+      "Speculative fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-interzone",
+    "name": "Interzone",
+    "url": "https://interzone.press/submissions/",
+    "genres": [
+      "Science fiction",
+      "Fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-mystery-tribune",
+    "name": "Mystery Tribune",
+    "url": "https://mysterytribune.com/submissions/",
+    "genres": [
+      "Mystery",
+      "Crime",
+      "Thriller"
+    ],
+    "minWords": 3000,
+    "maxWords": 6000,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-shotgun-honey",
+    "name": "Shotgun Honey",
+    "url": "https://shotgunhoney.com/submissions/",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-tough",
+    "name": "Tough",
+    "url": "https://www.toughcrime.com/p/submissions.html",
+    "genres": [
+      "Crime",
+      "Mystery"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "evidence": null,
+    "sourceHealth": "unavailable"
+  },
+  {
+    "id": "market-the-threepenny-review",
+    "name": "The Threepenny Review",
+    "url": "https://www.threepennyreview.com/submissions/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": 1200,
+    "maxWords": 2500,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-one-story",
+    "name": "One Story",
+    "url": "https://one-story.com/write/submit-a-story/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-the-cincinnati-review",
+    "name": "The Cincinnati Review",
+    "url": "https://www.cincinnatireview.com/submit/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "evidence": null,
+    "sourceHealth": "unavailable"
+  },
+  {
+    "id": "market-the-kenyon-review",
+    "name": "The Kenyon Review",
+    "url": "https://kenyonreview.org/submit/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-the-paris-review",
+    "name": "The Paris Review",
+    "url": "https://www.theparisreview.org/about/submissions",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-agni",
+    "name": "AGNI",
+    "url": "https://agnionline.bu.edu/submit/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "simultaneous": "Yes",
+    "extractedKeys": [
+      "simultaneous"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-the-sun",
+    "name": "The Sun",
+    "url": "https://www.thesunmagazine.org/submit",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-smokelong-quarterly",
+    "name": "SmokeLong Quarterly",
+    "url": "https://www.smokelong.com/submissions/",
+    "genres": [
+      "Flash fiction",
+      "All genres"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "evidence": null,
+    "sourceHealth": "unavailable"
+  },
+  {
+    "id": "market-wigleaf",
+    "name": "Wigleaf",
+    "url": "https://wigleaf.com/submit.htm",
+    "genres": [
+      "Flash fiction",
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "evidence": null,
+    "sourceHealth": "unavailable"
+  },
+  {
+    "id": "market-the-masters-review",
+    "name": "The Masters Review",
+    "url": "https://mastersreview.com/submissions/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-a-public-space",
+    "name": "A Public Space",
+    "url": "https://apublicspace.org/submissions",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "evidence": null,
+    "sourceHealth": "unavailable"
+  },
+  {
+    "id": "market-electric-literature",
+    "name": "Electric Literature",
+    "url": "https://electricliterature.com/submissions/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": 1500,
+    "maxWords": 4000,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-the-fiction-desk",
+    "name": "The Fiction Desk",
+    "url": "https://www.thefictiondesk.com/submissions/",
+    "genres": [
+      "All genres"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-the-common",
+    "name": "The Common",
+    "url": "https://www.thecommononline.org/submit/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-fiction-international",
+    "name": "Fiction International",
+    "url": "https://fictioninternational.sdsu.edu/submit/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-black-warrior-review",
+    "name": "Black Warrior Review",
+    "url": "https://bwr.ua.edu/submit/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-new-england-review",
+    "name": "New England Review",
+    "url": "https://www.nereview.com/submissions/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "evidence": null,
+    "sourceHealth": "unavailable"
+  },
+  {
+    "id": "market-ploughshares",
+    "name": "Ploughshares",
+    "url": "https://pshares.org/submit/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-granta",
+    "name": "Granta",
+    "url": "https://granta.com/submissions/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "evidence": null,
+    "sourceHealth": "unavailable"
+  },
+  {
+    "id": "market-the-missouri-review",
+    "name": "The Missouri Review",
+    "url": "https://missourireview.com/submissions/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": 3000,
+    "maxWords": 5500,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-narrative",
+    "name": "Narrative",
+    "url": "https://www.narrativemagazine.com/submission-guidelines",
+    "genres": [
+      "All genres"
+    ],
+    "minWords": 2000,
+    "maxWords": 15000,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": null
+  },
+  {
+    "id": "market-the-georgia-review",
+    "name": "The Georgia Review",
+    "url": "https://thegeorgiareview.com/submissions/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "evidence": null,
+    "sourceHealth": "unavailable"
+  },
+  {
+    "id": "market-west-branch",
+    "name": "West Branch",
+    "url": "https://westbranch.blogs.bucknell.edu/submit/",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "checked": "2026-12-02",
+    "evidence": null,
+    "sourceHealth": "unavailable"
   }
 ]

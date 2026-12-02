@@ -21,9 +21,10 @@
     "url": "https://www.unchartedmag.com/submit/",
     "checked": "2026-12-02",
     "evidence": "No explicit current fiction availability found",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "phantom-flash-2026",
@@ -44,9 +45,10 @@
     "url": "https://www.thephantompulse.com/submissions/",
     "checked": "2026-12-02",
     "evidence": "we are currently closed",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "uncharted-excerpt-2026",
@@ -65,9 +67,10 @@
     "url": "https://www.unchartedmag.com/2026-uncharted-magazine-novel-excerpt-prize-judged-by-liz-shipton/",
     "checked": "2026-12-02",
     "evidence": "No explicit current fiction availability found",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-clarkesworld",
@@ -92,9 +95,10 @@
       "maxWords"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-asimov-s",
@@ -116,9 +120,10 @@
     "evidence": "online submissions form for fiction; current window not confirmed",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-analog",
@@ -144,9 +149,10 @@
       "simultaneous"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-alfred-hitchcock-s-mystery-magazine",
@@ -169,9 +175,10 @@
     "evidence": "online submissions form; current window not confirmed",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-ellery-queen-s-mystery-magazine",
@@ -197,9 +204,10 @@
       "maxWords"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-beneath-ceaseless-skies",
@@ -221,10 +229,11 @@
     "evidence": "Official guidelines provide fiction submission by email",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false,
-    "statusChanged": "2026-12-02"
+    "firstSeenUnknown": true,
+    "statusChanged": "2026-12-02",
+    "creationDateV21": true
   },
   {
     "id": "market-nightmare",
@@ -244,11 +253,14 @@
     "status": "review",
     "checked": "2026-12-02",
     "evidence": "No explicit current fiction availability found",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true,
+    "submissionUrl": "https://adamant.moksha.io/publication/nightmare",
+    "portalHealth": "reachable"
   },
   {
     "id": "market-apex",
@@ -271,9 +283,10 @@
     "evidence": "closed to submissions",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-flash-fiction-online",
@@ -292,9 +305,10 @@
     "status": "review",
     "checked": "2026-12-02",
     "evidence": "HTTP Error 404: Not Found",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "unavailable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-fractured-lit",
@@ -318,9 +332,10 @@
       "maxWords"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-craft",
@@ -344,9 +359,10 @@
       "maxWords"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-strange-horizons",
@@ -374,9 +390,10 @@
       "simultaneous"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-clockhouse",
@@ -402,9 +419,10 @@
       "simultaneous"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-baffling",
@@ -427,9 +445,10 @@
     "evidence": "No explicit current fiction availability found",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-abyss-apex",
@@ -454,10 +473,11 @@
       "simultaneous"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "added": "2026-12-02",
+    "added": null,
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false,
-    "statusChanged": "2026-12-02"
+    "firstSeenUnknown": true,
+    "statusChanged": "2026-12-02",
+    "creationDateV21": true
   },
   {
     "id": "lead-98e2515303ccfbeab376",
@@ -617,7 +637,7 @@
       "reprints": "Yes",
       "deadline": "2027-05-31"
     },
-    "sourceHealth": "reachable"
+    "sourceHealth": "unavailable"
   },
   {
     "id": "lead-04d7a7a220bccd32a25c",
@@ -775,7 +795,7 @@
     "deadline": null,
     "verified": "2026-12-02",
     "status": "closed",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [
@@ -786,7 +806,8 @@
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "we are currently closed",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-lightspeed",
@@ -804,13 +825,16 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "evidence": "No explicit current fiction availability found",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true,
+    "submissionUrl": "https://adamant.moksha.io/publication/lightspeed",
+    "portalHealth": "reachable"
   },
   {
     "id": "market-uncanny",
@@ -828,7 +852,7 @@
     "deadline": null,
     "verified": null,
     "status": "likely",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [
@@ -837,8 +861,9 @@
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "Official guidelines indicate fiction submission route; current window unconfirmed",
-    "firstSeenUnknown": false,
-    "statusChanged": "2026-12-02"
+    "firstSeenUnknown": true,
+    "statusChanged": "2026-12-02",
+    "creationDateV21": true
   },
   {
     "id": "market-escape-pod",
@@ -855,13 +880,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-pseudopod",
@@ -878,13 +904,14 @@
     "deadline": null,
     "verified": "2026-12-02",
     "status": "closed",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "we are currently closed",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-podcastle",
@@ -901,7 +928,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "reprints": "Yes",
@@ -912,7 +939,8 @@
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-cast-of-wonders",
@@ -930,7 +958,7 @@
     "deadline": null,
     "verified": null,
     "status": "likely",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [
@@ -939,8 +967,9 @@
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "Official guidelines indicate fiction submission route; current window unconfirmed",
-    "firstSeenUnknown": false,
-    "statusChanged": "2026-12-02"
+    "firstSeenUnknown": true,
+    "statusChanged": "2026-12-02",
+    "creationDateV21": true
   },
   {
     "id": "market-the-deadlands",
@@ -958,7 +987,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "evidence": "Possible closure; check scope on official page",
     "sourceHealth": "reachable",
@@ -967,7 +996,8 @@
       "paid"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-solarpunk-magazine",
@@ -985,13 +1015,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "Possible closure; check scope on official page",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-interzone",
@@ -1009,13 +1040,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-mystery-tribune",
@@ -1034,7 +1066,7 @@
     "deadline": null,
     "verified": "2026-12-02",
     "status": "open",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [
@@ -1043,7 +1075,8 @@
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "submissions open all year",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-shotgun-honey",
@@ -1062,13 +1095,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-tough",
@@ -1086,11 +1120,12 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "evidence": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
     "sourceHealth": "unavailable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-the-threepenny-review",
@@ -1107,7 +1142,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [
@@ -1116,7 +1151,8 @@
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-one-story",
@@ -1133,18 +1169,19 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "Possible closure; check scope on official page",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-the-cincinnati-review",
     "name": "The Cincinnati Review",
-    "url": "https://www.cincinnatireview.com/submit/",
+    "url": "https://www.cincinnatireview.com/submission-guidelines-2021/",
     "genres": [
       "Literary fiction"
     ],
@@ -1156,11 +1193,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
-    "evidence": "HTTP Error 404: Not Found",
-    "sourceHealth": "unavailable",
-    "firstSeenUnknown": false
+    "evidence": "No explicit current fiction availability found",
+    "sourceHealth": "reachable",
+    "firstSeenUnknown": true,
+    "creationDateV21": true,
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-the-kenyon-review",
@@ -1177,13 +1217,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-the-paris-review",
@@ -1200,13 +1241,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-agni",
@@ -1223,7 +1265,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "simultaneous": "Yes",
@@ -1232,7 +1274,8 @@
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-the-sun",
@@ -1249,13 +1292,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-smokelong-quarterly",
@@ -1273,13 +1317,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "evidence": "Possible closure; check scope on official page",
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false,
+    "firstSeenUnknown": true,
     "extractedKeys": [],
-    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "creationDateV21": true
   },
   {
     "id": "market-wigleaf",
@@ -1297,14 +1342,15 @@
     "deadline": null,
     "verified": "2026-12-02",
     "status": "closed",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "evidence": "Official schedule excludes December",
     "sourceHealth": "reachable",
-    "firstSeenUnknown": false,
+    "firstSeenUnknown": true,
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "statusChanged": "2026-12-02"
+    "statusChanged": "2026-12-02",
+    "creationDateV21": true
   },
   {
     "id": "market-the-masters-review",
@@ -1321,13 +1367,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-a-public-space",
@@ -1344,11 +1391,12 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "evidence": "HTTP Error 404: Not Found",
     "sourceHealth": "unavailable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-electric-literature",
@@ -1365,7 +1413,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [
@@ -1374,7 +1422,8 @@
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-the-fiction-desk",
@@ -1391,13 +1440,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-the-common",
@@ -1414,13 +1464,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-fiction-international",
@@ -1437,13 +1488,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-black-warrior-review",
@@ -1460,34 +1512,41 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-new-england-review",
     "name": "New England Review",
-    "url": "https://www.nereview.com/submissions/",
+    "url": "https://nereview.com/submission-guidelines/",
     "genres": [
       "Literary fiction"
     ],
-    "minWords": null,
-    "maxWords": null,
+    "minWords": 900,
+    "maxWords": 2000,
     "paid": null,
     "payment": null,
     "fee": null,
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
-    "evidence": "HTTP Error 404: Not Found",
-    "sourceHealth": "unavailable",
-    "firstSeenUnknown": false
+    "evidence": "No explicit current fiction availability found",
+    "sourceHealth": "reachable",
+    "firstSeenUnknown": true,
+    "creationDateV21": true,
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting"
   },
   {
     "id": "market-ploughshares",
@@ -1504,13 +1563,14 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-granta",
@@ -1527,11 +1587,12 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "evidence": "HTTP Error 403: Forbidden",
     "sourceHealth": "unavailable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-the-missouri-review",
@@ -1548,7 +1609,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [
@@ -1557,7 +1618,8 @@
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-narrative",
@@ -1574,7 +1636,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "sourceHealth": "reachable",
     "extractedKeys": [
@@ -1583,7 +1645,8 @@
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-the-georgia-review",
@@ -1600,11 +1663,12 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "evidence": "HTTP Error 404: Not Found",
     "sourceHealth": "unavailable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
   },
   {
     "id": "market-west-branch",
@@ -1621,10 +1685,118 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "added": "2026-12-02",
+    "added": null,
     "checked": "2026-12-02",
     "evidence": "HTTP Error 404: Not Found",
     "sourceHealth": "unavailable",
-    "firstSeenUnknown": false
+    "firstSeenUnknown": true,
+    "creationDateV21": true
+  },
+  {
+    "id": "market-otherside",
+    "name": "OTHERSIDE",
+    "url": "https://othersidespec.com/guidelines/",
+    "genres": [
+      "Horror",
+      "Science fiction",
+      "Fantasy",
+      "Speculative fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": "2026-12-02",
+    "status": "open",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": "Official guidelines explicitly list original fiction as currently open",
+    "statusChanged": "2026-12-02"
+  },
+  {
+    "id": "market-north-american-review",
+    "name": "North American Review",
+    "url": "https://northamericanreview.org/submit",
+    "genres": [
+      "Literary fiction",
+      "Flash fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": "No explicit current fiction availability found"
+  },
+  {
+    "id": "market-fantasy-science-fiction",
+    "name": "Fantasy & Science Fiction",
+    "url": "https://fandsf.moksha.io/publication/fsf/guidelines",
+    "genres": [
+      "Science fiction",
+      "Fantasy",
+      "Horror"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": "No explicit current fiction availability found"
+  },
+  {
+    "id": "market-apex-magazine-flash-fiction",
+    "name": "Apex Magazine Flash Fiction",
+    "url": "https://apexbookcompany.moksha.io/publication/apex-magazine-flash-fiction",
+    "genres": [
+      "Horror",
+      "Science fiction",
+      "Fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "submissionUrl": "https://apexbookcompany.moksha.io/publication/apex-magazine-flash-fiction",
+    "portalHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": "No explicit current fiction availability found"
   }
 ]

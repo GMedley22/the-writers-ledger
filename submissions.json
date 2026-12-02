@@ -637,7 +637,7 @@
       "reprints": "Yes",
       "deadline": "2027-05-31"
     },
-    "sourceHealth": "unavailable"
+    "sourceHealth": "reachable"
   },
   {
     "id": "lead-04d7a7a220bccd32a25c",
@@ -1798,5 +1798,1792 @@
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "No explicit current fiction availability found"
+  },
+  {
+    "id": "lead-1aa8945eb9ae9eda770a",
+    "name": "Taking Submissions: Astrophobia Volume 2",
+    "url": "https://horrortree.com/taking-submissions-astrophobia-volume-2/",
+    "genres": [
+      "Unclassified"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-02",
+    "source": "Horror Tree",
+    "published": "2026-12-02",
+    "kind": "lead"
+  },
+  {
+    "id": "portal-772b73383767a428f538",
+    "name": "4 L P H 4 N U M 3 R 1 C",
+    "url": "https://duotrope.com/duosuma/submit/4-l-p-h-4-n-u-m-3-r-1-c-ynFf4",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/4-l-p-h-4-n-u-m-3-r-1-c-ynFf4",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-7ce2d251e12b60a7a46b",
+    "name": "AC | DC: A Journal for the Bent",
+    "url": "https://duotrope.com/duosuma/submit/ac-dc-journal-for-the-bent-aV8K5",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/ac-dc-journal-for-the-bent-aV8K5",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-f2064fe7e40b0b65933d",
+    "name": "Amethyst Review",
+    "url": "https://duotrope.com/duosuma/submit/amethyst-review-0oS84",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/amethyst-review-0oS84",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-54159a9f0c1a952cff65",
+    "name": "The Ammonite Review",
+    "url": "https://duotrope.com/duosuma/submit/the-ammonite-review-5J32u",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-ammonite-review-5J32u",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-7e0f489d40c839b244a1",
+    "name": "Apricity Press",
+    "url": "https://duotrope.com/duosuma/submit/apricity-press-hEk42",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/apricity-press-hEk42",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-e2e0aa298be02c7bb2dd",
+    "name": "Baltimore Gothic",
+    "url": "https://duotrope.com/duosuma/submit/baltimore-gothic-0qs4f",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/baltimore-gothic-0qs4f",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-8b3de8699fc20084b4d3",
+    "name": "Betascape Magazine",
+    "url": "https://duotrope.com/duosuma/submit/betascape-magazine-nGXp7",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/betascape-magazine-nGXp7",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-7a7bcb9f15c29ce396bc",
+    "name": "Biblioasis",
+    "url": "https://duotrope.com/duosuma/submit/biblioasis-VgJP4",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/biblioasis-VgJP4",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-54579add2a0af91763f0",
+    "name": "The Bimbo Book II",
+    "url": "https://duotrope.com/duosuma/submit/the-bimbo-book-ii-0L9gj",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-bimbo-book-ii-0L9gj",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-855b7224ae5a6cba05c7",
+    "name": "BlinkerLit",
+    "url": "https://duotrope.com/duosuma/submit/blinkerlit-1GPF8",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/blinkerlit-1GPF8",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-0789d600733c015ca019",
+    "name": "Bound by Words: 1st Contest of 2027!",
+    "url": "https://duotrope.com/duosuma/submit/bound-by-words-1st-contest-of-2027-0JmSp",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/bound-by-words-1st-contest-of-2027-0JmSp",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-77b7dedc4f5f4d31c326",
+    "name": "Brainchild Magazine",
+    "url": "https://duotrope.com/duosuma/submit/brainchild-magazine-5G3d7",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/brainchild-magazine-5G3d7",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-e910d14be055fb3aa5aa",
+    "name": "The Bridge Editions",
+    "url": "https://duotrope.com/duosuma/submit/the-bridge-editions-1jZOs",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-bridge-editions-1jZOs",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-af02f058bb16e689448a",
+    "name": "Bristol Futurist",
+    "url": "https://duotrope.com/duosuma/submit/bristol-futurist-L649k",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/bristol-futurist-L649k",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-5d10b5bb17567bed111b",
+    "name": "Bristol Noir",
+    "url": "https://duotrope.com/duosuma/submit/bristol-noir-HNXu7",
+    "genres": [
+      "Crime"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/bristol-noir-HNXu7",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-41eb90d7ae3198d6723d",
+    "name": "CafeLit",
+    "url": "https://duotrope.com/duosuma/submit/cafelit-h6j2N",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/cafelit-h6j2N",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-94b8726a6d705b370ff3",
+    "name": "Carolina Muse Literary & Arts Magazine",
+    "url": "https://duotrope.com/duosuma/submit/carolina-muse-literary-and-arts-magazine-1Yu2X",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/carolina-muse-literary-and-arts-magazine-1Yu2X",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-602449e673bbd8edbc4b",
+    "name": "Children's Books for ages 7-10",
+    "url": "https://duotrope.com/duosuma/submit/childrens-books-ages-7-10-lVJX8",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/childrens-books-ages-7-10-lVJX8",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-1125f286f522d45b0349",
+    "name": "Children's Picture Books for writer / illustrator teams",
+    "url": "https://duotrope.com/duosuma/submit/childrens-picture-books-writer-0OGxP",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/childrens-picture-books-writer-0OGxP",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-227b6c2bd3bc81d7d2e2",
+    "name": "Consequence",
+    "url": "https://duotrope.com/duosuma/submit/consequence-0N4pz",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/consequence-0N4pz",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-b51056bf655b6f172b92",
+    "name": "Cosmic Daffodil Journal",
+    "url": "https://duotrope.com/duosuma/submit/cosmic-daffodil-journal-CI3sQ",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/cosmic-daffodil-journal-CI3sQ",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-f06272ff1f3b6264ed81",
+    "name": "Cypress Review",
+    "url": "https://duotrope.com/duosuma/submit/cypress-review-d5WzQ",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/cypress-review-d5WzQ",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-6552844a0d9a6d901d25",
+    "name": "DASH Literary Journal",
+    "url": "https://duotrope.com/duosuma/submit/dash-literary-journal-vJg2x",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/dash-literary-journal-vJg2x",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-d8fc45ea4274ee763a4b",
+    "name": "DILIM Press incl. Anthology of Dark Fiction from the Philippine Diaspora",
+    "url": "https://duotrope.com/duosuma/submit/dilim-press-incl-anthology-dark-Rgpo7",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/dilim-press-incl-anthology-dark-Rgpo7",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-ba14de50a6a8ccaf0a3c",
+    "name": "Dinah Marshall Backhouse Prize for Short Fiction",
+    "url": "https://duotrope.com/duosuma/submit/dinah-marshall-backhouse-prize-fiction-lJ3OX",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/dinah-marshall-backhouse-prize-fiction-lJ3OX",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-1349f72fc4d3b28d090e",
+    "name": "The Dribble Drabble Review",
+    "url": "https://duotrope.com/duosuma/submit/the-dribble-drabble-review-yj7wj",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-dribble-drabble-review-yj7wj",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-da50ab6cb87be31e166c",
+    "name": "The Echo: Teen Art & Lit Mag",
+    "url": "https://duotrope.com/duosuma/submit/the-echo-teen-art-and-lit-mag-eq2zw",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-echo-teen-art-and-lit-mag-eq2zw",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-bdf90d63e2e1cf46c269",
+    "name": "Fast track for authors published by Bridge House, Chapletown and CafeLit",
+    "url": "https://duotrope.com/duosuma/submit/fast-track-authors-published-by-bridge-6CXux",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/fast-track-authors-published-by-bridge-6CXux",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-9fba479f630ce814365a",
+    "name": "Feisty Women - Fiction",
+    "url": "https://duotrope.com/duosuma/submit/feisty-women-fiction-0EG3J",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/feisty-women-fiction-0EG3J",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-4fa0383e6bba4ceaa51e",
+    "name": "Flash Phantoms",
+    "url": "https://duotrope.com/duosuma/submit/flash-phantoms-Cgdu4",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/flash-phantoms-Cgdu4",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-8d33e9bf4514ff2da83a",
+    "name": "Flash the Court",
+    "url": "https://duotrope.com/duosuma/submit/flash-the-court-lJY2P",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/flash-the-court-lJY2P",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-7761694f3e739fb2bd5b",
+    "name": "Flying South Contest",
+    "url": "https://duotrope.com/duosuma/submit/flying-south-contest-6iZUX",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/flying-south-contest-6iZUX",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-4c4f84c16c08f4045595",
+    "name": "The Fool's World | General Submissions",
+    "url": "https://duotrope.com/duosuma/submit/the-fools-world-general-submissions-LeS50",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-fools-world-general-submissions-LeS50",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-8f1be6a57900bbd7806a",
+    "name": "FreeFall Magazine Prose & Poetry Contest",
+    "url": "https://duotrope.com/duosuma/submit/freefall-magazine-prose-poetry-contest-Eq9PK",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/freefall-magazine-prose-poetry-contest-Eq9PK",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-6172d7739e5373c75c52",
+    "name": "Gavialidae",
+    "url": "https://duotrope.com/duosuma/submit/gavialidae-V54G9",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/gavialidae-V54G9",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-bbdc875900ff7a046187",
+    "name": "Generation Gap",
+    "url": "https://duotrope.com/duosuma/submit/generation-gap-ygP4G",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/generation-gap-ygP4G",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-39810e54ac94157b5362",
+    "name": "The Genre Society",
+    "url": "https://duotrope.com/duosuma/submit/the-genre-society-6iw7J",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-genre-society-6iw7J",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-18154e1ccaf2b84bcc8e",
+    "name": "The Gilded Weathervane",
+    "url": "https://duotrope.com/duosuma/submit/the-gilded-weathervane-0gjbk",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-gilded-weathervane-0gjbk",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-76907b3ba8d4b3c03458",
+    "name": "Grimly Dinge",
+    "url": "https://duotrope.com/duosuma/submit/grimly-dinge-LjzA9",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/grimly-dinge-LjzA9",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-61a8eb2b5da687eb2b8a",
+    "name": "Hedge Apple Magazine",
+    "url": "https://duotrope.com/duosuma/submit/hedge-apple-magazine-o1Wfp",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/hedge-apple-magazine-o1Wfp",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-6fa7b15b889f5a3f2a59",
+    "name": "History Through Fiction Press",
+    "url": "https://duotrope.com/duosuma/submit/history-through-fiction-press-d53F2",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/history-through-fiction-press-d53F2",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-d4eef460221b9f83b9a7",
+    "name": "History Through Fiction Short Stories",
+    "url": "https://duotrope.com/duosuma/submit/history-through-fiction-short-stories-laz87",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/history-through-fiction-short-stories-laz87",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-487c9031f13f2a1b06f0",
+    "name": "House of Long Shadows",
+    "url": "https://duotrope.com/duosuma/submit/house-of-long-shadows-DgPg2",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/house-of-long-shadows-DgPg2",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-f9968dd969e284f51adc",
+    "name": "Humane HR Magazine",
+    "url": "https://duotrope.com/duosuma/submit/humane-hr-magazine-hJ7UK",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/humane-hr-magazine-hJ7UK",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-0dd2ca61491a31e9f5ac",
+    "name": "Incensepunk Magazine",
+    "url": "https://duotrope.com/duosuma/submit/incensepunk-magazine-Dgl9s",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/incensepunk-magazine-Dgl9s",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-1c273b7cb691d07b981b",
+    "name": "Inkhorn Review",
+    "url": "https://duotrope.com/duosuma/submit/inkhorn-review-iGX4p",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/inkhorn-review-iGX4p",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-545723c68c0670f1fbed",
+    "name": "Inky Bones Press",
+    "url": "https://duotrope.com/duosuma/submit/inky-bones-press-O0FZX",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/inky-bones-press-O0FZX",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-1211012089f942ac7c73",
+    "name": "Intricacy: A Literary Review",
+    "url": "https://duotrope.com/duosuma/submit/intricacy-literary-review-rJ314",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/intricacy-literary-review-rJ314",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-6cf32332eac0b7c817b3",
+    "name": "Iron & Salt Press",
+    "url": "https://duotrope.com/duosuma/submit/iron-and-salt-press-lgX97",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/iron-and-salt-press-lgX97",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-5a14975fe12750dcf28e",
+    "name": "The Itch Lit",
+    "url": "https://duotrope.com/duosuma/submit/the-itch-lit-0jBOk",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-itch-lit-0jBOk",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-64449f01f45dc6a75213",
+    "name": "January House Literary Journal",
+    "url": "https://duotrope.com/duosuma/submit/january-house-literary-journal-qGy2j",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/january-house-literary-journal-qGy2j",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-e3f0602e00571865c885",
+    "name": "The Jitney",
+    "url": "https://duotrope.com/duosuma/submit/the-jitney-njp89",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-jitney-njp89",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-50fb9ce464f02374e75f",
+    "name": "Jitney Books",
+    "url": "https://duotrope.com/duosuma/submit/jitney-books-5g28K",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/jitney-books-5g28K",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-fa6f4ae767930c00efe7",
+    "name": "Limit Experience Journal",
+    "url": "https://duotrope.com/duosuma/submit/limit-experience-journal-lLG7F",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/limit-experience-journal-lLG7F",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-9150a9f875d963bb08ae",
+    "name": "Lycan Valley Press Publications",
+    "url": "https://duotrope.com/duosuma/submit/lycan-valley-press-publications-Ry4X3",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/lycan-valley-press-publications-Ry4X3",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-30763ad40f858532c3e0",
+    "name": "Macrame Literary Journal",
+    "url": "https://duotrope.com/duosuma/submit/macrame-literary-journal-vY9pM",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/macrame-literary-journal-vY9pM",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-9697d4ce51a210810557",
+    "name": "Mangrove Review",
+    "url": "https://duotrope.com/duosuma/submit/mangrove-review-CJ5p7",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/mangrove-review-CJ5p7",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-d53f2ecae1c7ff115662",
+    "name": "ManicWorld Magazine",
+    "url": "https://duotrope.com/duosuma/submit/manicworld-magazine-5gxZm",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/manicworld-magazine-5gxZm",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-fc305f4f91f303028554",
+    "name": "Merion West",
+    "url": "https://duotrope.com/duosuma/submit/merion-west-0dU9u",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/merion-west-0dU9u",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-e4b0a480d709b4fd7c90",
+    "name": "Metachrosis Literary Magazine",
+    "url": "https://duotrope.com/duosuma/submit/metachrosis-literary-magazine-6jgsw",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/metachrosis-literary-magazine-6jgsw",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-d76113e9515e8c7c191d",
+    "name": "Midsummer Dream House",
+    "url": "https://duotrope.com/duosuma/submit/midsummer-dream-house-6aU38",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/midsummer-dream-house-6aU38",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-4c2f4b64b340aa469205",
+    "name": "Midwest Weird",
+    "url": "https://duotrope.com/duosuma/submit/midwest-weird-DL9g3",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/midwest-weird-DL9g3",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-b0a2ec2f5f80766a3373",
+    "name": "Nachtljocht",
+    "url": "https://duotrope.com/duosuma/submit/nachtljocht-5JxS3",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/nachtljocht-5JxS3",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-c524af525edc0664acea",
+    "name": "National Flash Fiction Day Anthology",
+    "url": "https://duotrope.com/duosuma/submit/national-flash-fiction-day-anthology-DOg47",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/national-flash-fiction-day-anthology-DOg47",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-464e5aa549c86585f3e6",
+    "name": "The New Voices Fiction Award",
+    "url": "https://duotrope.com/duosuma/submit/the-new-voices-fiction-award-6GP8W",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-new-voices-fiction-award-6GP8W",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-87324c97c8474bf15b1a",
+    "name": "OFIC Magazine",
+    "url": "https://duotrope.com/duosuma/submit/ofic-magazine-rGmx3",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/ofic-magazine-rGmx3",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-9ead56188aa82f8bf7d6",
+    "name": "The Opiate",
+    "url": "https://duotrope.com/duosuma/submit/the-opiate-DV58j",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-opiate-DV58j",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-25ec1d71c2d09d6285bf",
+    "name": "Overheard: Open Reading Period",
+    "url": "https://duotrope.com/duosuma/submit/overheard-open-reading-period-QJ7wZ",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/overheard-open-reading-period-QJ7wZ",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-af203e4a000fd11482ce",
+    "name": "Penelle Magazine",
+    "url": "https://duotrope.com/duosuma/submit/penelle-magazine-NG315",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/penelle-magazine-NG315",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-a30845f9bee3495ae3da",
+    "name": "Pleiades: Literature in Context",
+    "url": "https://duotrope.com/duosuma/submit/pleiades-literature-in-context-TjJ4L",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/pleiades-literature-in-context-TjJ4L",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-413d7363341d45969be3",
+    "name": "The Plentitudes",
+    "url": "https://duotrope.com/duosuma/submit/the-plentitudes-R07iK",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-plentitudes-R07iK",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-ca748a104551472b7368",
+    "name": "Radix Magazine",
+    "url": "https://duotrope.com/duosuma/submit/radix-magazine-6IxJj",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/radix-magazine-6IxJj",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-d93451a233221bc4e5e7",
+    "name": "Rat Bag Lit",
+    "url": "https://duotrope.com/duosuma/submit/rat-bag-lit-LGJ6j",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/rat-bag-lit-LGJ6j",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-b067d2fd8f5da51604bb",
+    "name": "Renascentia",
+    "url": "https://duotrope.com/duosuma/submit/renascentia-riUS4",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/renascentia-riUS4",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-e97c08c74e7e0d41fd69",
+    "name": "Saint Katherine Review",
+    "url": "https://duotrope.com/duosuma/submit/saint-katherine-review-1v85s",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/saint-katherine-review-1v85s",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-1ff6898f587a6136b154",
+    "name": "Sandpiper Review",
+    "url": "https://duotrope.com/duosuma/submit/sandpiper-review-Ti2w2",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/sandpiper-review-Ti2w2",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-54620b8c0ee594610fa7",
+    "name": "The Scop: Literary and Fine Arts Magazine for King's College",
+    "url": "https://duotrope.com/duosuma/submit/scop-lit-fine-arts-mag-kings-college-N0zdB",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/scop-lit-fine-arts-mag-kings-college-N0zdB",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-30db115e6a73b5f23d06",
+    "name": "Silver Wings Review",
+    "url": "https://duotrope.com/duosuma/submit/silver-wings-review-0jXwj",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/silver-wings-review-0jXwj",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-42ba970f9d1f109ecd32",
+    "name": "Slant Books",
+    "url": "https://duotrope.com/duosuma/submit/slant-books-lc28U",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/slant-books-lc28U",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-b1dafb09167458c4ef0a",
+    "name": "Spotlyts Magazine",
+    "url": "https://duotrope.com/duosuma/submit/spotlyts-magazine-dj74W",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/spotlyts-magazine-dj74W",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-8a4354659949591934a3",
+    "name": "Still Point Arts Quarterly",
+    "url": "https://duotrope.com/duosuma/submit/still-point-arts-quarterly-nRb7B",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/still-point-arts-quarterly-nRb7B",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-2f39c06a4bec8e23935f",
+    "name": "Sun Hit Contest",
+    "url": "https://duotrope.com/duosuma/submit/sun-hit-contest-NG3MW",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/sun-hit-contest-NG3MW",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-5c08ba9a0094d00ce39f",
+    "name": "Tandem Literary Magazine",
+    "url": "https://duotrope.com/duosuma/submit/tandem-literary-magazine-cgbS8",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/tandem-literary-magazine-cgbS8",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-a3c951cc26f16232e687",
+    "name": "Tawahan",
+    "url": "https://duotrope.com/duosuma/submit/tawahan-qGJ4X",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/tawahan-qGJ4X",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-0b363ba89f9b95749440",
+    "name": "Thriller Magazine",
+    "url": "https://duotrope.com/duosuma/submit/thriller-magazine-QCf8b",
+    "genres": [
+      "Thriller"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/thriller-magazine-QCf8b",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-f21177dbf2435597fe93",
+    "name": "Thriller Magazine Press - Novel Submissions",
+    "url": "https://duotrope.com/duosuma/submit/thriller-mag-press-novel-submissions-IG7mu",
+    "genres": [
+      "Thriller"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/thriller-mag-press-novel-submissions-IG7mu",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-73cb89891e23137c9f3b",
+    "name": "UKindness Magazine",
+    "url": "https://duotrope.com/duosuma/submit/ukindness-magazine-cj7u3",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/ukindness-magazine-cj7u3",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-dadf2f236f44a070409d",
+    "name": "Ultramarine Literary Review",
+    "url": "https://duotrope.com/duosuma/submit/ultramarine-literary-review-5j78F",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/ultramarine-literary-review-5j78F",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-ffd16db3759eb9eb9f58",
+    "name": "Walela Books",
+    "url": "https://duotrope.com/duosuma/submit/walela-books-RQ9K8",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/walela-books-RQ9K8",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-1538c7264f2af799ece5",
+    "name": "wildscape. literary journal",
+    "url": "https://duotrope.com/duosuma/submit/wildscape-literary-journal-O0WX8",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/wildscape-literary-journal-O0WX8",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-5b092fe9559943d37af8",
+    "name": "Willows Wept Review",
+    "url": "https://duotrope.com/duosuma/submit/willows-wept-review-1E1K7",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/willows-wept-review-1E1K7",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-7e320018678035b0ad9b",
+    "name": "The World's Best Magazine",
+    "url": "https://duotrope.com/duosuma/submit/the-worlds-best-magazine-RGM4G",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-worlds-best-magazine-RGM4G",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
+  },
+  {
+    "id": "portal-0cfee1bd098725998823",
+    "name": "Writing Teacher",
+    "url": "https://duotrope.com/duosuma/submit/writing-teacher-h6ZGF",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-02",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "status": "review",
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/writing-teacher-h6ZGF",
+    "checked": "2026-12-02",
+    "sourceHealth": "reachable",
+    "evidence": "Listed in fiction submission directory; individual call and eligibility not independently verified",
+    "lastListed": "2026-12-02"
   }
 ]

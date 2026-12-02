@@ -1,5 +1,57 @@
 [
-  {"id":"uncharted-general","name":"Uncharted Magazine — General fiction","genres":["Science fiction","Fantasy","Mystery","Thriller","Horror","Speculative fiction"],"minWords":1000,"maxWords":5000,"paid":true,"payment":"$200 original fiction; reprints unpaid","fee":0,"deadline":null,"verified":"2026-12-01","status":"open","url":"https://www.unchartedmag.com/submit/"},
-  {"id":"phantom-flash-2026","name":"The Phantom Pulse — Space horror flash contest","genres":["Horror","Science fiction","Speculative fiction"],"minWords":null,"maxWords":1000,"paid":true,"payment":"$0.05/word for winner","fee":null,"deadline":"2026-12-15","verified":"2026-12-01","status":"open","url":"https://www.thephantompulse.com/submissions/"},
-  {"id":"uncharted-excerpt-2026","name":"Uncharted — Novel excerpt prize","genres":["All genres"],"minWords":1001,"maxWords":5000,"paid":true,"payment":"$1,000 each for three winners","fee":20,"deadline":"2026-12-13","verified":"2026-12-01","status":"open","url":"https://www.unchartedmag.com/2026-uncharted-magazine-novel-excerpt-prize-judged-by-liz-shipton/"}
+  {
+    "id": "uncharted-general",
+    "name": "Uncharted Magazine — General fiction",
+    "genres": [
+      "Science fiction",
+      "Fantasy",
+      "Mystery",
+      "Thriller",
+      "Horror",
+      "Speculative fiction"
+    ],
+    "minWords": 1000,
+    "maxWords": 5000,
+    "paid": true,
+    "payment": "$200 original fiction; reprints unpaid",
+    "fee": 0,
+    "deadline": null,
+    "verified": "2026-12-01",
+    "status": "open",
+    "url": "https://www.unchartedmag.com/submit/"
+  },
+  {
+    "id": "phantom-flash-2026",
+    "name": "The Phantom Pulse — Space horror flash contest",
+    "genres": [
+      "Horror",
+      "Science fiction",
+      "Speculative fiction"
+    ],
+    "minWords": null,
+    "maxWords": 1000,
+    "paid": true,
+    "payment": "$0.05/word for winner",
+    "fee": null,
+    "deadline": "2026-12-15",
+    "verified": "2026-12-01",
+    "status": "open",
+    "url": "https://www.thephantompulse.com/submissions/"
+  },
+  {
+    "id": "uncharted-excerpt-2026",
+    "name": "Uncharted — Novel excerpt prize",
+    "genres": [
+      "All genres"
+    ],
+    "minWords": 1001,
+    "maxWords": 5000,
+    "paid": true,
+    "payment": "$1,000 each for three winners",
+    "fee": 20,
+    "deadline": "2026-12-13",
+    "verified": "2026-12-01",
+    "status": "open",
+    "url": "https://www.unchartedmag.com/2026-uncharted-magazine-novel-excerpt-prize-judged-by-liz-shipton/"
+  }
 ]

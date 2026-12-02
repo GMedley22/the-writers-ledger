@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/1.6'
+AGENT='WritersLedgerPersonalMonitor/1.7'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -102,6 +102,40 @@ def extract(text):
                 except ValueError: pass
     return out
 
+
+# Individual anthology announcements: retain source provenance and never infer open status.
+def anthology_title(title):
+    return bool(re.search(r'\banthology\b',title,re.I) and not re.search(r'\b(?:anthologies|roundup|round-up|weekly|monthly|list of|\d+\s+(?:calls|markets|antholog))\b',title,re.I))
+
+def anthology_genres(title):
+    patterns={'Horror':r'horror|ghost stories|supernatural horror','Science fiction':r'science fiction|sci-fi|space opera','Fantasy':r'fantasy','Mystery':r'mystery|detective','Thriller':r'thriller','Crime':r'crime|noir','Romance':r'romance','Historical fiction':r'historical fiction','Western':r'western fiction','Literary fiction':r'literary fiction','Speculative fiction':r'speculative fiction'}
+    return [g for g,pat in patterns.items() if re.search(r'\b(?:'+pat+r')\b',title,re.I)] or ['Unclassified']
+
+def enrich_anthologies(existing):
+    # Limit additional requests per run. Older leads are retained for favorites/history.
+    candidates=[r for r in existing.values() if r.get('kind')=='lead' and r.get('published') and 0 <= (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(r['published'])).days <=30 and anthology_title(r['name'])]
+    seen={}
+    for r in sorted(candidates,key=lambda x:x['published'],reverse=True):
+        r['genres']=anthology_genres(r['name'])
+        r['publicationType']='Anthology announcement'
+        # Only merge identical normalized titles, not merely similar themes.
+        key=re.sub(r'[^a-z0-9]+',' ',r['name'].lower()).strip()
+        if key in seen and r['url']==seen[key]['url']:
+            r['duplicateOf']=seen[key]['id']; continue
+        seen[key]=r
+    for r in sorted(candidates,key=lambda x:x.get('anthologyChecked',''))[:12]:
+        if r.get('duplicateOf'): continue
+        r['anthologyChecked']=TODAY
+        try:
+            page=fetch(r['url'])
+            # Announcement pages may contain other calls, so extracted fields are hints only.
+            fields=extract(page)
+            r['announcementHints']=fields
+            r['sourceHealth']='reachable'
+            print('Anthology announcement checked:',r['name'],fields)
+        except Exception as e:
+            r['sourceHealth']='unavailable'; print('Anthology unavailable:',r['name'],str(e))
+
 def main():
     rows=json.loads(P.read_text())
     existing={r['id']:r for r in rows}
@@ -109,9 +143,10 @@ def main():
         ident='market-'+re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')
         existing.setdefault(ident,dict(id=ident,name=name,url=url,genres=genres.split('|'),minWords=None,maxWords=None,paid=None,payment=None,fee=None,deadline=None,verified=None,status='review'))
     discover(existing)
+    enrich_anthologies(existing)
     for r in existing.values():
         if r.get('kind')=='lead':
-            r['status']='closed' if (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(r['published'])).days>30 else 'review'
+            r['status']='closed' if r.get('duplicateOf') or (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(r['published'])).days>30 else 'review'
             continue
         if not r['id'].startswith('market-') and r.get('deadline') and r['deadline']<TODAY: r['status']='closed'; continue
         r.setdefault('added',TODAY)

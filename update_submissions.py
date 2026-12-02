@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/1.9'
+AGENT='WritersLedgerPersonalMonitor/2.0'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -24,13 +24,13 @@ SOURCES=[
 ('Baffling','https://www.bafflingmag.com/submissions','Science fiction|Fantasy|Horror'),
 ('Abyss & Apex','https://www.abyssapexzine.com/submissions/','Science fiction|Fantasy'),
 ]
-SOURCES += [('The Dark', 'https://www.thedarkmagazine.com/submission-guidelines/', 'Horror|Dark fantasy'), ('Lightspeed', 'https://adamant.moksha.io/publication/lightspeed/guidelines', 'Science fiction|Fantasy'), ('Uncanny', 'https://www.uncannymagazine.com/submissions/', 'Science fiction|Fantasy'), ('Escape Pod', 'https://escapepod.org/guidelines/', 'Science fiction'), ('PseudoPod', 'https://pseudopod.org/submissions/', 'Horror'), ('PodCastle', 'https://podcastle.org/guidelines/', 'Fantasy'), ('Cast of Wonders', 'https://www.castofwonders.org/submissions/', 'Speculative fiction|Young adult'), ('The Deadlands', 'https://thedeadlands.com/guidelines/', 'Horror|Speculative fiction'), ('Solarpunk Magazine', 'https://solarpunkmagazine.com/submissions/', 'Science fiction|Speculative fiction'), ('Interzone', 'https://interzone.press/submissions/', 'Science fiction|Fantasy'), ('Mystery Tribune', 'https://mysterytribune.com/submissions/', 'Mystery|Crime|Thriller'), ('Shotgun Honey', 'https://shotgunhoney.com/submissions/', 'Crime|Mystery|Thriller'), ('Tough', 'https://www.toughcrime.com/p/submissions.html', 'Crime|Mystery'), ('The Threepenny Review', 'https://www.threepennyreview.com/submissions/', 'Literary fiction'), ('One Story', 'https://one-story.com/write/submit-a-story/', 'Literary fiction'), ('The Cincinnati Review', 'https://www.cincinnatireview.com/submit/', 'Literary fiction'), ('The Kenyon Review', 'https://kenyonreview.org/submit/', 'Literary fiction'), ('The Paris Review', 'https://www.theparisreview.org/about/submissions', 'Literary fiction'), ('AGNI', 'https://agnionline.bu.edu/submit/', 'Literary fiction'), ('The Sun', 'https://www.thesunmagazine.org/submit', 'Literary fiction'), ('SmokeLong Quarterly', 'https://www.smokelong.com/submissions/', 'Flash fiction|All genres'), ('Wigleaf', 'https://wigleaf.com/submit.htm', 'Flash fiction|Literary fiction'), ('The Masters Review', 'https://mastersreview.com/submissions/', 'Literary fiction'), ('A Public Space', 'https://apublicspace.org/submissions', 'Literary fiction'), ('Electric Literature', 'https://electricliterature.com/submissions/', 'Literary fiction'), ('The Fiction Desk', 'https://www.thefictiondesk.com/submissions/', 'All genres'), ('The Common', 'https://www.thecommononline.org/submit/', 'Literary fiction'), ('Fiction International', 'https://fictioninternational.sdsu.edu/submit/', 'Literary fiction'), ('Black Warrior Review', 'https://bwr.ua.edu/submit/', 'Literary fiction'), ('New England Review', 'https://www.nereview.com/submissions/', 'Literary fiction'), ('Ploughshares', 'https://pshares.org/submit/', 'Literary fiction'), ('Granta', 'https://granta.com/submissions/', 'Literary fiction'), ('The Missouri Review', 'https://missourireview.com/submissions/', 'Literary fiction'), ('Narrative', 'https://www.narrativemagazine.com/submission-guidelines', 'All genres'), ('The Georgia Review', 'https://thegeorgiareview.com/submissions/', 'Literary fiction'), ('West Branch', 'https://westbranch.blogs.bucknell.edu/submit/', 'Literary fiction')]
+SOURCES += [('The Dark', 'https://www.thedarkmagazine.com/submission-guidelines/', 'Horror|Dark fantasy'), ('Lightspeed', 'https://adamant.moksha.io/publication/lightspeed/guidelines', 'Science fiction|Fantasy'), ('Uncanny', 'https://www.uncannymagazine.com/submissions/', 'Science fiction|Fantasy'), ('Escape Pod', 'https://escapepod.org/guidelines/', 'Science fiction'), ('PseudoPod', 'https://pseudopod.org/submissions/', 'Horror'), ('PodCastle', 'https://podcastle.org/guidelines/', 'Fantasy'), ('Cast of Wonders', 'https://www.castofwonders.org/submissions/', 'Speculative fiction|Young adult'), ('The Deadlands', 'https://thedeadlands.com/guidelines/', 'Horror|Speculative fiction'), ('Solarpunk Magazine', 'https://solarpunkmagazine.com/submissions/', 'Science fiction|Speculative fiction'), ('Interzone', 'https://interzone.press/submissions/', 'Science fiction|Fantasy'), ('Mystery Tribune', 'https://mysterytribune.com/submissions/', 'Mystery|Crime|Thriller'), ('Shotgun Honey', 'https://shotgunhoney.com/submissions/', 'Crime|Mystery|Thriller'), ('Tough', 'https://www.toughcrime.com/p/submissions.html', 'Crime|Mystery'), ('The Threepenny Review', 'https://www.threepennyreview.com/submissions/', 'Literary fiction'), ('One Story', 'https://one-story.com/write/submit-a-story/', 'Literary fiction'), ('The Cincinnati Review', 'https://www.cincinnatireview.com/submit/', 'Literary fiction'), ('The Kenyon Review', 'https://kenyonreview.org/submit/', 'Literary fiction'), ('The Paris Review', 'https://www.theparisreview.org/about/submissions', 'Literary fiction'), ('AGNI', 'https://agnionline.bu.edu/submit/', 'Literary fiction'), ('The Sun', 'https://www.thesunmagazine.org/submit', 'Literary fiction'), ('SmokeLong Quarterly', 'https://www.smokelong.com/guidelines/', 'Flash fiction|All genres'), ('Wigleaf', 'https://wigleaf.com/aboutnew.htm', 'Flash fiction|Literary fiction'), ('The Masters Review', 'https://mastersreview.com/submissions/', 'Literary fiction'), ('A Public Space', 'https://apublicspace.org/submissions', 'Literary fiction'), ('Electric Literature', 'https://electricliterature.com/submissions/', 'Literary fiction'), ('The Fiction Desk', 'https://www.thefictiondesk.com/submissions/', 'All genres'), ('The Common', 'https://www.thecommononline.org/submit/', 'Literary fiction'), ('Fiction International', 'https://fictioninternational.sdsu.edu/submit/', 'Literary fiction'), ('Black Warrior Review', 'https://bwr.ua.edu/submit/', 'Literary fiction'), ('New England Review', 'https://www.nereview.com/submissions/', 'Literary fiction'), ('Ploughshares', 'https://pshares.org/submit/', 'Literary fiction'), ('Granta', 'https://granta.com/submissions/', 'Literary fiction'), ('The Missouri Review', 'https://missourireview.com/submissions/', 'Literary fiction'), ('Narrative', 'https://www.narrativemagazine.com/submission-guidelines', 'All genres'), ('The Georgia Review', 'https://thegeorgiareview.com/submissions/', 'Literary fiction'), ('West Branch', 'https://westbranch.blogs.bucknell.edu/submit/', 'Literary fiction')]
 class Page(HTMLParser):
     def __init__(self): super().__init__(convert_charrefs=True); self.parts=[]; self.skip=0
     def handle_starttag(self,tag,attrs):
-        if tag in ('script','style','noscript'): self.skip+=1
+        if tag in ('script','style','noscript','del','s','strike'): self.skip+=1
     def handle_endtag(self,tag):
-        if tag in ('script','style','noscript'): self.skip=max(0,self.skip-1)
+        if tag in ('script','style','noscript','del','s','strike'): self.skip=max(0,self.skip-1)
     def handle_data(self,data):
         if not self.skip: self.parts.append(data)
 def get(url):
@@ -48,7 +48,7 @@ def permitted_get(url):
 def fetch(url):
     page=Page(); page.feed(permitted_get(url)); return ' '.join(' '.join(page.parts).split())
 # Only unqualified present-tense fiction-specific statements count. Mixed signals remain unknown.
-def classify(text, name=''):
+def base_classify(text, name=''):
     t=text.lower().replace('’', "'")
     # Conditional statements are not evidence of current availability.
     t=re.sub(r'\b(?:if|when)\b[^.!?]{0,100}\b(?:closed|open)\b[^.!?]*', '', t)
@@ -62,6 +62,28 @@ def classify(text, name=''):
     m=re.search(hints.get(name,r'(?!)'),t)
     if m: return 'likely',m.group(0)+'; current window not confirmed'
     return 'review','No explicit current fiction availability found'
+
+# Profiles are evaluated against freshly fetched official text, never hard-coded open.
+def classify(text, name=''):
+    t=' '.join(text.lower().replace('’', "'").split())
+    status,evidence=base_classify(text,name)
+    if status in ('closed','open') or evidence.startswith('Conflicting'): return status,evidence
+    if re.search(r"\b(?:submissions? (?:are |is )?(?:temporarily |currently )?closed|not accepting submissions|on hiatus|submission period has ended)\b",t):
+        return 'review','Possible closure; check scope on official page'
+    d=dt.date.fromisoformat(TODAY)
+    if name=='Wigleaf' and 'final seven days' in t and 'not open in december' in t:
+        import calendar
+        if d.month==12: return 'closed','Official schedule excludes December'
+        active=(d.month in (11,4) and 8<=d.day<=14) or (d.month in (8,9,10,1,2,3) and d.day>calendar.monthrange(d.year,d.month)[1]-7)
+        return ('likely','Official reading schedule; submission cap may close early') if active else ('closed','Outside published reading schedule')
+    if name=='SmokeLong Quarterly' and 'november 16' in t and 'february 15' in t and 'may 15' in t and 'august 15' in t:
+        active=(d.month,d.day)>=(11,16) or (d.month,d.day)<=(2,15) or (5,15)<=(d.month,d.day)<=(11,15)
+        return ('likely','Within published general reading schedule; portal not checked') if active else ('closed','Outside general reading schedule')
+    if name=='Beneath Ceaseless Skies' and 'send your email to' in t and 'submission' in t:
+        return 'likely','Official guidelines provide fiction submission by email'
+    if re.search(r"\b(?:we (?:accept|welcome|consider) (?:unsolicited |original |previously unpublished )?(?:short stories|short fiction|fiction submissions)|submit (?:your |a )?(?:story|fiction|manuscript) (?:via|through|using|to))\b",t):
+        return 'likely','Official guidelines indicate fiction submission route; current window unconfirmed'
+    return status,evidence
 
 # Candidate public feeds. Announcements are leads, never certified open.
 FEEDS=[('Horror Tree','https://horrortree.com/feed/'),('Authors Publish','https://authorspublish.com/feed/'),('Publishing ... and Other Forms of Insanity','https://publishedtodeath.blogspot.com/feeds/posts/default?alt=rss')]
@@ -147,7 +169,7 @@ def main():
     existing={r['id']:r for r in rows}
     for name,url,genres in SOURCES:
         ident='market-'+re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')
-        existing.setdefault(ident,dict(id=ident,name=name,url=url,genres=genres.split('|'),minWords=None,maxWords=None,paid=None,payment=None,fee=None,deadline=None,verified=None,status='review'))
+        existing.setdefault(ident,dict(id=ident,name=name,url=url,genres=genres.split('|'),minWords=None,maxWords=None,paid=None,payment=None,fee=None,deadline=None,verified=None,status='review',added=TODAY))
         existing[ident]['url']=url
     discover(existing)
     enrich_anthologies(existing)
@@ -156,7 +178,9 @@ def main():
             r['status']='closed' if r.get('duplicateOf') or (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(r['published'])).days>30 else 'review'
             continue
         if not r['id'].startswith('market-') and r.get('deadline') and r['deadline']<TODAY: r['status']='closed'; continue
-        r.setdefault('added',TODAY)
+        # Legacy markets without creation dates must not be counted as new.
+        r.setdefault('firstSeenUnknown',not bool(r.get('added')))
+        previous=r.get('status')
         r['checked']=TODAY
         try:
             page=fetch(r['url']); r['sourceHealth']='reachable'
@@ -173,6 +197,7 @@ def main():
             
             for k in r.get('extractedKeys',[]): r[k]=None
             r['status']='review'; r['evidence']=str(e); r['verified']=None; r['sourceHealth']='unavailable'; print(r['name'],str(e))
+        if previous != r.get('status'): r['statusChanged']=TODAY
         print(r['name'],r['status'],r.get('evidence'))
     from collections import Counter
     print('Status totals:',dict(Counter(r.get('status') for r in existing.values())))

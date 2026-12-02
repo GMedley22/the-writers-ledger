@@ -74,6 +74,33 @@ def discover(existing):
             print('Feed checked:',source)
         except Exception as e: print('Feed unavailable:',source,str(e))
 
+
+def extract(text):
+    """Conservative extraction; conflicting matches are omitted."""
+    out={}
+    def unique(pattern):
+        matches=list(re.finditer(pattern,text,re.I))
+        vals={m.group(0).lower() for m in matches}
+        return matches[0] if len(vals)==1 else None
+    m=unique(r'\b([\d,]+)\s*(?:–|—|-|to)\s*([\d,]+)\s+words\b')
+    if m:
+        a,b=[int(x.replace(',','')) for x in m.groups()]
+        if 0<a<=b<=1000000: out.update(minWords=a,maxWords=b)
+    m=unique(r'\b(?:pay(?:s|ment)?\s*(?:is|of|:)?\s*)(?:\$\s*\d+(?:\.\d+)?|\d+(?:\.\d+)?\s*(?:cents|¢))\s*(?:per word|/word)')
+    if m and not re.search(r'\b(?:unpaid|no payment|non-paying|prize|winner)\b',text,re.I): out.update(payment=m.group(0),paid=True)
+    if re.search(r'\b(?:no submission fees?|no reading fees?|no entry fees?)\b',text,re.I) and not re.search(r'\b(?:submission|reading|entry) fee\s*(?:of|is|:)?\s*\$',text,re.I): out['fee']=0
+    for key,term in [('reprints','reprints'),('simultaneous','simultaneous submissions')]:
+        yes=re.search(r'\b'+term+r'\s+(?:are\s+)?(?:accepted|allowed|welcome)\b',text,re.I)
+        no=re.search(r'\b(?:no '+term+r'|'+term+r'\s+(?:are\s+)?not\s+(?:accepted|allowed))\b',text,re.I)
+        if bool(yes)!=bool(no): out[key]='Yes' if yes else 'No'
+    for key,label in [('deadline',r'(?:submission deadline|submissions close|deadline)'),('opens',r'(?:submissions open|submission period opens)')]:
+        m=unique(label+r'\s*(?:is|on|:)?\s*([A-Za-z]+\s+\d{1,2},?\s+20\d{2})')
+        if m:
+            for fmt in ('%B %d %Y','%b %d %Y'):
+                try: out[key]=dt.datetime.strptime(m.group(1).replace(',',''),fmt).date().isoformat(); break
+                except ValueError: pass
+    return out
+
 def main():
     rows=json.loads(P.read_text())
     existing={r['id']:r for r in rows}
@@ -85,15 +112,22 @@ def main():
         if r.get('kind')=='lead':
             r['status']='closed' if (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(r['published'])).days>30 else 'review'
             continue
-        if r.get('deadline') and r['deadline']<TODAY: r['status']='closed'; continue
+        if not r['id'].startswith('market-') and r.get('deadline') and r['deadline']<TODAY: r['status']='closed'; continue
         r['checked']=TODAY
         try:
-            status,evidence=classify(fetch(r['url']))
-            r['status']=status; r['evidence']=evidence; r['verified']=TODAY if evidence else None
+            page=fetch(r['url'])
+            status,evidence=classify(page)
+            if r['id'].startswith('market-'):
+                for k in r.get('extractedKeys',[]): r[k]=None
+                fields=extract(page); r.update(fields); r['extractedKeys']=list(fields)
+                if r.get('deadline') and r['deadline']<TODAY: status='closed'
+                elif r.get('opens') and r['opens']>TODAY: status='upcoming'
+                r['detailsSource']='Automated extraction from guidelines; confirm before submitting'
+            r['status']=status; r['evidence']=evidence; r['verified']=TODAY if evidence and status in ('open','closed') else None
         except Exception as e:
+            
+            for k in r.get('extractedKeys',[]): r[k]=None
             r['status']='review'; r['evidence']=None; r['verified']=None; print(r['name'],str(e))
         print(r['name'],r['status'])
     P.write_text(json.dumps(list(existing.values()),ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__': main()
-
-  

@@ -1854,18 +1854,19 @@
     "added": "2026-12-02",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "status": "likely",
+    "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/ac-dc-journal-for-the-bent-aV8K5",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "currently accepting submissions; verify category and eligibility on portal",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "statusChanged": "2026-12-03"
+    "statusChanged": "2026-12-03",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-f2064fe7e40b0b65933d",
@@ -1943,7 +1944,8 @@
       "simultaneous"
     ],
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-e2e0aa298be02c7bb2dd",
@@ -1994,7 +1996,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-7a7bcb9f15c29ce396bc",
@@ -2012,12 +2015,13 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/biblioasis-VgJP4",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-54579add2a0af91763f0",
@@ -2062,7 +2066,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/blinkerlit-1GPF8",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -2070,7 +2074,8 @@
       "fee"
     ],
     "fee": 0,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-0789d600733c015ca019",
@@ -2122,7 +2127,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-e910d14be055fb3aa5aa",
@@ -2244,7 +2250,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-602449e673bbd8edbc4b",
@@ -2536,12 +2543,13 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/feisty-women-fiction-0EG3J",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-4fa0383e6bba4ceaa51e",
@@ -2588,7 +2596,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-7761694f3e739fb2bd5b",
@@ -2664,7 +2673,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-6172d7739e5373c75c52",
@@ -3203,7 +3213,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/lycan-valley-press-publications-Ry4X3",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -3215,7 +3225,8 @@
     "minWords": 17500,
     "maxWords": 30000,
     "reprints": "No",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-30763ad40f858532c3e0",
@@ -3265,7 +3276,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-d53f2ecae1c7ff115662",
@@ -3492,7 +3504,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-9ead56188aa82f8bf7d6",
@@ -3515,7 +3528,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-25ec1d71c2d09d6285bf",
@@ -3868,7 +3882,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-2f39c06a4bec8e23935f",
@@ -4150,7 +4165,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-0cfee1bd098725998823",
@@ -4366,9 +4382,12 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/flash-fiction-OJBWS",
     "lastListed": "2026-12-03",
     "status": "review",
-    "sourceHealth": "unknown",
+    "sourceHealth": "reachable",
     "verified": null,
-    "evidence": "Directory listing only; individual page not checked"
+    "evidence": "Individual categories listed separately",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
   },
   {
     "id": "portal-102146f340418648177c",
@@ -4615,9 +4634,12 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/space-and-time-nDoUw",
     "lastListed": "2026-12-03",
     "status": "review",
-    "sourceHealth": "unknown",
+    "sourceHealth": "reachable",
     "verified": null,
-    "evidence": "Directory listing only; individual page not checked"
+    "evidence": "No explicit current availability on individual page",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
   },
   {
     "id": "portal-4521b59f8cdf611590a1",
@@ -4656,9 +4678,12 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/thin-places-literary-journal-DGBXu",
     "lastListed": "2026-12-03",
     "status": "review",
-    "sourceHealth": "unknown",
+    "sourceHealth": "reachable",
     "verified": null,
-    "evidence": "Directory listing only; individual page not checked"
+    "evidence": "No explicit current availability on individual page",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
   },
   {
     "id": "portal-6d367ce4fe3a775db271",
@@ -4697,9 +4722,12 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/up-north-literary-journal-Rgcmu",
     "lastListed": "2026-12-03",
     "status": "review",
-    "sourceHealth": "unknown",
+    "sourceHealth": "reachable",
     "verified": null,
-    "evidence": "Directory listing only; individual page not checked"
+    "evidence": "No explicit current availability on individual page",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
   },
   {
     "id": "portal-64f71dcb891834ec83b1",
@@ -5587,6 +5615,178 @@
     "name": "Broad Ripple Review — Open Reading Period - Flash Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
     "url": "https://duotrope.com/duosuma/submit/broad-ripple-review-vGnmj",
     "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=YqIMj4k-vGnmj-YrYAy0d",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-b535880d903d485896e7",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-7a7bcb9f15c29ce396bc",
+    "fee": 0,
+    "name": "Biblioasis — Fiction Free Open",
+    "url": "https://duotrope.com/duosuma/submit/biblioasis-VgJP4",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=ATAJUGM-VgJP4-DaEYC51",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-8eac5c131fc08421c7e6",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-7ce2d251e12b60a7a46b",
+    "fee": 0,
+    "name": "AC | DC: A Journal for the Bent — Fiction, Poetry, Creative Nonfiction, Visual Art Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/ac-dc-journal-for-the-bent-aV8K5",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=EL1jxjm-aV8K5-ctNi0vH",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-aae0259356c12f7a47cb",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-822c2163d40534fab3e2",
+    "fee": 0,
+    "name": "Flash Fiction — Flash Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/flash-fiction-OJBWS",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=V5Om3Sw-OJBWS-ei0287K",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-1b06984276668e0ab3b7",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-855b7224ae5a6cba05c7",
+    "fee": 0,
+    "maxWords": 1500,
+    "minWords": 1500,
+    "name": "BlinkerLit — \"Encouragement\" themed Fiction, 1,500 words max Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/blinkerlit-1GPF8",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=aHcMxjw-1GPF8-5q1b7MZ",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee",
+      "maxWords",
+      "minWords"
+    ]
+  },
+  {
+    "id": "call-ee62e8eb9439468d5fa4",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-9150a9f875d963bb08ae",
+    "minWords": 17500,
+    "maxWords": 30000,
+    "reprints": "No",
+    "fee": 0,
+    "name": "Lycan Valley Press Publications — Horror, Thriller, Pulp Novella Free Open",
+    "url": "https://duotrope.com/duosuma/submit/lycan-valley-press-publications-Ry4X3",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=n1cyUS9-Ry4X3-T5IPs2P",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "minWords",
+      "maxWords",
+      "reprints",
+      "fee"
+    ]
+  },
+  {
+    "id": "call-9ecd1ef03b20e6a75c80",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-9150a9f875d963bb08ae",
+    "fee": 0,
+    "name": "Lycan Valley Press Publications — Quantum Corsets Queer Fiction Free Open",
+    "url": "https://duotrope.com/duosuma/submit/lycan-valley-press-publications-Ry4X3",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=Ydcj8j9-Ry4X3-0HN283k",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-fc071999fd7d3405b648",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-9fba479f630ce814365a",
+    "fee": 0,
+    "name": "Feisty Women - Fiction — Feisty Women Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/feisty-women-fiction-0EG3J",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=a1D5jM5-0EG3J-0aErHv6",
     "genres": [
       "Unclassified"
     ],

@@ -170,6 +170,15 @@ def extract(text):
     if m:
         a,b=[int(x.replace(',','')) for x in m.groups()]
         if 0<a<=b<=1000000: out.update(minWords=a,maxWords=b)
+    # Extract explicit one-sided limits only when no complete range was found.
+    if 'minWords' not in out and 'maxWords' not in out:
+        for key,pattern in [('maxWords',r'\b(?:up to|no more than|maximum(?: of)?|at most)\s+([\d,]+)\s+words\b'),('minWords',r'\b(?:at least|minimum(?: of)?|no fewer than)\s+([\d,]+)\s+words\b')]:
+            match=unique(pattern)
+            if match:
+                n=int(match.group(1).replace(',',''))
+                if 0<n<=1000000: out[key]=n
+        if out.get('minWords',0)>out.get('maxWords',1000000):
+            out.pop('minWords',None); out.pop('maxWords',None)
     m=unique(r'\b(?:pay(?:s|ment)?\s*(?:is|of|:)?\s*)(?:\$\s*\d+(?:\.\d+)?|\d+(?:\.\d+)?\s*(?:cents|¢))\s*(?:per word|/word)')
     if m and not re.search(r'\b(?:unpaid|no payment|non-paying|prize|winner)\b',text,re.I): out.update(payment=m.group(0),paid=True)
     flat=unique(r'\b(?:pay(?:s|ment)?\s*(?:is|of|:)?\s*)?\$\s*\d+(?:\.\d+)?\s*(?:USD\s*)?per\s+(?:accepted\s+)?(?:story|piece|manuscript)\b')
@@ -319,11 +328,11 @@ def structured_calls(html,url):
             target=urllib.parse.urljoin(url,href); u=urllib.parse.urlsplit(target)
             if u.scheme!='https' or u.netloc not in ('duotrope.com','www.duotrope.com'): continue
             fields=extract(title+' '+body)
-            m=re.search(r'\b(up to |maximum |max )?([\d,]+) words\b',title,re.I)
-            if m:
-                n=int(m[2].replace(',','')); fields['maxWords']=n
-                if re.search(r'\b(?:exactly|precisely)\s+'+re.escape(m[2])+r'\s+words',title,re.I): fields['minWords']=n
-                if re.search(r'\b(?:up to|maximum|max)\b',title,re.I): fields.pop('minWords',None)
+            # Bare numbers are ambiguous; preserve explicit ranges and bounds.
+            m=re.search(r'\b(?:exactly|precisely)\s+([\d,]+)\s+words\b',title,re.I)
+            if m and 'minWords' not in fields and 'maxWords' not in fields:
+                n=int(m[1].replace(',',''))
+                if 0<n<=1000000: fields.update(minWords=n,maxWords=n)
             if re.search(r'\bfree\b',title,re.I) and not re.search(r'\b(?:fee required|charges fees)\b',title,re.I): fields['fee']=0
             if fields.get('deadline','9999')<TODAY or fields.get('opens','0000')>TODAY: continue
             calls.append((title,target,fields)); break

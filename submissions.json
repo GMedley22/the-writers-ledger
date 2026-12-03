@@ -2095,7 +2095,8 @@
     ],
     "minWords": 50,
     "maxWords": 75,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-77b7dedc4f5f4d31c326",
@@ -2284,7 +2285,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-227b6c2bd3bc81d7d2e2",
@@ -2312,7 +2314,8 @@
     ],
     "minWords": 1000,
     "maxWords": 5000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-b51056bf655b6f172b92",
@@ -2461,7 +2464,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-da50ab6cb87be31e166c",
@@ -2750,7 +2754,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-76907b3ba8d4b3c03458",
@@ -2911,7 +2916,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/incensepunk-magazine-Dgl9s",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -2923,7 +2928,8 @@
     "minWords": 4000,
     "maxWords": 6000,
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-1c273b7cb691d07b981b",
@@ -2941,12 +2947,13 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/inkhorn-review-iGX4p",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-545723c68c0670f1fbed",
@@ -3006,7 +3013,8 @@
     ],
     "minWords": 1000,
     "maxWords": 5000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-6cf32332eac0b7c817b3",
@@ -3204,7 +3212,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/macrame-literary-journal-vY9pM",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -3212,7 +3220,8 @@
       "deadline"
     ],
     "deadline": "2027-11-30",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-9697d4ce51a210810557",
@@ -3511,7 +3520,8 @@
     ],
     "minWords": 15000,
     "maxWords": 120000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-af203e4a000fd11482ce",
@@ -3715,7 +3725,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-54620b8c0ee594610fa7",
@@ -3858,7 +3869,8 @@
     ],
     "simultaneous": "Yes",
     "deadline": "2027-02-27",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-5c08ba9a0094d00ce39f",
@@ -3937,7 +3949,8 @@
     ],
     "minWords": 1000,
     "maxWords": 7000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-f21177dbf2435597fe93",
@@ -4057,7 +4070,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-5b092fe9559943d37af8",
@@ -4134,7 +4148,8 @@
     ],
     "minWords": 250,
     "maxWords": 1000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "lead-9674545170c344ea31f3",
@@ -4181,5 +4196,680 @@
     ],
     "simultaneous": "Yes",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+  },
+  {
+    "id": "portal-ddb75c0ed6f95a40354e",
+    "name": "The Bookish Magazine",
+    "url": "https://duotrope.com/duosuma/submit/the-bookish-magazine-NGmuJ",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-bookish-magazine-NGmuJ",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-12bcc8481cbf10c1be5f",
+    "name": "Bright Flash Literary Review",
+    "url": "https://duotrope.com/duosuma/submit/bright-flash-literary-review-iIgig",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/bright-flash-literary-review-iIgig",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "reachable",
+    "verified": null,
+    "evidence": "Individual categories listed separately",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "portal-72c8ab84534f98ab2e3a",
+    "name": "Broad Ripple Review",
+    "url": "https://duotrope.com/duosuma/submit/broad-ripple-review-vGnmj",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/broad-ripple-review-vGnmj",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-211760e1157bab6b2b24",
+    "name": "The Brussels Review",
+    "url": "https://duotrope.com/duosuma/submit/the-brussels-review-IcwMz",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-brussels-review-IcwMz",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "reachable",
+    "verified": null,
+    "evidence": "Individual categories listed separately",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "portal-cbbd3fb5a2efbd51c7a7",
+    "name": "Children's Picture Books for writers",
+    "url": "https://duotrope.com/duosuma/submit/childrens-picture-books-writers-nRgxX",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/childrens-picture-books-writers-nRgxX",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-ad05e7d7ec75177c6ea5",
+    "name": "Emergent Reader Books for Children",
+    "url": "https://duotrope.com/duosuma/submit/emergent-reader-books-children-tIGXz",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/emergent-reader-books-children-tIGXz",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-822c2163d40534fab3e2",
+    "name": "Flash Fiction",
+    "url": "https://duotrope.com/duosuma/submit/flash-fiction-OJBWS",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/flash-fiction-OJBWS",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-102146f340418648177c",
+    "name": "Flash Fiction Collections",
+    "url": "https://duotrope.com/duosuma/submit/flash-fiction-collections-noJBg",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/flash-fiction-collections-noJBg",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "reachable",
+    "verified": null,
+    "evidence": "Individual categories listed separately",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "portal-6f3784d6be8540cf8c5f",
+    "name": "The Itch Press Anthologies",
+    "url": "https://duotrope.com/duosuma/submit/the-itch-press-anthologies-LjZPj",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-itch-press-anthologies-LjZPj",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-c525c148b16ba9a9e3e0",
+    "name": "Loblolly Press",
+    "url": "https://duotrope.com/duosuma/submit/loblolly-press-hJgJP",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/loblolly-press-hJgJP",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-5ff4991f6621a282d773",
+    "name": "The Markaz Review",
+    "url": "https://duotrope.com/duosuma/submit/the-markaz-review-OGqkp",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-markaz-review-OGqkp",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-066b2a0aada34bb71099",
+    "name": "moocat.net",
+    "url": "https://duotrope.com/duosuma/submit/moocat-net-IGpZw",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/moocat-net-IGpZw",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "reachable",
+    "verified": null,
+    "evidence": "Fiction eligibility not established on individual page",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "portal-62b816a328451b1de216",
+    "name": "Neon & Smoke",
+    "url": "https://duotrope.com/duosuma/submit/neon-and-smoke-NJNsw",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/neon-and-smoke-NJNsw",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-fc34b9829430f2061389",
+    "name": "Norncrafts's Website",
+    "url": "https://duotrope.com/duosuma/submit/norncraftss-website-dJpMm",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/norncraftss-website-dJpMm",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-bda691cedb9230d15ad6",
+    "name": "The North Lit Review",
+    "url": "https://duotrope.com/duosuma/submit/the-north-lit-review-TgbDU",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/the-north-lit-review-TgbDU",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-55cb03b4f60d428bf8a1",
+    "name": "The Orison Prizes in Poetry & Fiction",
+    "url": "https://duotrope.com/duosuma/submit/orison-prizes-poetry-fiction-eyhfu",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/orison-prizes-poetry-fiction-eyhfu",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-65a75ff4655d775362a6",
+    "name": "Rock Salt Journal",
+    "url": "https://duotrope.com/duosuma/submit/rock-salt-journal-iGZxk",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/rock-salt-journal-iGZxk",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-dd40f35e9e2e9c5575a4",
+    "name": "Salvation South",
+    "url": "https://duotrope.com/duosuma/submit/salvation-south-VokSv",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/salvation-south-VokSv",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-7a6933cc64c3bdfa6763",
+    "name": "Space and Time",
+    "url": "https://duotrope.com/duosuma/submit/space-and-time-nDoUw",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/space-and-time-nDoUw",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-4521b59f8cdf611590a1",
+    "name": "Sunspot Literary Journal",
+    "url": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-84b2404a5305652d48be",
+    "name": "Thin Places Literary Journal",
+    "url": "https://duotrope.com/duosuma/submit/thin-places-literary-journal-DGBXu",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/thin-places-literary-journal-DGBXu",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-6d367ce4fe3a775db271",
+    "name": "Unbound Ink Literary Magazine",
+    "url": "https://duotrope.com/duosuma/submit/unbound-ink-literary-magazine-ajJzX",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/unbound-ink-literary-magazine-ajJzX",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-8f6f52a5eaedb035d8a6",
+    "name": "Up North Literary Journal",
+    "url": "https://duotrope.com/duosuma/submit/up-north-literary-journal-Rgcmu",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/up-north-literary-journal-Rgcmu",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-64f71dcb891834ec83b1",
+    "name": "Velox Books",
+    "url": "https://duotrope.com/duosuma/submit/velox-books-OGjzQ",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/velox-books-OGjzQ",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "unknown",
+    "verified": null,
+    "evidence": "Directory listing only; individual page not checked"
+  },
+  {
+    "id": "portal-29eb42d911649ed08f4b",
+    "name": "Wandering Aengus Press",
+    "url": "https://duotrope.com/duosuma/submit/wandering-aengus-press-NtMFK",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/wandering-aengus-press-NtMFK",
+    "lastListed": "2026-12-03",
+    "status": "review",
+    "sourceHealth": "reachable",
+    "verified": null,
+    "evidence": "No explicit current availability on individual page",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "call-772841f4bd3c932cdf18",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-0dd2ca61491a31e9f5ac",
+    "fee": 0,
+    "name": "Incensepunk Magazine — Flash Fiction Free Open",
+    "url": "https://duotrope.com/duosuma/submit/incensepunk-magazine-Dgl9s",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=cCLg8g2-Dgl9s-lIv5eir",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-e2f9f1e9199aca3475c4",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-0dd2ca61491a31e9f5ac",
+    "minWords": 4000,
+    "maxWords": 6000,
+    "fee": 0,
+    "name": "Incensepunk Magazine — Short Fiction Free Open",
+    "url": "https://duotrope.com/duosuma/submit/incensepunk-magazine-Dgl9s",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=EVRG38F-Dgl9s-lIv5eir",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "minWords",
+      "maxWords",
+      "fee"
+    ]
+  },
+  {
+    "id": "call-90c6f9cbf623f1b5b169",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-102146f340418648177c",
+    "fee": 0,
+    "name": "Flash Fiction Collections — Flash Fiction Collections Open Call Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/flash-fiction-collections-noJBg",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=0L5TGj2-noJBg-QynDO6o",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-5b6d16f9fc60f84a9939",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-12bcc8481cbf10c1be5f",
+    "fee": 0,
+    "name": "Bright Flash Literary Review — Flash and Short Fiction, Memoir, Rolling Submissions, No Theme Free Open",
+    "url": "https://duotrope.com/duosuma/submit/bright-flash-literary-review-iIgig",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=6VOqh8w-iIgig-T1lTVID",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-a1a41ba47d8fa9217688",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-1c273b7cb691d07b981b",
+    "name": "Inkhorn Review — Micro Fiction Fee: usd $5.00 Open",
+    "url": "https://duotrope.com/duosuma/submit/inkhorn-review-iGX4p",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=16h737J-iGX4p-0v5RYd5",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": []
+  },
+  {
+    "id": "call-6786d10c4449e8588bf7",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-211760e1157bab6b2b24",
+    "simultaneous": "Yes",
+    "name": "The Brussels Review — Fiction Fee: eur €5.00 Open",
+    "url": "https://duotrope.com/duosuma/submit/the-brussels-review-IcwMz",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=ENTjQ8Y-IcwMz-HCVqyID",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "simultaneous"
+    ]
+  },
+  {
+    "id": "call-d69953d770f08862a7e3",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-30763ad40f858532c3e0",
+    "fee": 0,
+    "name": "Macrame Literary Journal — Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/macrame-literary-journal-vY9pM",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=TRr5Fgt-vY9pM-TNA7Kj2",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-95b6ee42068138e7ee77",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-30763ad40f858532c3e0",
+    "fee": 0,
+    "name": "Macrame Literary Journal — Micro-Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/macrame-literary-journal-vY9pM",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=DInI8gj-vY9pM-TNA7Kju",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
   }
 ]

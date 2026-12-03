@@ -220,7 +220,7 @@
       "Adventure"
     ],
     "minWords": null,
-    "maxWords": null,
+    "maxWords": 14999,
     "paid": null,
     "payment": null,
     "fee": null,
@@ -229,7 +229,9 @@
     "status": "likely",
     "checked": "2026-12-03",
     "evidence": "Official guidelines provide fiction submission by email",
-    "extractedKeys": [],
+    "extractedKeys": [
+      "maxWords"
+    ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "added": null,
     "sourceHealth": "reachable",
@@ -903,7 +905,7 @@
       "Horror"
     ],
     "minWords": null,
-    "maxWords": null,
+    "maxWords": 1499,
     "paid": null,
     "payment": null,
     "fee": null,
@@ -913,7 +915,9 @@
     "added": null,
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "extractedKeys": [],
+    "extractedKeys": [
+      "maxWords"
+    ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "we are currently closed",
     "firstSeenUnknown": true,
@@ -1345,7 +1349,7 @@
       "Literary fiction"
     ],
     "minWords": null,
-    "maxWords": null,
+    "maxWords": 999,
     "paid": null,
     "payment": null,
     "fee": null,
@@ -1357,7 +1361,9 @@
     "evidence": "Official schedule excludes December",
     "sourceHealth": "reachable",
     "firstSeenUnknown": true,
-    "extractedKeys": [],
+    "extractedKeys": [
+      "maxWords"
+    ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "statusChanged": "2026-12-02",
     "creationDateV21": true
@@ -5068,10 +5074,20 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "minWords",
       "maxWords",
-      "deadline"
-    ]
+      "minWords",
+      "fee",
+      "simultaneous",
+      "deadline",
+      "reprints"
+    ],
+    "detailChecked": "2026-12-03",
+    "fee": 20.0,
+    "reprints": "No",
+    "simultaneous": "Yes",
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=eLHnG8K-R07iK-d1DBhGw",
+    "requirementsEvidence": "The Plentitudes: 2027 Plentitudes Prizes for Fiction | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In The Plentitudes: 2027 Plentitudes Prizes for Fiction Fee: usd $20.00 Deadline: Thursday, December 31, 2026 11:59 PM UTC (in 28 days) . We are seeking submissions of short stories for The 2027 Plentitudes Prizes in Fiction . We are looking for pieces that are aligned with our philosophy: we believe in the power of writing—in its plentitudes of forms, styles, and modes of exploration—to move the spirit, shift the gaze, and offer new perspectives. We publish works from diverse contributors, from emerging writers to more established ones, and we especially love writing offering fresh perspectives and for the now. LGBTQ, BIPOC, and Disabled writers are particularly encouraged to submit. We are an international and multicultural journal, and welcome works from writers from all over the world. Guidelines: Short Stories of 1,000 - 5,000 words, double-spaced, 12 pt. font. Unpublished work only. No AI-generated works unless the specific usage is fully disclosed and acknowledged. Simultaneous submissions permitted but please inform us as soon as you place the piece elsewhere. Format: .doc, .pdf, or .docx file. We are a not-for-profit journal; to cover our administrative costs, we charge a reading fee of $20 per submission. Winners in each genre will receive $1,000; second-place winners will receive $300; and third-place winners will receive $200. Winners will be notified by email in March 2027 and published in the Journal's Spring 2027 Issue. Our Fiction Guest Judge is P. Paramita , author of the novel APPETITE—named one of 2026's most anticipated titles by Debutiful and Electric Literature . Learn more at: www.theplentitudes.com/prizes ",
+    "detailEnriched": "2026-12-03"
   },
   {
     "id": "call-cd8243faf250dc64175a",
@@ -5111,7 +5127,8 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-2f7bd1f3c15fa17b55aa",
@@ -5134,7 +5151,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "simultaneous"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-36b183a719c16c814a88",
@@ -5161,7 +5179,8 @@
       "minWords",
       "maxWords",
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-e7897aef71e8700bd199",
@@ -5307,7 +5326,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-24b6bfb6f7168216c2f7",
@@ -5336,7 +5356,8 @@
       "simultaneous",
       "maxWords",
       "minWords"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-83d90e67180e1ed5334d",
@@ -5443,7 +5464,8 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-707bd29a0841ff07358e",
@@ -5483,7 +5505,16 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [
+      "reprints",
+      "simultaneous"
+    ],
+    "detailChecked": "2026-12-03",
+    "reprints": "No",
+    "simultaneous": "Yes",
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=5C0n9GS-V54G9-6EqHCcQ",
+    "requirementsEvidence": "Gavialidae: Poetry and Flash Fiction | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Gavialidae: Poetry and Flash Fiction Fee: usd $3.50 Please submit any unsolicited poetry or flash fiction (stories spanning roughly 1-2 pages) you wish to be considered for publication in Gavialidae . Categories: Fiction/Poetry Translations: Permitted. File types: .docx, .pages Number of Pieces: Up to 10 pieces per submission. Single File: Required . All pieces must be submitted in a single file. Anonymous submissions are not required. Simultaneous submissions are allowed. Reprints are not allowed. Multiple entries are not allowed. AI-assisted works are not allowed. Return to overview / See other calls You are not logged in . You need to log in before you can submit. Sign up if you haven't already. (A subscription is not required to submit.) Cookie Consent: This site uses secure first-party cookies for essential, preference-setting, and statistical purposes. We do not use any marketing, advertising, or third-party cookies. Read our full cookie policy . Accept All Cookies Allow Essential Cookies Only Powered by Duosuma: Duotrope's Submission Manager About Duosuma | How to Submit | Get Help | Opportunities Go to Duotrope, our writers' resource | About Duotrope Terms of Use | Your Data Rights Privacy Policy | Cookies Policy Links for Gavialidae Go to their website See Duotrope listing",
+    "detailEnriched": "2026-12-03"
   },
   {
     "id": "call-0960023f30279c5eed45",
@@ -5503,7 +5534,8 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-d5ede2912913db5431f0",
@@ -5576,7 +5608,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-a4bd40bf388d6705aa77",
@@ -5622,7 +5655,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "simultaneous"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-f0219e03f5fc7438ab18",
@@ -5668,7 +5702,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-23074d5de2e59a549c05",
@@ -5691,7 +5726,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-b535880d903d485896e7",
@@ -5787,7 +5823,8 @@
       "fee",
       "maxWords",
       "minWords"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-ee62e8eb9439468d5fa4",
@@ -5928,7 +5965,8 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-c77311da5020ca3951bf",
@@ -6007,7 +6045,8 @@
       "maxWords",
       "deadline",
       "opens"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-00ef8a5c0d4606df7521",
@@ -6032,7 +6071,8 @@
     "extractedKeys": [
       "minWords",
       "maxWords"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-5512d48dabd818428869",
@@ -6052,7 +6092,8 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-ee9484351e9c06bb85e6",
@@ -6098,7 +6139,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "simultaneous"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "lead-ade8b939860d0de3186a",
@@ -6141,7 +6183,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-2572107321e7e97e1f5a",
@@ -6164,7 +6207,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-dd6d6acfc7de1cb03c7f",
@@ -6212,7 +6256,8 @@
     "extractedKeys": [
       "reprints",
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-8e7f9fce4eb00f034724",
@@ -6258,7 +6303,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "simultaneous"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-41190b1879f383984555",
@@ -6281,7 +6327,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-23811a255d649d11dd59",
@@ -6304,7 +6351,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-611c8b82f0d8d25468ec",
@@ -6615,7 +6663,7 @@
       "Fantasy"
     ],
     "minWords": null,
-    "maxWords": null,
+    "maxWords": 4999,
     "paid": null,
     "payment": null,
     "fee": null,
@@ -6629,7 +6677,8 @@
     "sourceHealth": "reachable",
     "reprints": "Yes",
     "extractedKeys": [
-      "reprints"
+      "reprints",
+      "maxWords"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "Official submission status open; short fiction explicitly welcomed",

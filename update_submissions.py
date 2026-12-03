@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/2.3'
+AGENT='WritersLedgerPersonalMonitor/2.4'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -200,7 +200,8 @@ def discover_portals(existing):
             if u.scheme!='https' or u.netloc not in ('duotrope.com','www.duotrope.com'): continue
             if not re.search(r'/duosuma/(?:submit|project)/[^/]+',u.path,re.I): continue
             if re.search(r'/duosuma/submit/(?:opportunities|calendar|login|register|help|about)(?:/|$)',u.path,re.I): continue
-            if not re.search(r'\d',u.path) or len(title)<3 or len(title)>180: continue
+            if not re.search(r'-[A-Za-z0-9]{4,}$',u.path) and not re.search(r'\d',u.path): continue
+            if len(title)<3 or len(title)>180: continue
             if title.lower() in ('submit','submit now','learn more','read more','details'): continue
             url=urllib.parse.urlunsplit((u.scheme,u.netloc,u.path,u.query,''))
             if url in seen: continue
@@ -233,32 +234,76 @@ def individual_status(page):
     if opened: return 'likely',opened.group(0)+'; verify category and eligibility on portal'
     return 'review','No explicit current availability on individual page'
 
+class CallSections(HTMLParser):
+    """Collect heading-scoped calls and their submit links, not whole-page keywords."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True); self.sections=[]; self.current=None; self.heading=None; self.anchor=None; self.skip=0
+    def handle_starttag(self,tag,attrs):
+        d=dict(attrs)
+        if tag in ('script','style','noscript','del'): self.skip+=1
+        if self.skip: return
+        if tag in ('h1','h2','h3','h4'):
+            self.heading=tag; self.current={'title':[], 'body':[], 'links':[]}; self.sections.append(self.current)
+        if tag=='a' and self.current is not None: self.anchor=[d.get('href',''),[]]
+        if self.heading and tag in ('span','i','img'):
+            for k in ('title','aria-label','alt'):
+                if d.get(k): self.current['title'].append(d[k])
+    def handle_endtag(self,tag):
+        if tag in ('script','style','noscript','del'): self.skip=max(0,self.skip-1); return
+        if self.skip: return
+        if tag==self.heading: self.heading=None
+        if tag=='a' and self.anchor is not None:
+            self.current['links'].append(self.anchor); self.anchor=None
+    def handle_data(self,data):
+        if self.skip or self.current is None: return
+        self.current['title' if self.heading else 'body'].append(data)
+        if self.anchor is not None: self.anchor[1].append(data)
+
+def structured_calls(html,url):
+    parser=CallSections(); parser.feed(html); calls=[]
+    for section in parser.sections:
+        title=' '.join(' '.join(section['title']).split()); body=' '.join(' '.join(section['body']).split())
+        if not re.search(r'\bopen\b',title,re.I) or re.search(r'\b(?:closed|not open|upcoming|quick links)\b',title,re.I): continue
+        if not re.search(r'\b(?:fiction|short stor(?:y|ies)|horror stor(?:y|ies)|novellas?|novels?|drabbles?)\b',title,re.I): continue
+        if re.search(r'\b(?:nonfiction|non-fiction|non fiction)\b',title,re.I) and not re.search(r'(?<!non)\bfiction\b',title,re.I): continue
+        for href,label in section['links']:
+            if ' '.join(' '.join(label).split()).lower() not in ('submit','submit now'): continue
+            if not href or href.startswith('#'): continue
+            target=urllib.parse.urljoin(url,href); u=urllib.parse.urlsplit(target)
+            if u.scheme!='https' or u.netloc not in ('duotrope.com','www.duotrope.com'): continue
+            fields=extract(body)
+            m=re.search(r'\b(up to |maximum |max )?([\d,]+) words\b',title,re.I)
+            if m:
+                n=int(m[2].replace(',','')); fields['maxWords']=n
+                if not m[1]: fields['minWords']=n
+            if re.search(r'\bfree\b',title,re.I) and not re.search(r'\b(?:fee required|charges fees)\b',title,re.I): fields['fee']=0
+            if fields.get('deadline','9999')<TODAY or fields.get('opens','0000')>TODAY: continue
+            calls.append((title,target,fields)); break
+    return calls
+
 def verify_individuals(existing):
     rows=[r for r in existing.values() if r.get('kind')=='portalLead']
-    for r in rows:
-        last=r.get('individualChecked')
-        if not last or (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(last)).days>=PORTAL_MAX_AGE:
-            r.update(status='review',verified=None,sourceHealth='unknown',evidence='Individual verification pending or stale')
-    queue=sorted((r for r in rows if r.get('individualChecked')!=TODAY),key=lambda r:(r.get('individualChecked') or '',r['id']))[:PORTAL_BATCH]
+    for r in existing.values():
+        if r.get('kind')=='portalCall' and r.get('checked')!=TODAY:
+            r.update(status='review',verified=None,sourceHealth='unknown',evidence='Awaiting fresh category verification')
+    queue=sorted((r for r in rows if r.get('structuredChecked')!=TODAY),key=lambda r:(r.get('structuredChecked') or '',r['id']))[:PORTAL_BATCH]
     for r in queue:
-        previous=r.get('status'); r['individualChecked']=TODAY; r['checked']=TODAY
-        for k in r.get('extractedKeys',[]): r[k]=None
-        r['extractedKeys']=[]; r['verified']=None
+        r.update(individualChecked=TODAY,structuredChecked=TODAY,checked=TODAY)
+        for old in existing.values():
+            if old.get('parentPortal')==r['id']: old.update(status='review',verified=None,evidence='Category not confirmed on latest check')
         try:
-            page=fetch(r['url']); r['sourceHealth']='reachable'
-            status,evidence=individual_status(page)
-            fields=extract(page)
-            # Dates can refer to another category; never use them to certify open.
-            if fields.get('deadline','9999')<TODAY or fields.get('opens','0000')>TODAY:
-                if status!='closed': status,evidence='review','Portal contains past deadline or future opening; check scope'
-            r.update(fields); r['extractedKeys']=list(fields)
-            r['detailsSource']='Individual portal text; confirm category, fees and eligibility before submitting'
-            r['status']=status; r['evidence']=evidence
+            html=permitted_get(r['url']); page=Page(); page.feed(html); plain=' '.join(page.parts)
+            calls=structured_calls(html,r['url']); status,evidence=individual_status(plain)
+            r.update(sourceHealth='reachable',status='review' if calls else status,verified=None,evidence=('Individual categories listed separately' if calls else evidence))
+            for title,target,fields in calls:
+                ident='call-'+hashlib.sha256((r['id']+'|'+title).encode()).hexdigest()[:20]
+                child=existing.setdefault(ident,dict(id=ident,added=TODAY,creationDateV21=True,kind='portalCall',parentPortal=r['id']))
+                for k in child.get('extractedKeys',[]): child[k]=None
+                child.update(fields); child.update(name=r['name']+' — '+title,url=r['url'],submissionUrl=target,genres=anthology_genres(r['name']+' '+title),status='open',verified=TODAY,checked=TODAY,sourceHealth='reachable',source='Duosuma individual category',evidence='Fiction category explicitly marked Open with a submission link',extractedKeys=list(fields))
+            print('Structured portal:',r['name'],'confirmed categories:',len(calls))
         except Exception as e:
-            r.update(status='review',sourceHealth='unavailable',evidence=str(e))
-        if previous!=r['status']: r['statusChanged']=TODAY
-        print('Individual portal:',r['name'],r['status'],r['evidence'])
-    print('Individual portal checks:',len(queue),'of',len(rows))
+            r.update(status='review',sourceHealth='unavailable',verified=None,evidence=str(e)); print('Structured portal unavailable:',r['name'],e)
+    print('Structured portal checks:',len(queue),'of',len(rows))
 
 
 def main():
@@ -281,7 +326,7 @@ def main():
     discover_portals(existing)
     verify_individuals(existing)
     for r in existing.values():
-        if r.get('kind')=='portalLead': continue
+        if r.get('kind') in ('portalLead','portalCall'): continue
         if r.get('kind')=='lead':
             r['status']='closed' if r.get('duplicateOf') or (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(r['published'])).days>30 else 'review'
             continue

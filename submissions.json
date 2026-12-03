@@ -1915,7 +1915,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-7e0f489d40c839b244a1",
@@ -2041,7 +2042,8 @@
       "simultaneous"
     ],
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-855b7224ae5a6cba05c7",
@@ -2216,7 +2218,8 @@
     ],
     "minWords": 50,
     "maxWords": 3000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-94b8726a6d705b370ff3",
@@ -2552,12 +2555,13 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/flash-phantoms-Cgdu4",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "Fiction eligibility not established on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-8d33e9bf4514ff2da83a",
@@ -2631,7 +2635,8 @@
     ],
     "minWords": 800,
     "maxWords": 1200,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-8f1be6a57900bbd7806a",
@@ -2731,7 +2736,8 @@
     ],
     "reprints": "No",
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-18154e1ccaf2b84bcc8e",
@@ -2865,7 +2871,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/house-of-long-shadows-DgPg2",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -2875,7 +2881,8 @@
     ],
     "minWords": 2000,
     "maxWords": 10000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-f9968dd969e284f51adc",
@@ -2985,7 +2992,8 @@
     "maxWords": 3000,
     "simultaneous": "No",
     "deadline": "2027-01-11",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-1211012089f942ac7c73",
@@ -3055,7 +3063,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-itch-lit-0jBOk",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -3063,7 +3071,8 @@
       "simultaneous"
     ],
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-64449f01f45dc6a75213",
@@ -3133,7 +3142,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/jitney-books-5g28K",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -3141,7 +3150,8 @@
       "simultaneous"
     ],
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-fa6f4ae767930c00efe7",
@@ -3367,7 +3377,8 @@
     ],
     "minWords": 1000,
     "maxWords": 4000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-b0a2ec2f5f80766a3373",
@@ -3438,7 +3449,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-new-voices-fiction-award-6GP8W",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -3446,7 +3457,8 @@
       "simultaneous"
     ],
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-87324c97c8474bf15b1a",
@@ -3588,7 +3600,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-plentitudes-R07iK",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-02",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -3598,7 +3610,8 @@
     ],
     "minWords": 1000,
     "maxWords": 5000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-ca748a104551472b7368",
@@ -3749,7 +3762,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-30db115e6a73b5f23d06",
@@ -3767,12 +3781,13 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/silver-wings-review-0jXwj",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-42ba970f9d1f109ecd32",
@@ -3795,7 +3810,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-b1dafb09167458c4ef0a",
@@ -4097,7 +4113,8 @@
       "simultaneous"
     ],
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-7e320018678035b0ad9b",
@@ -4188,14 +4205,15 @@
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "individualChecked": "2026-12-03",
     "checked": "2026-12-03",
     "extractedKeys": [
       "simultaneous"
     ],
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-ddb75c0ed6f95a40354e",
@@ -4509,9 +4527,12 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/orison-prizes-poetry-fiction-eyhfu",
     "lastListed": "2026-12-03",
     "status": "review",
-    "sourceHealth": "unknown",
+    "sourceHealth": "reachable",
     "verified": null,
-    "evidence": "Directory listing only; individual page not checked"
+    "evidence": "Individual categories listed separately",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
   },
   {
     "id": "portal-65a75ff4655d775362a6",
@@ -4585,9 +4606,12 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
     "lastListed": "2026-12-03",
     "status": "review",
-    "sourceHealth": "unknown",
+    "sourceHealth": "reachable",
     "verified": null,
-    "evidence": "Directory listing only; individual page not checked"
+    "evidence": "Individual categories listed separately",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
   },
   {
     "id": "portal-84b2404a5305652d48be",
@@ -4859,6 +4883,344 @@
     "name": "Macrame Literary Journal — Micro-Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
     "url": "https://duotrope.com/duosuma/submit/macrame-literary-journal-vY9pM",
     "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=DInI8gj-vY9pM-TNA7Kju",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-83ec7cc41b09e3c49678",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-30db115e6a73b5f23d06",
+    "fee": 0,
+    "name": "Silver Wings Review — Symphony of Heart Poetry Short Story & Art Contest Free Open",
+    "url": "https://duotrope.com/duosuma/submit/silver-wings-review-0jXwj",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=OV079kO-0jXwj-yETXMj7",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-0f18b220a852502dbcc5",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-413d7363341d45969be3",
+    "minWords": 1000,
+    "maxWords": 5000,
+    "deadline": "2026-12-31",
+    "name": "The Plentitudes — 2027 Plentitudes Prizes for Fiction Fee: usd $20.00 Open",
+    "url": "https://duotrope.com/duosuma/submit/the-plentitudes-R07iK",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=eLHnG8K-R07iK-d1DBhGw",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "minWords",
+      "maxWords",
+      "deadline"
+    ]
+  },
+  {
+    "id": "call-cd8243faf250dc64175a",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-4521b59f8cdf611590a1",
+    "name": "Sunspot Literary Journal — Long form fiction, CNF, poetry, graphic novel Fee: usd $6.50 Open",
+    "url": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=oeN1pF2-LIXJW-l5E73x9",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": []
+  },
+  {
+    "id": "call-04c904536e37d431a4e4",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-4521b59f8cdf611590a1",
+    "name": "Sunspot Literary Journal — Flash, poetry, graphic novels, art Fee: usd $5.00 Open",
+    "url": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=TRT1pFx-LIXJW-5EL73Zw",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": []
+  },
+  {
+    "id": "call-2f7bd1f3c15fa17b55aa",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-464e5aa549c86585f3e6",
+    "simultaneous": "Yes",
+    "name": "The New Voices Fiction Award — The 2nd New Voices Fiction Award Fee: usd $15.00 Open",
+    "url": "https://duotrope.com/duosuma/submit/the-new-voices-fiction-award-6GP8W",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=ayR7Mfw-6GP8W-dad248Z",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "simultaneous"
+    ]
+  },
+  {
+    "id": "call-36b183a719c16c814a88",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-487c9031f13f2a1b06f0",
+    "minWords": 2000,
+    "maxWords": 10000,
+    "fee": 0,
+    "name": "House of Long Shadows — Gothic Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/house-of-long-shadows-DgPg2",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=E1V7GgX-DgPg2-dcDh5le",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "minWords",
+      "maxWords",
+      "fee"
+    ]
+  },
+  {
+    "id": "call-e7897aef71e8700bd199",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-48a0abaf56bf5a330856",
+    "simultaneous": "Yes",
+    "fee": 0,
+    "name": "Backsliders — Exvangelical Short Fiction Free Open",
+    "url": "https://duotrope.com/duosuma/submit/backsliders-DjPw9",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=n0t7m9K-DjPw9-qneo10t",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "simultaneous",
+      "fee"
+    ]
+  },
+  {
+    "id": "call-d0314599d977088ce86e",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-4fa0383e6bba4ceaa51e",
+    "maxWords": 100,
+    "minWords": 100,
+    "fee": 0,
+    "name": "Flash Phantoms — Horror stories of 100 words in English Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/flash-phantoms-Cgdu4",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=nI6gzWp-Cgdu4-hQIVDl1",
+    "genres": [
+      "Horror"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "maxWords",
+      "minWords",
+      "fee"
+    ]
+  },
+  {
+    "id": "call-b57bcd68154ded828336",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-4fa0383e6bba4ceaa51e",
+    "maxWords": 1000,
+    "fee": 0,
+    "name": "Flash Phantoms — Horror stories of up to 1,000 words in English Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/flash-phantoms-Cgdu4",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=T56g3wm-Cgdu4-hQIVDl1",
+    "genres": [
+      "Horror"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "maxWords",
+      "fee"
+    ]
+  },
+  {
+    "id": "call-ee1ad7d1af7bd0690fc2",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-50fb9ce464f02374e75f",
+    "simultaneous": "Yes",
+    "name": "Jitney Books — The 2nd New Voices Fiction Award Fee: usd $15.00 Open",
+    "url": "https://duotrope.com/duosuma/submit/jitney-books-5g28K",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=t1T7PJX-5g28K-0Qt2K8x",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "simultaneous"
+    ]
+  },
+  {
+    "id": "call-c1dc0ddcfe0a230d8426",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-55cb03b4f60d428bf8a1",
+    "simultaneous": "Yes",
+    "name": "The Orison Prizes in Poetry & Fiction — 2027 Orison Fiction Prize Fee: usd $25.00 Open",
+    "url": "https://duotrope.com/duosuma/submit/orison-prizes-poetry-fiction-eyhfu",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=AyDHp2U-eyhfu-Or57FWX",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "simultaneous"
+    ]
+  },
+  {
+    "id": "call-0df74005ff7992ba3655",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-5a14975fe12750dcf28e",
+    "fee": 0,
+    "name": "The Itch Lit — Creative Non Fiction Free Open",
+    "url": "https://duotrope.com/duosuma/submit/the-itch-lit-0jBOk",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=L5Y7p2P-0jBOk-N65YhDY",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-24b6bfb6f7168216c2f7",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-5a14975fe12750dcf28e",
+    "fee": 0,
+    "simultaneous": "Yes",
+    "maxWords": 400,
+    "minWords": 400,
+    "name": "The Itch Lit — The Itch | Micro Fiction & CNF | Under 400 Words Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/the-itch-lit-0jBOk",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=nRomKXG-0jBOk-N65YhDY",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee",
+      "simultaneous",
+      "maxWords",
+      "minWords"
+    ]
+  },
+  {
+    "id": "call-83d90e67180e1ed5334d",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-5a14975fe12750dcf28e",
+    "fee": 0,
+    "name": "The Itch Lit — Fiction Free Open",
+    "url": "https://duotrope.com/duosuma/submit/the-itch-lit-0jBOk",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=6ARm2p7-0jBOk-N65YhDY",
     "genres": [
       "Unclassified"
     ],

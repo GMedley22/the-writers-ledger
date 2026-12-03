@@ -1880,11 +1880,19 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/amethyst-review-0oS84",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "minWords": 700,
+    "maxWords": 1000,
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-54159a9f0c1a952cff65",
@@ -1949,11 +1957,19 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/baltimore-gothic-0qs4f",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "minWords": 1500,
+    "maxWords": 5000,
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-8b3de8699fc20084b4d3",
@@ -2118,11 +2134,14 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-bridge-editions-1jZOs",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [],
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-af02f058bb16e689448a",
@@ -2332,11 +2351,17 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/cypress-review-d5WzQ",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [
+      "simultaneous"
+    ],
+    "simultaneous": "Yes",
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-6552844a0d9a6d901d25",
@@ -2452,11 +2477,14 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-echo-teen-art-and-lit-mag-eq2zw",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [],
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-bdf90d63e2e1cf46c269",
@@ -2858,11 +2886,14 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/humane-hr-magazine-hJ7UK",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "Fiction eligibility not established on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [],
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-0dd2ca61491a31e9f5ac",
@@ -3066,11 +3097,17 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-jitney-njp89",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [
+      "simultaneous"
+    ],
+    "simultaneous": "Yes",
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-50fb9ce464f02374e75f",
@@ -3112,11 +3149,14 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/limit-experience-journal-lLG7F",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [],
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-9150a9f875d963bb08ae",
@@ -3234,11 +3274,14 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/merion-west-0dU9u",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [],
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-e4b0a480d709b4fd7c90",
@@ -3254,11 +3297,14 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/metachrosis-literary-magazine-6jgsw",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [],
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-d76113e9515e8c7c191d",
@@ -3636,11 +3682,17 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/saint-katherine-review-1v85s",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [
+      "simultaneous"
+    ],
+    "simultaneous": "Yes",
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-1ff6898f587a6136b154",
@@ -3901,11 +3953,14 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/thriller-mag-press-novel-submissions-IG7mu",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [],
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-73cb89891e23137c9f3b",
@@ -3944,11 +3999,19 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/ultramarine-literary-review-5j78F",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "minWords": 300,
+    "maxWords": 1000,
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-ffd16db3759eb9eb9f58",
@@ -3964,11 +4027,14 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/walela-books-RQ9K8",
-    "checked": "2026-12-02",
-    "sourceHealth": "unknown",
-    "evidence": "Individual verification pending or stale",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "No explicit current availability on individual page",
     "lastListed": "2026-12-03",
-    "verified": null
+    "verified": null,
+    "individualChecked": "2026-12-03",
+    "extractedKeys": [],
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
   },
   {
     "id": "portal-1538c7264f2af799ece5",

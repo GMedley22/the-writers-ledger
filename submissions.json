@@ -1894,7 +1894,8 @@
     ],
     "minWords": 700,
     "maxWords": 1000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-54159a9f0c1a952cff65",
@@ -1973,7 +1974,8 @@
     ],
     "minWords": 1500,
     "maxWords": 5000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-8b3de8699fc20084b4d3",
@@ -2146,12 +2148,13 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-bridge-editions-1jZOs",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-af02f058bb16e689448a",
@@ -2371,7 +2374,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/cypress-review-d5WzQ",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -2379,7 +2382,8 @@
       "simultaneous"
     ],
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-6552844a0d9a6d901d25",
@@ -2429,7 +2433,8 @@
       "deadline"
     ],
     "deadline": "2026-12-20",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-ba14de50a6a8ccaf0a3c",
@@ -2505,7 +2510,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-bdf90d63e2e1cf46c269",
@@ -2930,7 +2936,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-0dd2ca61491a31e9f5ac",
@@ -3143,7 +3150,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-jitney-njp89",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -3151,7 +3158,8 @@
       "simultaneous"
     ],
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-50fb9ce464f02374e75f",
@@ -3201,7 +3209,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-9150a9f875d963bb08ae",
@@ -3325,12 +3334,13 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/merion-west-0dU9u",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-e4b0a480d709b4fd7c90",
@@ -3353,7 +3363,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-d76113e9515e8c7c191d",
@@ -3690,12 +3701,12 @@
     "added": "2026-12-02",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "status": "closed",
+    "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/rat-bag-lit-LGJ6j",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "submissions are closed",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -3704,7 +3715,8 @@
     ],
     "reprints": "No",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "statusChanged": "2026-12-03"
+    "statusChanged": "2026-12-03",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-b067d2fd8f5da51604bb",
@@ -3746,7 +3758,7 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/saint-katherine-review-1v85s",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
@@ -3754,7 +3766,8 @@
       "simultaneous"
     ],
     "simultaneous": "Yes",
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-1ff6898f587a6136b154",
@@ -4027,12 +4040,13 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/thriller-mag-press-novel-submissions-IG7mu",
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
-    "evidence": "No explicit current availability on individual page",
+    "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-03",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-73cb89891e23137c9f3b",
@@ -4084,7 +4098,8 @@
     ],
     "minWords": 300,
     "maxWords": 1000,
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-ffd16db3759eb9eb9f58",
@@ -4107,7 +4122,8 @@
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
-    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting"
+    "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
+    "structuredChecked": "2026-12-03"
   },
   {
     "id": "portal-1538c7264f2af799ece5",
@@ -4275,9 +4291,12 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-bookish-magazine-NGmuJ",
     "lastListed": "2026-12-03",
     "status": "review",
-    "sourceHealth": "unknown",
+    "sourceHealth": "reachable",
     "verified": null,
-    "evidence": "Directory listing only; individual page not checked"
+    "evidence": "Fiction eligibility not established on individual page",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
   },
   {
     "id": "portal-12bcc8481cbf10c1be5f",
@@ -4558,9 +4577,12 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/norncraftss-website-dJpMm",
     "lastListed": "2026-12-03",
     "status": "review",
-    "sourceHealth": "unknown",
+    "sourceHealth": "reachable",
     "verified": null,
-    "evidence": "Directory listing only; individual page not checked"
+    "evidence": "No explicit current availability on individual page",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
   },
   {
     "id": "portal-bda691cedb9230d15ad6",
@@ -4643,9 +4665,12 @@
     "submissionUrl": "https://duotrope.com/duosuma/submit/salvation-south-VokSv",
     "lastListed": "2026-12-03",
     "status": "review",
-    "sourceHealth": "unknown",
+    "sourceHealth": "reachable",
     "verified": null,
-    "evidence": "Directory listing only; individual page not checked"
+    "evidence": "Individual categories listed separately",
+    "individualChecked": "2026-12-03",
+    "structuredChecked": "2026-12-03",
+    "checked": "2026-12-03"
   },
   {
     "id": "portal-7a6933cc64c3bdfa6763",
@@ -6061,6 +6086,303 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "simultaneous"
+    ]
+  },
+  {
+    "id": "lead-ade8b939860d0de3186a",
+    "name": "Taking Submissions: Sci-FI Ireland Winter 2026 Window",
+    "url": "https://horrortree.com/taking-submissions-sci-fi-ireland-winter-2026-window/",
+    "genres": [
+      "Unclassified"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-03",
+    "source": "Horror Tree",
+    "published": "2026-12-03",
+    "kind": "lead"
+  },
+  {
+    "id": "call-313524341a8381fc828d",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-d93451a233221bc4e5e7",
+    "fee": 0,
+    "name": "Rat Bag Lit — Themed Drabbles: Arcane Thunder Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/rat-bag-lit-LGJ6j",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=hlc7U2g-LGJ6j-LTqbg49",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-2572107321e7e97e1f5a",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-d93451a233221bc4e5e7",
+    "fee": 0,
+    "name": "Rat Bag Lit — Themed Drabbles: Balls of Fire Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/rat-bag-lit-LGJ6j",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=lTqM92t-LGJ6j-qAtbg4K",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-dd6d6acfc7de1cb03c7f",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-d93451a233221bc4e5e7",
+    "fee": 0,
+    "name": "Rat Bag Lit — Themed Drabbles: Hot Flash Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/rat-bag-lit-LGJ6j",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=CeY7978-LGJ6j-LTqbg4Z",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-41ba8feb6b73b51d31b3",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-d93451a233221bc4e5e7",
+    "reprints": "No",
+    "fee": 0,
+    "name": "Rat Bag Lit — Micro Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/rat-bag-lit-LGJ6j",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=hOLGkpb-LGJ6j-LTqbg4B",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "reprints",
+      "fee"
+    ]
+  },
+  {
+    "id": "call-8e7f9fce4eb00f034724",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-dd40f35e9e2e9c5575a4",
+    "fee": 0,
+    "name": "Salvation South — Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/salvation-south-VokSv",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=I6ctwjb-VokSv-5nhN5YH",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-4126ff5c1ffc2e86d4ec",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-e3f0602e00571865c885",
+    "simultaneous": "Yes",
+    "name": "The Jitney — The 2nd New Voices Fiction Award Fee: usd $15.00 Open",
+    "url": "https://duotrope.com/duosuma/submit/the-jitney-njp89",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=rtHMPg8-njp89-EyRP482",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "simultaneous"
+    ]
+  },
+  {
+    "id": "call-41190b1879f383984555",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-e910d14be055fb3aa5aa",
+    "fee": 0,
+    "name": "The Bridge Editions — Short Story Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/the-bridge-editions-1jZOs",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=vqDM4k4-1jZOs-A1lX7G4",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-23811a255d649d11dd59",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-e97c08c74e7e0d41fd69",
+    "fee": 0,
+    "name": "Saint Katherine Review — Creative Non-Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/saint-katherine-review-1v85s",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=AoCj7K0-1v85s-5LO1oiA",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-611c8b82f0d8d25468ec",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-e97c08c74e7e0d41fd69",
+    "fee": 0,
+    "name": "Saint Katherine Review — Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/saint-katherine-review-1v85s",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=AIrJ738-1v85s-5LO1oiA",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
+    ]
+  },
+  {
+    "id": "call-aec93ddb53fd98968de2",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-f06272ff1f3b6264ed81",
+    "simultaneous": "Yes",
+    "fee": 0,
+    "name": "Cypress Review — Issue V: poetry, fiction, art, photography Free Open",
+    "url": "https://duotrope.com/duosuma/submit/cypress-review-d5WzQ",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=TiHgJKS-d5WzQ-coVE6rq",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "simultaneous",
+      "fee"
+    ]
+  },
+  {
+    "id": "call-82444e2d1215dcd75381",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-f21177dbf2435597fe93",
+    "name": "Thriller Magazine Press - Novel Submissions — Thriller Magazine Press - Novel Submissions Fee: usd $9.99 Open",
+    "url": "https://duotrope.com/duosuma/submit/thriller-mag-press-novel-submissions-IG7mu",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=yIdgS93-IG7mu-0oLnYct",
+    "genres": [
+      "Thriller"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": []
+  },
+  {
+    "id": "call-f4e0590f3f65acb8b234",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-fc305f4f91f303028554",
+    "fee": 0,
+    "name": "Merion West — Call: Fiction and Short Stories Free Tips are always voluntary and never required Tip Jar Option Open",
+    "url": "https://duotrope.com/duosuma/submit/merion-west-0dU9u",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=q5nGF8k-0dU9u-Et1R0yq",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-03",
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "fee"
     ]
   }
 ]

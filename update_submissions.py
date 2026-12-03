@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/2.4'
+AGENT='WritersLedgerPersonalMonitor/2.5'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -26,6 +26,9 @@ SOURCES=[
 ]
 SOURCES += [('The Dark', 'https://www.thedarkmagazine.com/submission-guidelines/', 'Horror|Dark fantasy'), ('Lightspeed', 'https://adamant.moksha.io/publication/lightspeed/guidelines', 'Science fiction|Fantasy'), ('Uncanny', 'https://www.uncannymagazine.com/submissions/', 'Science fiction|Fantasy'), ('Escape Pod', 'https://escapepod.org/guidelines/', 'Science fiction'), ('PseudoPod', 'https://pseudopod.org/submissions/', 'Horror'), ('PodCastle', 'https://podcastle.org/guidelines/', 'Fantasy'), ('Cast of Wonders', 'https://www.castofwonders.org/submissions/', 'Speculative fiction|Young adult'), ('The Deadlands', 'https://thedeadlands.com/guidelines/', 'Horror|Speculative fiction'), ('Solarpunk Magazine', 'https://solarpunkmagazine.com/submissions/', 'Science fiction|Speculative fiction'), ('Interzone', 'https://interzone.press/submissions/', 'Science fiction|Fantasy'), ('Mystery Tribune', 'https://mysterytribune.com/submissions/', 'Mystery|Crime|Thriller'), ('Shotgun Honey', 'https://shotgunhoney.com/submissions/', 'Crime|Mystery|Thriller'), ('Tough', 'https://www.toughcrime.com/p/submissions.html', 'Crime|Mystery'), ('The Threepenny Review', 'https://www.threepennyreview.com/submissions/', 'Literary fiction'), ('One Story', 'https://one-story.com/write/submit-a-story/', 'Literary fiction'), ('The Cincinnati Review', 'https://www.cincinnatireview.com/submission-guidelines-2021/', 'Literary fiction'), ('The Kenyon Review', 'https://kenyonreview.org/submit/', 'Literary fiction'), ('The Paris Review', 'https://www.theparisreview.org/about/submissions', 'Literary fiction'), ('AGNI', 'https://agnionline.bu.edu/submit/', 'Literary fiction'), ('The Sun', 'https://www.thesunmagazine.org/submit', 'Literary fiction'), ('SmokeLong Quarterly', 'https://www.smokelong.com/guidelines/', 'Flash fiction|All genres'), ('Wigleaf', 'https://wigleaf.com/aboutnew.htm', 'Flash fiction|Literary fiction'), ('The Masters Review', 'https://mastersreview.com/submissions/', 'Literary fiction'), ('A Public Space', 'https://apublicspace.org/submissions', 'Literary fiction'), ('Electric Literature', 'https://electricliterature.com/submissions/', 'Literary fiction'), ('The Fiction Desk', 'https://www.thefictiondesk.com/submissions/', 'All genres'), ('The Common', 'https://www.thecommononline.org/submit/', 'Literary fiction'), ('Fiction International', 'https://fictioninternational.sdsu.edu/submit/', 'Literary fiction'), ('Black Warrior Review', 'https://bwr.ua.edu/submit/', 'Literary fiction'), ('New England Review', 'https://nereview.com/submission-guidelines/', 'Literary fiction'), ('Ploughshares', 'https://pshares.org/submit/', 'Literary fiction'), ('Granta', 'https://granta.com/submissions/', 'Literary fiction'), ('The Missouri Review', 'https://missourireview.com/submissions/', 'Literary fiction'), ('Narrative', 'https://www.narrativemagazine.com/submission-guidelines', 'All genres'), ('The Georgia Review', 'https://thegeorgiareview.com/submissions/', 'Literary fiction'), ('West Branch', 'https://westbranch.blogs.bucknell.edu/submit/', 'Literary fiction')]
 SOURCES += [('OTHERSIDE','https://othersidespec.com/guidelines/','Horror|Science fiction|Fantasy|Speculative fiction'),('North American Review','https://northamericanreview.org/submit','Literary fiction|Flash fiction'),('Fantasy & Science Fiction','https://fandsf.moksha.io/publication/fsf/guidelines','Science fiction|Fantasy|Horror'),('Apex Magazine Flash Fiction','https://apexbookcompany.moksha.io/publication/apex-magazine-flash-fiction','Horror|Science fiction|Fantasy')]
+# Additional independently researched official guidelines; no assumed availability.
+SOURCES += [('Hell Itself','https://hellitself.com/submission-guidelines/','Science fiction|Fantasy|Horror'),('Tasavvur','https://tasavvurnama.com/fiction/','Speculative fiction|Science fiction|Fantasy'),('Three-Lobed Burning Eye','https://threelobedmag.moksha.io/publication/three-lobed-burning-eye-magazine/guidelines','Horror|Fantasy|Science fiction'),('Galaxy’s Edge Anthologies','https://www.galaxysedge.com/submissions/','Science fiction|Fantasy')]
+SOURCES = [(n, 'https://strangehorizons.com/wordpress/submit/fiction-submission-guidelines/' if n=='Strange Horizons' else u,g) for n,u,g in SOURCES]
 PORTALS={'Nightmare':'https://adamant.moksha.io/publication/nightmare','Lightspeed':'https://adamant.moksha.io/publication/lightspeed','Apex Magazine Flash Fiction':'https://apexbookcompany.moksha.io/publication/apex-magazine-flash-fiction'}
 
 def portal_status(text):
@@ -132,6 +135,8 @@ def extract(text):
     flat=unique(r'\b(?:pay(?:s|ment)?\s*(?:is|of|:)?\s*)?\$\s*\d+(?:\.\d+)?\s*(?:USD\s*)?per\s+(?:accepted\s+)?(?:story|piece|manuscript)\b')
     if flat and not m and not re.search(r'\b(?:prize|winner|unpaid|non-paying|reprints)\b',text,re.I): out.update(payment=flat.group(0),paid=True)
     if re.search(r'\b(?:no submission fees?|no reading fees?|no entry fees?)\b',text,re.I) and not re.search(r'\b(?:submission|reading|entry) fee\s*(?:of|is|:)?\s*\$',text,re.I): out['fee']=0
+    fee=unique(r'\b(?:submission|reading|entry) fee\s*(?:of|is|:)?\s*\$\s*(\d+(?:\.\d{1,2})?)')
+    if fee and 'fee' not in out and not re.search(r'\b(?:free|waived|waiver|no fee)\b',text,re.I): out['fee']=float(fee.group(1))
     for key,term in [('reprints','reprints'),('simultaneous','simultaneous submissions')]:
         yes=re.search(r'\b'+term+r'\s+(?:are\s+)?(?:accepted|allowed|welcome)\b',text,re.I)
         no=re.search(r'\b(?:no '+term+r'|'+term+r'\s+(?:are\s+)?not\s+(?:accepted|allowed))\b',text,re.I)
@@ -150,7 +155,7 @@ def anthology_title(title):
     return bool(re.search(r'\banthology\b',title,re.I) and not re.search(r'\b(?:anthologies|roundup|round-up|weekly|monthly|list of|\d+\s+(?:calls|markets|antholog))\b',title,re.I))
 
 def anthology_genres(title):
-    patterns={'Horror':r'horror|ghost stories|supernatural horror','Science fiction':r'science fiction|sci-fi|space opera','Fantasy':r'fantasy','Mystery':r'mystery|detective','Thriller':r'thriller','Crime':r'crime|noir','Romance':r'romance','Historical fiction':r'historical fiction','Western':r'western fiction','Literary fiction':r'literary fiction','Speculative fiction':r'speculative fiction'}
+    patterns={'Horror':r'horror|ghost stories|folk horror|supernatural horror','Science fiction':r'science fiction|sci-fi|space opera','Fantasy':r'fantasy','Mystery':r'mystery|detective','Thriller':r'thriller','Crime':r'crime|noir','Romance':r'romance','Historical fiction':r'historical fiction','Western':r'western fiction|western stories','Literary fiction':r'literary fiction','Speculative fiction':r'speculative fiction'}
     return [g for g,pat in patterns.items() if re.search(r'\b(?:'+pat+r')\b',title,re.I)] or ['Unclassified']
 
 def enrich_anthologies(existing):
@@ -220,7 +225,7 @@ def discover_portals(existing):
         if row.get('kind')=='portalLead' and not row.get('individualChecked'):
             row.update(status='review',sourceHealth='unknown',verified=None)
 
-PORTAL_BATCH=20
+PORTAL_BATCH=40
 PORTAL_MAX_AGE=7
 
 def individual_status(page):
@@ -265,17 +270,19 @@ def structured_calls(html,url):
         title=' '.join(' '.join(section['title']).split()); body=' '.join(' '.join(section['body']).split())
         if not re.search(r'\bopen\b',title,re.I) or re.search(r'\b(?:closed|not open|upcoming|quick links)\b',title,re.I): continue
         if not re.search(r'\b(?:fiction|short stor(?:y|ies)|horror stor(?:y|ies)|novellas?|novels?|drabbles?)\b',title,re.I): continue
-        if re.search(r'\b(?:nonfiction|non-fiction|non fiction)\b',title,re.I) and not re.search(r'(?<!non)\bfiction\b',title,re.I): continue
+        if re.search(r'\bnon[- ]?fiction\b',title,re.I) and not re.search(r'\b(?:short stories|novels?|novellas?|drabbles?)\b',title,re.I): continue
+        if re.search(r'\b(?:invite only|invitation only|not accepting|closed to submissions|submissions (?:are )?closed)\b',title+' '+body,re.I): continue
         for href,label in section['links']:
             if ' '.join(' '.join(label).split()).lower() not in ('submit','submit now'): continue
             if not href or href.startswith('#'): continue
             target=urllib.parse.urljoin(url,href); u=urllib.parse.urlsplit(target)
             if u.scheme!='https' or u.netloc not in ('duotrope.com','www.duotrope.com'): continue
-            fields=extract(body)
+            fields=extract(title+' '+body)
             m=re.search(r'\b(up to |maximum |max )?([\d,]+) words\b',title,re.I)
             if m:
                 n=int(m[2].replace(',','')); fields['maxWords']=n
-                if not m[1]: fields['minWords']=n
+                if not m[1] and not re.search(r'\b\d[\d,]*\s*(?:–|—|-|to)\s*'+re.escape(m[2]),title): fields['minWords']=n
+                if re.search(r'\b(?:up to|maximum|max)\b',title,re.I): fields.pop('minWords',None)
             if re.search(r'\bfree\b',title,re.I) and not re.search(r'\b(?:fee required|charges fees)\b',title,re.I): fields['fee']=0
             if fields.get('deadline','9999')<TODAY or fields.get('opens','0000')>TODAY: continue
             calls.append((title,target,fields)); break
@@ -284,7 +291,7 @@ def structured_calls(html,url):
 def verify_individuals(existing):
     rows=[r for r in existing.values() if r.get('kind')=='portalLead']
     for r in existing.values():
-        if r.get('kind')=='portalCall' and r.get('checked')!=TODAY:
+        if r.get('kind')=='portalCall' and (not r.get('checked') or r['checked'] < (dt.date.fromisoformat(TODAY)-dt.timedelta(days=2)).isoformat()):
             r.update(status='review',verified=None,sourceHealth='unknown',evidence='Awaiting fresh category verification')
     queue=sorted((r for r in rows if r.get('structuredChecked')!=TODAY),key=lambda r:(r.get('structuredChecked') or '',r['id']))[:PORTAL_BATCH]
     for r in queue:

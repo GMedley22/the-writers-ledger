@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/2.5'
+AGENT='WritersLedgerPersonalMonitor/2.6'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -29,6 +29,34 @@ SOURCES += [('OTHERSIDE','https://othersidespec.com/guidelines/','Horror|Science
 # Additional independently researched official guidelines; no assumed availability.
 SOURCES += [('Hell Itself','https://hellitself.com/submission-guidelines/','Science fiction|Fantasy|Horror'),('Tasavvur','https://tasavvurnama.com/fiction/','Speculative fiction|Science fiction|Fantasy'),('Three-Lobed Burning Eye','https://threelobedmag.moksha.io/publication/three-lobed-burning-eye-magazine/guidelines','Horror|Fantasy|Science fiction'),('Galaxy’s Edge Anthologies','https://www.galaxysedge.com/submissions/','Science fiction|Fantasy')]
 SOURCES = [(n, 'https://strangehorizons.com/wordpress/submit/fiction-submission-guidelines/' if n=='Strange Horizons' else u,g) for n,u,g in SOURCES]
+# Independent official sources, evaluated on each run.
+SOURCES += [
+ ('Flame Tree Press','https://www.flametreepress.com/submissions/','Horror|Science fiction|Fantasy|Thriller'),
+ ('Apep Press','https://apeppress.com/submissions/','Horror'),
+ ('Screaming Eye Press','https://www.screamingeyepress.com/about/submissions/','Horror|Crime|Science fiction|Fantasy'),
+ ('Uncharted Magazine','https://uncharted.submittable.com/submit','Science fiction|Fantasy|Thriller|Mystery|Horror'),
+ ('The Fabulist','https://fabulistmagazine.com/about/submissions/','Fantasy|Speculative fiction'),
+ ('Whisper House Press','https://whisperhousepress.com/whisper-house-press-hq/whisper-house-press-submissions/','Horror'),
+]
+
+def independent_profile(name, page):
+    t=' '.join(page.lower().split())
+    if name=='Apep Press':
+        if re.search(r'currently open to submissions for horror novelettes, novellas, and novels',t) and not re.search(r'book submissions.{0,60}closed',t):
+            return 'open','Official book submissions explicitly open for horror novelettes, novellas and novels'
+        return 'review','Book and anthology windows must be checked separately'
+    if name=='Screaming Eye Press':
+        if re.search(r'submission status:\s*open',t) and 'short fiction' in t and not re.search(r'submission status:\s*closed',t):
+            return 'open','Official submission status open; short fiction explicitly welcomed'
+        return 'review','Current story availability not established'
+    if name=='Uncharted Magazine':
+        if 'all fiction categories are open year round' in t and 'science fiction/fantasy short story' in t and not re.search(r'(?:fiction categories|fiction submissions) (?:are )?(?:currently )?closed',t):
+            return 'open','Official Submittable page states fiction categories open year round'
+        return 'review','Submittable fiction availability not established'
+    if name in ('Whisper House Press','The Fabulist','Flame Tree Press'):
+        return 'review','Multiple categories or reading windows; verify individual fiction call'
+    return None
+
 PORTALS={'Nightmare':'https://adamant.moksha.io/publication/nightmare','Lightspeed':'https://adamant.moksha.io/publication/lightspeed','Apex Magazine Flash Fiction':'https://apexbookcompany.moksha.io/publication/apex-magazine-flash-fiction'}
 
 def portal_status(text):
@@ -271,6 +299,7 @@ def structured_calls(html,url):
         if not re.search(r'\bopen\b',title,re.I) or re.search(r'\b(?:closed|not open|upcoming|quick links)\b',title,re.I): continue
         if not re.search(r'\b(?:fiction|short stor(?:y|ies)|horror stor(?:y|ies)|novellas?|novels?|drabbles?)\b',title,re.I): continue
         if re.search(r'\bnon[- ]?fiction\b',title,re.I) and not re.search(r'\b(?:short stories|novels?|novellas?|drabbles?)\b',title,re.I): continue
+        if re.search(r'\b(?:not currently open|no longer open|opens soon|by invitation|invited authors only)\b',title+' '+body,re.I): continue
         if re.search(r'\b(?:invite only|invitation only|not accepting|closed to submissions|submissions (?:are )?closed)\b',title+' '+body,re.I): continue
         for href,label in section['links']:
             if ' '.join(' '.join(label).split()).lower() not in ('submit','submit now'): continue
@@ -345,6 +374,8 @@ def main():
         try:
             page=fetch(r['url']); r['sourceHealth']='reachable'
             status,evidence=classify(page, r['name'])
+            profile=independent_profile(r['name'],page)
+            if profile: status,evidence=profile
             if r['name'] in PORTALS:
                 r['submissionUrl']=PORTALS[r['name']]
                 try:
@@ -362,6 +393,10 @@ def main():
                 if (r.get('deadline') and r['deadline']<TODAY) or (r.get('opens') and r['opens']>TODAY):
                     status='review'; evidence='Page contains a past deadline or future opening; scope uncertain'
                     r['deadline']=None; r['opens']=None
+                if r['name'] in ('Apep Press','Whisper House Press','The Fabulist','Flame Tree Press','Uncharted Magazine'):
+                    # Mixed categories: do not attach page-wide terms to one call.
+                    for k in r.get('extractedKeys',[]): r[k]=None
+                    r['extractedKeys']=[]
                 r['detailsSource']='Automated extraction from guidelines; confirm before submitting'
             r['status']=status; r['evidence']=evidence; r['verified']=TODAY if evidence and status in ('open','closed') else None
         except Exception as e:

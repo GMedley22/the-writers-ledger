@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/2.2'
+AGENT='WritersLedgerPersonalMonitor/2.3'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -206,14 +206,59 @@ def discover_portals(existing):
             if url in seen: continue
             seen.add(url); ident='portal-'+hashlib.sha256(url.encode()).hexdigest()[:20]
             row=existing.setdefault(ident,dict(id=ident,name=title,url=url,genres=anthology_genres(title),kind='portalLead',added=TODAY,creationDateV21=True,firstSeenUnknown=False))
-            row.update(status='review',source='Duosuma public fiction directory',submissionUrl=url,checked=TODAY,sourceHealth='reachable',evidence='Listed in fiction submission directory; individual call and eligibility not independently verified',lastListed=TODAY)
+            row.update(source='Duosuma public fiction directory',submissionUrl=url,lastListed=TODAY)
+            if not row.get('individualChecked'):
+                row.update(status='review',sourceHealth='unknown',verified=None,evidence='Directory listing only; individual page not checked')
             count+=1
             if count>=180: break
         print('Directory candidate links:',count)
     except Exception as e: print('Directory unavailable:',str(e))
+
+    # Directory presence is not a successful individual source check.
     for row in existing.values():
-        if row.get('kind')=='portalLead' and row.get('lastListed')!=TODAY:
-            row.update(status='review',sourceHealth='unknown',evidence='Not refreshed in directory today; availability unknown')
+        if row.get('kind')=='portalLead' and not row.get('individualChecked'):
+            row.update(status='review',sourceHealth='unknown',verified=None)
+
+PORTAL_BATCH=20
+PORTAL_MAX_AGE=7
+
+def individual_status(page):
+    t=' '.join(page.lower().split())
+    fiction=bool(re.search(r'\b(?:fiction|short stories|novellas?|novels?|drabbles?)\b',t))
+    if not fiction: return 'review','Fiction eligibility not established on individual page'
+    closed=re.search(r'\b(?:not (?:currently )?accepting submissions|submissions (?:are )?(?:currently )?closed|currently closed to submissions|submission period has ended)\b',t)
+    opened=re.search(r'\b(?:currently accepting submissions|currently open (?:for|to) submissions|submissions are currently open|fiction submissions are (?:currently )?open)\b',t)
+    if closed and opened: return 'review','Conflicting portal availability statements'
+    if closed: return 'closed',closed.group(0)
+    if opened: return 'likely',opened.group(0)+'; verify category and eligibility on portal'
+    return 'review','No explicit current availability on individual page'
+
+def verify_individuals(existing):
+    rows=[r for r in existing.values() if r.get('kind')=='portalLead']
+    for r in rows:
+        last=r.get('individualChecked')
+        if not last or (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(last)).days>=PORTAL_MAX_AGE:
+            r.update(status='review',verified=None,sourceHealth='unknown',evidence='Individual verification pending or stale')
+    queue=sorted((r for r in rows if r.get('individualChecked')!=TODAY),key=lambda r:(r.get('individualChecked') or '',r['id']))[:PORTAL_BATCH]
+    for r in queue:
+        previous=r.get('status'); r['individualChecked']=TODAY; r['checked']=TODAY
+        for k in r.get('extractedKeys',[]): r[k]=None
+        r['extractedKeys']=[]; r['verified']=None
+        try:
+            page=fetch(r['url']); r['sourceHealth']='reachable'
+            status,evidence=individual_status(page)
+            fields=extract(page)
+            # Dates can refer to another category; never use them to certify open.
+            if fields.get('deadline','9999')<TODAY or fields.get('opens','0000')>TODAY:
+                if status!='closed': status,evidence='review','Portal contains past deadline or future opening; check scope'
+            r.update(fields); r['extractedKeys']=list(fields)
+            r['detailsSource']='Individual portal text; confirm category, fees and eligibility before submitting'
+            r['status']=status; r['evidence']=evidence
+        except Exception as e:
+            r.update(status='review',sourceHealth='unavailable',evidence=str(e))
+        if previous!=r['status']: r['statusChanged']=TODAY
+        print('Individual portal:',r['name'],r['status'],r['evidence'])
+    print('Individual portal checks:',len(queue),'of',len(rows))
 
 
 def main():
@@ -234,6 +279,7 @@ def main():
     discover(existing)
     enrich_anthologies(existing)
     discover_portals(existing)
+    verify_individuals(existing)
     for r in existing.values():
         if r.get('kind')=='portalLead': continue
         if r.get('kind')=='lead':

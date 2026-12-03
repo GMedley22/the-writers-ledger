@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/2.7'
+AGENT='WritersLedgerPersonalMonitor/3.1'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -328,6 +328,7 @@ def structured_calls(html,url):
             target=urllib.parse.urljoin(url,href); u=urllib.parse.urlsplit(target)
             if u.scheme!='https' or u.netloc not in ('duotrope.com','www.duotrope.com'): continue
             fields=extract(title+' '+body)
+            fields.update(scoped_requirements(title+' '+body,fields))
             # Bare numbers are ambiguous; preserve explicit ranges and bounds.
             m=re.search(r'\b(?:exactly|precisely)\s+([\d,]+)\s+words\b',title,re.I)
             if m and 'minWords' not in fields and 'maxWords' not in fields:
@@ -335,7 +336,7 @@ def structured_calls(html,url):
                 if 0<n<=1000000: fields.update(minWords=n,maxWords=n)
             if re.search(r'\bfree\b',title,re.I) and not re.search(r'\b(?:fee required|charges fees)\b',title,re.I): fields['fee']=0
             if fields.get('deadline','9999')<TODAY or fields.get('opens','0000')>TODAY: continue
-            calls.append((title,target,fields)); break
+            calls.append((title,target,fields,body)); break
     return calls
 
 def verify_individuals(existing):
@@ -352,16 +353,59 @@ def verify_individuals(existing):
             html=permitted_get(r['url']); page=Page(); page.feed(html); plain=' '.join(page.parts)
             calls=structured_calls(html,r['url']); status,evidence=individual_status(plain)
             r.update(sourceHealth='reachable',status='review' if calls else status,verified=None,evidence=('Individual categories listed separately' if calls else evidence))
-            for title,target,fields in calls:
+            for title,target,fields,body in calls:
                 ident='call-'+hashlib.sha256((r['id']+'|'+title).encode()).hexdigest()[:20]
                 child=existing.setdefault(ident,dict(id=ident,added=TODAY,creationDateV21=True,kind='portalCall',parentPortal=r['id']))
                 for k in child.get('extractedKeys',[]): child[k]=None
-                child.update(fields); child.update(name=r['name']+' — '+title,url=r['url'],submissionUrl=target,genres=anthology_genres(r['name']+' '+title),status='open',verified=TODAY,checked=TODAY,sourceHealth='reachable',source='Duosuma individual category',evidence='Fiction category explicitly marked Open with a submission link',extractedKeys=list(fields))
+                child.update(fields); child.update(name=r['name']+' — '+title,url=r['url'],submissionUrl=target,genres=fields.get('genres',anthology_genres(r['name']+' '+title)),status='open',verified=TODAY,checked=TODAY,sourceHealth='reachable',source='Duosuma individual category',evidence='Fiction category explicitly marked Open with a submission link',extractedKeys=list(fields),detailsSource=r['url'],requirementsEvidence=(title+' '+body)[:1800])
             print('Structured portal:',r['name'],'confirmed categories:',len(calls))
         except Exception as e:
             r.update(status='review',sourceHealth='unavailable',verified=None,evidence=str(e)); print('Structured portal unavailable:',r['name'],e)
     print('Structured portal checks:',len(queue),'of',len(rows))
 
+
+
+def scoped_requirements(text, fields):
+    out={}
+    # Only affirmative acceptance language; do not infer genres from incidental mentions.
+    for sentence in re.split(r'[.!?;\n]',text):
+        if not re.search(r'\b(?:accept|accepts|welcome|welcomes|seek|seeks|looking for|publish|publishes|consider|considers)\b',sentence,re.I): continue
+        if re.search(r'\b(?:not|no|except|excluding|only if|previously|poetry|nonfiction|non-fiction)\b',sentence,re.I): continue
+        if re.search(r'\b(?:all genres|any genre|fiction of any genre)\b',sentence,re.I): out['genres']=['All genres']; break
+        genres=[g for g in anthology_genres(sentence) if g not in ('Unclassified','Flash fiction','Young adult')]
+        if genres: out['genres']=sorted(set(out.get('genres',[])+genres))
+    if not any(k in fields for k in ('minWords','maxWords')):
+        matches=re.findall(r'\b([\d,]+)\s*(?:to|[-–—])\s*([\d,]+)[- ]word\b',text,re.I)
+        bounds={(int(a.replace(',','')),int(b.replace(',',''))) for a,b in matches}
+        if len(bounds)==1:
+            a,b=bounds.pop()
+            if 0<a<=b<=1000000: out.update(minWords=a,maxWords=b)
+        if not bounds and not matches:
+            limits={int(n.replace(',','')) for n in re.findall(r'\b(?:under|fewer than|less than)\s+([\d,]+)\s+words\b',text,re.I)}
+            if len(limits)==1:
+                n=limits.pop()
+                if 1<n<=1000000: out['maxWords']=n-1
+    return out
+
+def enrich_open_categories(existing):
+    # Revisit incomplete open categories, not unrelated publisher-wide guidelines.
+    queue=sorted((r for r in existing.values() if r.get('kind')=='portalCall' and r.get('status')=='open' and (not r.get('genres') or r.get('genres')==['Unclassified'] or (r.get('minWords') is None and r.get('maxWords') is None)) and r.get('detailChecked')!=TODAY),key=lambda r:(r.get('detailChecked') or '',r['id']))[:25]
+    for r in queue:
+        r['detailChecked']=TODAY
+        url=r.get('submissionUrl')
+        if not url or url==r.get('url'): continue
+        try:
+            page=fetch(url)
+            # A category-specific page must identify the same category; avoid login pages and mixed calls.
+            title=re.sub(r'\bopen\b','',r['name'].split(' — ',1)[-1],flags=re.I).strip(' -–—:()')
+            if len(title)<8 or title.lower() not in page.lower() or re.search(r'\b(?:closed to submissions|not accepting submissions|submissions are closed)\b',page,re.I): continue
+            if re.search(r'\b(?:poetry submissions|nonfiction submissions|contest submissions)\b',page,re.I): continue
+            fields=extract(page); fields.update(scoped_requirements(page,fields))
+            added={k:v for k,v in fields.items() if r.get(k) is None or (k=='genres' and r.get(k)==['Unclassified'])}
+            if added:
+                r.update(added); r['extractedKeys']=list(set(r.get('extractedKeys',[]))|set(added)); r['detailsSource']=url; r['requirementsEvidence']=page[:1800]; r['detailEnriched']=TODAY
+        except Exception as e: print('Category detail unavailable:',r['name'],str(e))
+    print('Category detail attempts:',len(queue))
 
 def main():
     rows=json.loads(P.read_text())
@@ -382,6 +426,7 @@ def main():
     enrich_anthologies(existing)
     discover_portals(existing)
     verify_individuals(existing)
+    enrich_open_categories(existing)
     for r in existing.values():
         if r.get('kind') in ('portalLead','portalCall'): continue
         if r.get('kind')=='lead':
@@ -410,7 +455,7 @@ def main():
 
             if r['id'].startswith('market-'):
                 for k in r.get('extractedKeys',[]): r[k]=None
-                fields=extract(page); r.update(fields); r['extractedKeys']=list(fields)
+                fields=extract(page); fields.update({k:v for k,v in scoped_requirements(page,fields).items() if k!='genres'}); r.update(fields); r['extractedKeys']=list(fields)
                 if (r.get('deadline') and r['deadline']<TODAY) or (r.get('opens') and r['opens']>TODAY):
                     status='review'; evidence='Page contains a past deadline or future opening; scope uncertain'
                     r['deadline']=None; r['opens']=None

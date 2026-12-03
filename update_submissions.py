@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/2.6'
+AGENT='WritersLedgerPersonalMonitor/2.7'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -130,7 +130,16 @@ def classify(text, name=''):
 
 # Candidate public feeds. Announcements are leads, never certified open.
 FEEDS=[('Horror Tree','https://horrortree.com/feed/'),('Authors Publish','https://authorspublish.com/feed/'),('Publishing ... and Other Forms of Insanity','https://publishedtodeath.blogspot.com/feeds/posts/default?alt=rss')]
+FEEDS += [('Horror Tree submission calls','https://horrortree.com/category/submissions/feed/'),('Authors Publish submission calls','https://authorspublish.com/category/submissions/feed/')]
+
+def canonical_link(url):
+    u=urllib.parse.urlsplit(url)
+    q=urllib.parse.parse_qsl(u.query,keep_blank_values=True)
+    q=[(k,v) for k,v in q if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid')]
+    return urllib.parse.urlunsplit((u.scheme.lower(),u.netloc.lower(),u.path.rstrip('/') or '/',urllib.parse.urlencode(sorted(q)),''))
+
 def discover(existing):
+    known={canonical_link(r['url']) for r in existing.values() if r.get('kind')=='lead' and r.get('url')}
     for source,url in FEEDS:
         try:
             root=ET.fromstring(permitted_get(url))
@@ -141,6 +150,9 @@ def discover(existing):
                 try: published=email.utils.parsedate_to_datetime(item.findtext('pubDate')).date()
                 except (ValueError,TypeError,AttributeError): continue
                 if not 0 <= (dt.date.fromisoformat(TODAY)-published).days <= 30: continue
+                link=canonical_link(link)
+                if link in known: continue
+                known.add(link)
                 ident='lead-'+hashlib.sha256(link.encode()).hexdigest()[:20]
                 existing.setdefault(ident,dict(id=ident,name=title,url=link,genres=['Unclassified'],minWords=None,maxWords=None,paid=None,payment=None,fee=None,deadline=None,verified=None,status='review',added=TODAY,source=source,published=published.isoformat(),kind='lead'))
             print('Feed checked:',source)
@@ -183,7 +195,7 @@ def anthology_title(title):
     return bool(re.search(r'\banthology\b',title,re.I) and not re.search(r'\b(?:anthologies|roundup|round-up|weekly|monthly|list of|\d+\s+(?:calls|markets|antholog))\b',title,re.I))
 
 def anthology_genres(title):
-    patterns={'Horror':r'horror|ghost stories|folk horror|supernatural horror','Science fiction':r'science fiction|sci-fi|space opera','Fantasy':r'fantasy','Mystery':r'mystery|detective','Thriller':r'thriller','Crime':r'crime|noir','Romance':r'romance','Historical fiction':r'historical fiction','Western':r'western fiction|western stories','Literary fiction':r'literary fiction','Speculative fiction':r'speculative fiction'}
+    patterns={'Horror':r'horror|ghost stories|folk horror|supernatural horror','Science fiction':r'science fiction|sci-fi|space opera','Fantasy':r'fantasy','Mystery':r'mystery|detective','Thriller':r'thriller','Crime':r'crime|noir','Romance':r'romance','Historical fiction':r'historical fiction','Western':r'western fiction|western stories','Literary fiction':r'literary fiction','Speculative fiction':r'speculative fiction','Adventure':r'adventure fiction|adventure stories','Flash fiction':r'flash fiction|microfiction|drabbles?','Young adult':r'young adult|YA fiction'}
     return [g for g,pat in patterns.items() if re.search(r'\b(?:'+pat+r')\b',title,re.I)] or ['Unclassified']
 
 def enrich_anthologies(existing):
@@ -310,7 +322,7 @@ def structured_calls(html,url):
             m=re.search(r'\b(up to |maximum |max )?([\d,]+) words\b',title,re.I)
             if m:
                 n=int(m[2].replace(',','')); fields['maxWords']=n
-                if not m[1] and not re.search(r'\b\d[\d,]*\s*(?:–|—|-|to)\s*'+re.escape(m[2]),title): fields['minWords']=n
+                if re.search(r'\b(?:exactly|precisely)\s+'+re.escape(m[2])+r'\s+words',title,re.I): fields['minWords']=n
                 if re.search(r'\b(?:up to|maximum|max)\b',title,re.I): fields.pop('minWords',None)
             if re.search(r'\bfree\b',title,re.I) and not re.search(r'\b(?:fee required|charges fees)\b',title,re.I): fields['fee']=0
             if fields.get('deadline','9999')<TODAY or fields.get('opens','0000')>TODAY: continue
@@ -406,6 +418,7 @@ def main():
         if previous != r.get('status'): r['statusChanged']=TODAY
         print(r['name'],r['status'],r.get('evidence'))
     from collections import Counter
+    print('Open evidence by source:',dict(Counter(r.get('source','Official guidelines') for r in existing.values() if r.get('status')=='open')))
     print('Status totals:',dict(Counter(r.get('status') for r in existing.values())))
     P.write_text(json.dumps(list(existing.values()),ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__': main()

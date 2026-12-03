@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/3.1'
+AGENT='WritersLedgerPersonalMonitor/3.2'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -407,6 +407,35 @@ def enrich_open_categories(existing):
         except Exception as e: print('Category detail unavailable:',r['name'],str(e))
     print('Category detail attempts:',len(queue))
 
+# Researched category-specific requirements; availability remains independently monitored.
+PROFILES = [
+ dict(id='market-flash-fiction-online', name='Flash Fiction Online', url='https://www.flashfictiononline.com/submission-guidelines/', genres=['Fantasy','Horror','Science fiction','Literary fiction','Speculative fiction'], minWords=500,maxWords=1000,paid=True,payment='$100 per original story (2026)',fee=0,simultaneous='Yes', profileSource='https://www.patreon.com/flashfictiononline/posts/submission-open-149513801',profileDate='2026-12-03',profileNote='2026 general fiction call; check current call for changes.'),
+ dict(id='profile-fractured-flash',name='Fractured Lit — Flash Fiction',url='https://fracturedlit.submittable.com/submit',genres=['Literary fiction'],minWords=401,maxWords=1000,paid=True,payment='$75 per original story',fee=0,simultaneous='Yes',reprints='Yes',profileSource='https://fracturedlit.submittable.com/submit',profileDate='2026-12-03',profileNote='Literary emphasis; speculative eligibility not established. Reprints unpaid.'),
+ dict(id='profile-fractured-micro',name='Fractured Lit — Micro Fiction',url='https://fracturedlit.submittable.com/submit',genres=['Literary fiction'],maxWords=400,paid=True,payment='$50 per original story',fee=0,simultaneous='Yes',reprints='Yes',profileSource='https://fracturedlit.submittable.com/submit',profileDate='2026-12-03',profileNote='Literary emphasis; speculative eligibility not established. Reprints unpaid.')]
+
+def apply_profiles(existing):
+    for p in PROFILES:
+        r=existing.setdefault(p['id'],dict(id=p['id'],status='review',added=TODAY,creationDateV21=True))
+        r.update(p)
+        age=(dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(p['profileDate'])).days
+        r['profileStale']=age>90
+        if age>90:
+            for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints'): r[k]=None
+            r['genres']=['Unclassified']
+        if p['id'].startswith('profile-fractured-'):
+            r['status']='review'; r['verified']=None
+            try:
+                t=' '.join(fetch(p['url']).lower().split()); r['sourceHealth']='reachable'
+                if 'both micro and flash categories are open year round' in t and 'do not charge any submission fees' in t and not re.search(r'(?:micro|flash) (?:fiction |categories )?(?:submissions )?(?:are |is )?(?:currently )?closed',t):
+                    r['status']='open'; r['verified']=TODAY; r['evidence']='Official portal states both regular categories open year round'
+            except Exception as e: r['sourceHealth']='unavailable'; r['evidence']=str(e)
+            r['checked']=TODAY
+    # Parent contains mixed categories; avoid counting it as a separate open opportunity.
+    if 'market-fractured-lit' in existing:
+        existing['market-fractured-lit']['status']='review'
+        existing['market-fractured-lit']['verified']=None
+
+
 def main():
     rows=json.loads(P.read_text())
     # One-time migration: legacy market creation dates were unreliable.
@@ -428,7 +457,7 @@ def main():
     verify_individuals(existing)
     enrich_open_categories(existing)
     for r in existing.values():
-        if r.get('kind') in ('portalLead','portalCall'): continue
+        if r.get('kind') in ('portalLead','portalCall') or r['id'].startswith('profile-'): continue
         if r.get('kind')=='lead':
             r['status']='closed' if r.get('duplicateOf') or (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(r['published'])).days>30 else 'review'
             continue
@@ -471,6 +500,7 @@ def main():
             r['status']='review'; r['evidence']=str(e); r['verified']=None; r['sourceHealth']='unavailable'; print(r['name'],str(e))
         if previous != r.get('status'): r['statusChanged']=TODAY
         print(r['name'],r['status'],r.get('evidence'))
+    apply_profiles(existing)
     from collections import Counter
     print('Open evidence by source:',dict(Counter(r.get('source','Official guidelines') for r in existing.values() if r.get('status')=='open')))
     print('Status totals:',dict(Counter(r.get('status') for r in existing.values())))

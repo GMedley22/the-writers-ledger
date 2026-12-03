@@ -299,13 +299,17 @@
     "name": "Flash Fiction Online",
     "url": "https://www.flashfictiononline.com/submission-guidelines/",
     "genres": [
-      "All genres"
+      "Fantasy",
+      "Horror",
+      "Science fiction",
+      "Literary fiction",
+      "Speculative fiction"
     ],
-    "minWords": null,
-    "maxWords": null,
-    "paid": null,
-    "payment": null,
-    "fee": null,
+    "minWords": 500,
+    "maxWords": 1000,
+    "paid": true,
+    "payment": "$100 per original story (2026)",
+    "fee": 0,
     "deadline": null,
     "verified": null,
     "status": "review",
@@ -314,7 +318,12 @@
     "added": null,
     "sourceHealth": "unavailable",
     "firstSeenUnknown": true,
-    "creationDateV21": true
+    "creationDateV21": true,
+    "simultaneous": "Yes",
+    "profileSource": "https://www.patreon.com/flashfictiononline/posts/submission-open-149513801",
+    "profileDate": "2026-12-03",
+    "profileNote": "2026 general fiction call; check current call for changes.",
+    "profileStale": false
   },
   {
     "id": "market-fractured-lit",
@@ -4864,8 +4873,18 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "fee"
-    ]
+      "maxWords",
+      "fee",
+      "simultaneous",
+      "reprints"
+    ],
+    "detailChecked": "2026-12-03",
+    "reprints": "Yes",
+    "simultaneous": "Yes",
+    "maxWords": 1499,
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=cCLg8g2-Dgl9s-lIv5eir",
+    "requirementsEvidence": "Incensepunk Magazine: Flash Fiction | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Incensepunk Magazine: Flash Fiction Free Length Under 1,500 words Pay $25, plus lifetime “paid” subscription to Incensepunk Magazine. Stories included in annual anthology also receive pro-rata share of 50% of profits (each story’s author receiving a share from that 50% proportioned by the length of their contribution to the total length of the book) and a print copy of the anthology. See the sample contract for details. Rights First digital print plus one-time non-exclusive digital and print rights (for the annual anthology). Formatting We aren’t too picky on formatting, but don’t try to get clever with it - Substack, where the magazine is hosted, is designed to send posts as emails, which means formatting is more or less barebones. Bold/italics/underlines, special characters, and horizontal rule/divider work fine, but multiple fonts, indenting, tables, etc., are no-go. What We Want to See Sci-fi worlds that embrace the breadth of human religion Complex characters that experience doubt as well as faith Compelling journeys, whether metaphysical or adventurous A light at the end of the tunnel, even if the way there is fraught Thoughtful re-imagining of religious aesthetics in future settings. What We Aren’t Looking For Apologetics or sermonizing on any particular faith Made-up religions or unstructured spirituality Characters who are walking exemplars of their church Bashing other religions or the non-religious Transparent allegories of contemporary political issues Additional tips A few additional tips to keep in mind: Read the Incensepunk Manifesto to find out if your story is a good fit. AI-generated content is not accepted. If you do not hea",
+    "detailEnriched": "2026-12-03"
   },
   {
     "id": "call-e2f9f1e9199aca3475c4",
@@ -4915,7 +4934,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-5b6d16f9fc60f84a9939",
@@ -4938,7 +4958,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-a1a41ba47d8fa9217688",
@@ -4958,7 +4979,8 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-6786d10c4449e8588bf7",
@@ -4981,7 +5003,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "simultaneous"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-d69953d770f08862a7e3",
@@ -5027,7 +5050,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-83ec7cc41b09e3c49678",
@@ -5049,8 +5073,18 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "fee"
-    ]
+      "maxWords",
+      "fee",
+      "simultaneous",
+      "reprints"
+    ],
+    "detailChecked": "2026-12-03",
+    "maxWords": 100,
+    "reprints": "No",
+    "simultaneous": "Yes",
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=OV079kO-0jXwj-yETXMj7",
+    "requirementsEvidence": "Silver Wings Review: Symphony of Heart Poetry Short Story & Art Contest | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Silver Wings Review: Symphony of Heart Poetry Short Story & Art Contest Free Deadline: Thursday, December 31, 2026 11:59 PM GMT Standard Time (in 28 days) . Theme : Love / Relationship/ Family/ Friendship / Nature / Happiness Submission Guidelines: Any submission already published elsewhere is ineligible for publication at Silver Wings Review . This includes any writing previously published on any book/printed media.If the work is found previously published, then it will be rejected immediately. For Flash Fiction/Non Fiction , you must submit no more than two pieces at a time. Word limit for each Flash Fiction/Non Fiction will be upto 4,000 words. For Short Story you can submit three Short Stories at a time. Word limit for each short story will be upto 4000 words. For poetry , you may submit up to three poems at a time. There is no limit of lines in case of poetry. For For Art Work & Photography .: Upto 5 Pieces at a time. Please format visual art/photography submissions as .jpg or .png files, preferably large format and high resolution. We need to see the original image file before any resizing / cropping / resolution changes / etc. For multiple pieces, please put the image files in a .zip folder and upload the folder, instead of multiple submissions or a PDF. Please use standard formatting guidelines. We prefer Times New Roman 12pt font, double-spaced for prose, and single-spaced for poetry. All submissions must be clearly titled and include word count. Contributors should not include their name or personal information on any part of the document itself. Include appropriate trigger warnings at the beginnin",
+    "detailEnriched": "2026-12-03"
   },
   {
     "id": "call-0f18b220a852502dbcc5",
@@ -5303,7 +5337,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "simultaneous"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-0df74005ff7992ba3655",
@@ -5380,7 +5415,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-6a3a423eed937995eb3b",
@@ -5400,7 +5436,8 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-a081ef6c20b398848487",
@@ -5422,7 +5459,8 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-67b4b4a533afd727f2b3",
@@ -5444,7 +5482,8 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-0339be6b35863c4061e3",
@@ -5485,7 +5524,16 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [
+      "simultaneous",
+      "reprints"
+    ],
+    "detailChecked": "2026-12-03",
+    "reprints": "No",
+    "simultaneous": "Yes",
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=Et0Qug8-V54G9-6EqHCcQ",
+    "requirementsEvidence": "Gavialidae: Fiction and Nonfiction | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Gavialidae: Fiction and Nonfiction Fee: usd $3.50 Please submit any unsolicited short stories or creative essays you wish to be considered for publication in Gavialidae . Categories: Fiction/Nonfiction Translations: Permitted. File types: .docx, .pages Number of Pieces: 1 piece Anonymous submissions are not required. Simultaneous submissions are allowed. Reprints are not allowed. Multiple entries are not allowed. AI-assisted works are not allowed. Return to overview / See other calls You are not logged in . You need to log in before you can submit. Sign up if you haven't already. (A subscription is not required to submit.) Cookie Consent: This site uses secure first-party cookies for essential, preference-setting, and statistical purposes. We do not use any marketing, advertising, or third-party cookies. Read our full cookie policy . Accept All Cookies Allow Essential Cookies Only Powered by Duosuma: Duotrope's Submission Manager About Duosuma | How to Submit | Get Help | Opportunities Go to Duotrope, our writers' resource | About Duotrope Terms of Use | Your Data Rights Privacy Policy | Cookies Policy Links for Gavialidae Go to their website See Duotrope listing",
+    "detailEnriched": "2026-12-03"
   },
   {
     "id": "call-54924dc4540f4247657a",
@@ -5585,7 +5633,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-5b1df87d0599860757fe",
@@ -5632,7 +5681,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "simultaneous"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-25b2b2e243d9df6be0a0",
@@ -5750,7 +5800,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-8eac5c131fc08421c7e6",
@@ -5773,7 +5824,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-aae0259356c12f7a47cb",
@@ -5796,7 +5848,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-1b06984276668e0ab3b7",
@@ -5877,7 +5930,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-fc071999fd7d3405b648",
@@ -5922,8 +5976,16 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "fee"
-    ]
+      "fee",
+      "simultaneous",
+      "reprints"
+    ],
+    "detailChecked": "2026-12-03",
+    "reprints": "No",
+    "simultaneous": "Yes",
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=l1qJ94B-TjJ4L-1Nq7Kc7",
+    "requirementsEvidence": "Pleiades: Literature in Context: Fiction | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Pleiades: Literature in Context: Fiction Free Deadline: Thursday, December 31, 2026 11:59 PM CST (in 28 days) . Pleiades is looking for exceptional fiction, with a focus on well-developed characters, memorable language, and immersive settings, as well as provocatively wrought subject matter conveyed via a distinct voice. While there are no length requirements, our journal has limited space, and manuscripts over 12,000 words will especially need to impress. Category: Fiction Translations: Not allowed. File types: .doc, .docx Number of Pieces: Up to 5 pieces per submission. Separate Files: Each piece must be submitted in a separate file. Anonymous submissions are not required. Simultaneous submissions are allowed. Reprints are not allowed. Multiple entries are allowed. AI-assisted works are not allowed. Return to overview / See other calls You are not logged in . You need to log in before you can submit. Sign up if you haven't already. (A subscription is not required to submit.) Cookie Consent: This site uses secure first-party cookies for essential, preference-setting, and statistical purposes. We do not use any marketing, advertising, or third-party cookies. Read our full cookie policy . Accept All Cookies Allow Essential Cookies Only Powered by Duosuma: Duotrope's Submission Manager About Duosuma | How to Submit | Get Help | Opportunities Go to Duotrope, our writers' resource | About Duotrope Terms of Use | Your Data Rights Privacy Policy | Cookies Policy Links for Pleiades: Literature in Context Go to their website See Duotrope listing",
+    "detailEnriched": "2026-12-03"
   },
   {
     "id": "call-cc93fa55212165bcb509",
@@ -6016,7 +6078,8 @@
       "payment",
       "paid",
       "simultaneous"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-150d854b7b33892c8a0b",
@@ -6280,7 +6343,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-4126ff5c1ffc2e86d4ec",
@@ -6375,7 +6439,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-aec93ddb53fd98968de2",
@@ -6398,9 +6463,15 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
+      "fee",
       "simultaneous",
-      "fee"
-    ]
+      "reprints"
+    ],
+    "detailChecked": "2026-12-03",
+    "reprints": "No",
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=TiHgJKS-d5WzQ-coVE6rq",
+    "requirementsEvidence": "Cypress Review: Issue V: poetry, fiction, art, photography | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Cypress Review: Issue V: poetry, fiction, art, photography Free What we’re accepting Poetry, fiction, photography, and art What to send Poetry: up to 5 poems, no more than 5 pages total Fiction: up to 5 pieces, no more than 5 pages total (flash fiction works best) Art/photography: up to 5 images General rules Please submit through Duotrope, not by email, and send work in only one genre per reading period. Unpublished work only. Simultaneous submissions are welcome. If your work is accepted elsewhere, just email us and we’ll withdraw it for you. How to submit Poetry and fiction: Upload one .doc, .docx, or .pdf file with all your pieces in it. Name the file with your full name. Art and photography: Upload each image as its own .jpg or .png file, with your full name in each file name. Bio and cover letter Include a short bio of 50 words or less, with your full name, in Duotrope’s bio field. We’ll use it if we publish your work. A cover letter is optional. Response time We usually reply within 3–4 months, sometimes sooner. If you haven’t heard from us after 4 months, feel free to check in. Questions? If you have questions or need help submitting, please contact us . We’re happy to help! (Cypress Review is run by the team at Cypress Editorial . We offer free sample edits, consults, and editing services.) Payment We’re run by volunteers, so we can’t offer payment at this time. Categories: Fiction/Poetry/Art File types: .doc, .docx, .pdf, .jpg, .jpeg, .png Number of Pieces: Up to 5 pieces per fiction submission. Up to 5 pieces per poetry submission. Up to 5 pieces per art submission. Single File: Required . All pieces must be s",
+    "detailEnriched": "2026-12-03"
   },
   {
     "id": "call-82444e2d1215dcd75381",
@@ -6420,7 +6491,8 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailChecked": "2026-12-03"
   },
   {
     "id": "call-f4e0590f3f65acb8b234",
@@ -6759,5 +6831,56 @@
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "evidence": "Multiple categories or reading windows; verify individual fiction call"
+  },
+  {
+    "id": "profile-fractured-flash",
+    "status": "open",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "name": "Fractured Lit — Flash Fiction",
+    "url": "https://fracturedlit.submittable.com/submit",
+    "genres": [
+      "Literary fiction"
+    ],
+    "minWords": 401,
+    "maxWords": 1000,
+    "paid": true,
+    "payment": "$75 per original story",
+    "fee": 0,
+    "simultaneous": "Yes",
+    "reprints": "Yes",
+    "profileSource": "https://fracturedlit.submittable.com/submit",
+    "profileDate": "2026-12-03",
+    "profileNote": "Literary emphasis; speculative eligibility not established. Reprints unpaid.",
+    "profileStale": false,
+    "verified": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "Official portal states both regular categories open year round",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "profile-fractured-micro",
+    "status": "open",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "name": "Fractured Lit — Micro Fiction",
+    "url": "https://fracturedlit.submittable.com/submit",
+    "genres": [
+      "Literary fiction"
+    ],
+    "maxWords": 400,
+    "paid": true,
+    "payment": "$50 per original story",
+    "fee": 0,
+    "simultaneous": "Yes",
+    "reprints": "Yes",
+    "profileSource": "https://fracturedlit.submittable.com/submit",
+    "profileDate": "2026-12-03",
+    "profileNote": "Literary emphasis; speculative eligibility not established. Reprints unpaid.",
+    "profileStale": false,
+    "verified": "2026-12-03",
+    "sourceHealth": "reachable",
+    "evidence": "Official portal states both regular categories open year round",
+    "checked": "2026-12-03"
   }
 ]

@@ -367,7 +367,7 @@
   {
     "id": "market-strange-horizons",
     "name": "Strange Horizons",
-    "url": "https://strangehorizons.com/submit/fiction-submission-guidelines/",
+    "url": "https://strangehorizons.com/wordpress/submit/fiction-submission-guidelines/",
     "genres": [
       "Speculative fiction",
       "Science fiction",
@@ -6384,5 +6384,159 @@
     "extractedKeys": [
       "fee"
     ]
+  },
+  {
+    "id": "market-hell-itself",
+    "name": "Hell Itself",
+    "url": "https://hellitself.com/submission-guidelines/",
+    "genres": [
+      "Science fiction",
+      "Fantasy",
+      "Horror"
+    ],
+    "minWords": 1000,
+    "maxWords": 7500,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "extractedKeys": [
+      "minWords",
+      "maxWords"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": "No explicit current fiction availability found"
+  },
+  {
+    "id": "market-tasavvur",
+    "name": "Tasavvur",
+    "url": "https://tasavvurnama.com/fiction/",
+    "genres": [
+      "Speculative fiction",
+      "Science fiction",
+      "Fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": true,
+    "payment": "pay 5 cents per word",
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "simultaneous": "Yes",
+    "extractedKeys": [
+      "payment",
+      "paid",
+      "simultaneous"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": "No explicit current fiction availability found"
+  },
+  {
+    "id": "market-three-lobed-burning-eye",
+    "name": "Three-Lobed Burning Eye",
+    "url": "https://threelobedmag.moksha.io/publication/three-lobed-burning-eye-magazine/guidelines",
+    "genres": [
+      "Horror",
+      "Fantasy",
+      "Science fiction"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "extractedKeys": [],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": "No explicit current fiction availability found"
+  },
+  {
+    "id": "market-galaxy-s-edge-anthologies",
+    "name": "Galaxy’s Edge Anthologies",
+    "url": "https://www.galaxysedge.com/submissions/",
+    "genres": [
+      "Science fiction",
+      "Fantasy"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-03",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "checked": "2026-12-03",
+    "sourceHealth": "reachable",
+    "simultaneous": "No",
+    "extractedKeys": [
+      "simultaneous"
+    ],
+    "detailsSource": "Automated extraction from guidelines; confirm before submitting",
+    "evidence": "Possible closure; check scope on official page"
+  },
+  {
+    "id": "lead-1bbe42bba6c390143e2d",
+    "name": "Taking Submissions: Leviathan",
+    "url": "https://horrortree.com/taking-submissions-leviathan/",
+    "genres": [
+      "Unclassified"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-03",
+    "source": "Horror Tree",
+    "published": "2026-12-03",
+    "kind": "lead"
+  },
+  {
+    "id": "lead-3b6f79ca92a7e9e9707f",
+    "name": "Ten Publishers Open to Direct Submissions in December 2026",
+    "url": "https://authorspublish.com/ten-publishers-open-to-direct-submissions-in-december-2026/",
+    "genres": [
+      "Unclassified"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-03",
+    "source": "Authors Publish",
+    "published": "2026-12-03",
+    "kind": "lead"
   }
 ]

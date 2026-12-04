@@ -19,7 +19,7 @@
     "verified": null,
     "status": "review",
     "url": "https://www.unchartedmag.com/submit/",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "No explicit current fiction availability found",
     "added": null,
     "sourceHealth": "reachable",
@@ -40,10 +40,10 @@
     "payment": "$0.05/word for winner",
     "fee": null,
     "deadline": "2026-12-15",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "status": "closed",
     "url": "https://www.thephantompulse.com/submissions/",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "we are currently closed",
     "added": null,
     "sourceHealth": "reachable",
@@ -65,7 +65,7 @@
     "verified": null,
     "status": "review",
     "url": "https://www.unchartedmag.com/2026-uncharted-magazine-novel-excerpt-prize-judged-by-liz-shipton/",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "No explicit current fiction availability found",
     "added": null,
     "sourceHealth": "reachable",
@@ -88,7 +88,7 @@
     "deadline": null,
     "verified": null,
     "status": "likely",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "online submissions system; current window not confirmed",
     "extractedKeys": [
       "minWords",
@@ -116,7 +116,7 @@
     "deadline": null,
     "verified": null,
     "status": "likely",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "online submissions form for fiction; current window not confirmed",
     "extractedKeys": [
       "maxWords"
@@ -142,7 +142,7 @@
     "deadline": null,
     "verified": null,
     "status": "likely",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "online submissions system; current window not confirmed",
     "simultaneous": "No",
     "extractedKeys": [
@@ -173,7 +173,7 @@
     "deadline": null,
     "verified": null,
     "status": "likely",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "online submissions form; current window not confirmed",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -199,7 +199,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "No explicit current fiction availability found",
     "extractedKeys": [
       "minWords",
@@ -227,7 +227,7 @@
     "deadline": null,
     "verified": null,
     "status": "likely",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "Official guidelines provide fiction submission by email",
     "extractedKeys": [
       "maxWords"
@@ -255,7 +255,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "No explicit current fiction availability found",
     "added": null,
     "sourceHealth": "reachable",
@@ -281,9 +281,9 @@
     "payment": null,
     "fee": null,
     "deadline": null,
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "status": "closed",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "closed to submissions",
     "extractedKeys": [
       "maxWords"
@@ -313,7 +313,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "HTTP Error 404: Not Found",
     "added": null,
     "sourceHealth": "unavailable",
@@ -340,7 +340,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "No explicit current fiction availability found",
     "extractedKeys": [
       "minWords",
@@ -367,7 +367,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "No explicit current fiction availability found",
     "extractedKeys": [
       "minWords",
@@ -394,9 +394,9 @@
     "payment": null,
     "fee": null,
     "deadline": null,
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "status": "closed",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "we are currently closed to submissions",
     "reprints": "No",
     "simultaneous": "No",
@@ -426,7 +426,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "Possible closure; check scope on official page",
     "simultaneous": "Yes",
     "extractedKeys": [
@@ -457,7 +457,7 @@
     "deadline": null,
     "verified": null,
     "status": "review",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "No explicit current fiction availability found",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -482,7 +482,7 @@
     "deadline": null,
     "verified": null,
     "status": "likely",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "Official guidelines indicate fiction submission route; current window unconfirmed",
     "simultaneous": "No",
     "extractedKeys": [
@@ -576,7 +576,7 @@
     "published": "2026-11-30",
     "kind": "lead",
     "publicationType": "Anthology announcement",
-    "anthologyChecked": "2026-12-03",
+    "anthologyChecked": "2026-12-04",
     "announcementHints": {
       "simultaneous": "No"
     },
@@ -622,7 +622,7 @@
     "published": "2026-11-27",
     "kind": "lead",
     "publicationType": "Anthology announcement",
-    "anthologyChecked": "2026-12-03",
+    "anthologyChecked": "2026-12-04",
     "announcementHints": {
       "reprints": "Yes",
       "deadline": "2027-05-31"
@@ -649,7 +649,7 @@
     "published": "2026-11-27",
     "kind": "lead",
     "publicationType": "Anthology announcement",
-    "anthologyChecked": "2026-12-03",
+    "anthologyChecked": "2026-12-04",
     "announcementHints": {
       "reprints": "Yes",
       "deadline": "2027-05-31"
@@ -810,10 +810,10 @@
     "payment": "pay 5 cents/word",
     "fee": null,
     "deadline": null,
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "status": "closed",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [
       "minWords",
@@ -843,7 +843,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "No explicit current fiction availability found",
     "sourceHealth": "reachable",
     "extractedKeys": [],
@@ -870,7 +870,7 @@
     "verified": null,
     "status": "likely",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [
       "minWords",
@@ -898,7 +898,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -919,10 +919,10 @@
     "payment": null,
     "fee": null,
     "deadline": null,
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "status": "closed",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [
       "maxWords"
@@ -948,7 +948,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "reprints": "Yes",
     "extractedKeys": [
@@ -978,7 +978,7 @@
     "verified": null,
     "status": "likely",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [
       "minWords",
@@ -1007,7 +1007,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "Possible closure; check scope on official page",
     "sourceHealth": "reachable",
     "extractedKeys": [
@@ -1035,7 +1035,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1060,7 +1060,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1083,10 +1083,10 @@
     "payment": null,
     "fee": null,
     "deadline": null,
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "status": "open",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [
       "minWords",
@@ -1115,7 +1115,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1140,7 +1140,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
     "sourceHealth": "unavailable",
     "firstSeenUnknown": true,
@@ -1162,7 +1162,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [
       "minWords",
@@ -1189,7 +1189,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1213,7 +1213,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "No explicit current fiction availability found",
     "sourceHealth": "reachable",
     "firstSeenUnknown": true,
@@ -1239,7 +1239,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1263,7 +1263,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1287,7 +1287,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "simultaneous": "Yes",
     "extractedKeys": [
@@ -1314,7 +1314,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1339,7 +1339,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "Possible closure; check scope on official page",
     "sourceHealth": "reachable",
     "firstSeenUnknown": true,
@@ -1363,10 +1363,10 @@
     "payment": null,
     "fee": null,
     "deadline": null,
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "status": "closed",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "Official schedule excludes December",
     "sourceHealth": "reachable",
     "firstSeenUnknown": true,
@@ -1393,7 +1393,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1417,7 +1417,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "HTTP Error 404: Not Found",
     "sourceHealth": "unavailable",
     "firstSeenUnknown": true,
@@ -1439,7 +1439,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [
       "minWords",
@@ -1466,7 +1466,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1490,7 +1490,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1514,7 +1514,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [
       "maxWords"
@@ -1540,7 +1540,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1564,7 +1564,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "No explicit current fiction availability found",
     "sourceHealth": "reachable",
     "firstSeenUnknown": true,
@@ -1591,7 +1591,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1615,7 +1615,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "HTTP Error 403: Forbidden",
     "sourceHealth": "unavailable",
     "firstSeenUnknown": true,
@@ -1637,7 +1637,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [
       "minWords",
@@ -1664,7 +1664,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [
       "minWords",
@@ -1691,7 +1691,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "HTTP Error 404: Not Found",
     "sourceHealth": "unavailable",
     "firstSeenUnknown": true,
@@ -1713,7 +1713,7 @@
     "verified": null,
     "status": "review",
     "added": null,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "HTTP Error 404: Not Found",
     "sourceHealth": "unavailable",
     "firstSeenUnknown": true,
@@ -1735,12 +1735,12 @@
     "payment": null,
     "fee": null,
     "deadline": null,
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "status": "open",
     "added": "2026-12-02",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1766,7 +1766,7 @@
     "added": "2026-12-02",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1792,7 +1792,7 @@
     "added": "2026-12-02",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -1818,7 +1818,7 @@
     "added": "2026-12-02",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "submissionUrl": "https://apexbookcompany.moksha.io/publication/apex-magazine-flash-fiction",
     "portalHealth": "reachable",
@@ -1863,7 +1863,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -1887,7 +1887,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -1912,7 +1912,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -1938,15 +1938,15 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-ammonite-review-5J32u",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-7e0f489d40c839b244a1",
@@ -1965,7 +1965,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -1992,7 +1992,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -2021,7 +2021,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2045,7 +2045,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2066,18 +2066,18 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-bimbo-book-ii-0L9gj",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "simultaneous"
     ],
     "simultaneous": "Yes",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-855b7224ae5a6cba05c7",
@@ -2096,7 +2096,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -2120,12 +2120,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/bound-by-words-1st-contest-of-2027-0JmSp",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords"
@@ -2133,7 +2133,7 @@
     "minWords": 50,
     "maxWords": 75,
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-77b7dedc4f5f4d31c326",
@@ -2152,7 +2152,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2176,7 +2176,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2200,7 +2200,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2224,7 +2224,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2245,12 +2245,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/cafelit-h6j2N",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords"
@@ -2258,7 +2258,7 @@
     "minWords": 50,
     "maxWords": 3000,
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-94b8726a6d705b370ff3",
@@ -2277,7 +2277,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2301,7 +2301,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2322,15 +2322,15 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/childrens-picture-books-writer-0OGxP",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-227b6c2bd3bc81d7d2e2",
@@ -2346,12 +2346,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/consequence-0N4pz",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords"
@@ -2359,7 +2359,7 @@
     "minWords": 1000,
     "maxWords": 5000,
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-b51056bf655b6f172b92",
@@ -2378,7 +2378,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2402,7 +2402,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -2429,7 +2429,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2453,7 +2453,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -2480,7 +2480,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -2506,15 +2506,15 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-dribble-drabble-review-yj7wj",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-da50ab6cb87be31e166c",
@@ -2533,7 +2533,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2557,7 +2557,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2581,7 +2581,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2602,15 +2602,15 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/flash-phantoms-Cgdu4",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-8d33e9bf4514ff2da83a",
@@ -2629,7 +2629,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2653,7 +2653,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2674,12 +2674,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-fools-world-general-submissions-LeS50",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords"
@@ -2687,7 +2687,7 @@
     "minWords": 800,
     "maxWords": 1200,
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-8f1be6a57900bbd7806a",
@@ -2706,7 +2706,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2730,7 +2730,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2754,7 +2754,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -2778,12 +2778,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-genre-society-6iw7J",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "reprints",
       "simultaneous"
@@ -2791,7 +2791,7 @@
     "reprints": "No",
     "simultaneous": "Yes",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-18154e1ccaf2b84bcc8e",
@@ -2807,15 +2807,15 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-gilded-weathervane-0gjbk",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-76907b3ba8d4b3c03458",
@@ -2834,7 +2834,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2858,7 +2858,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2882,7 +2882,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2906,7 +2906,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2927,12 +2927,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/house-of-long-shadows-DgPg2",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords"
@@ -2940,7 +2940,7 @@
     "minWords": 2000,
     "maxWords": 10000,
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-f9968dd969e284f51adc",
@@ -2959,7 +2959,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Fiction eligibility not established on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -2980,12 +2980,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/incensepunk-magazine-Dgl9s",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords",
@@ -2995,7 +2995,7 @@
     "maxWords": 6000,
     "simultaneous": "Yes",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-1c273b7cb691d07b981b",
@@ -3011,15 +3011,15 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/inkhorn-review-iGX4p",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-545723c68c0670f1fbed",
@@ -3035,12 +3035,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/inky-bones-press-O0FZX",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords",
@@ -3052,7 +3052,7 @@
     "simultaneous": "No",
     "deadline": "2027-01-11",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-1211012089f942ac7c73",
@@ -3068,12 +3068,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/intricacy-literary-review-rJ314",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords"
@@ -3081,7 +3081,7 @@
     "minWords": 1000,
     "maxWords": 5000,
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-6cf32332eac0b7c817b3",
@@ -3100,7 +3100,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3121,18 +3121,18 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-itch-lit-0jBOk",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "simultaneous"
     ],
     "simultaneous": "Yes",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-64449f01f45dc6a75213",
@@ -3151,7 +3151,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -3178,7 +3178,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -3202,18 +3202,18 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/jitney-books-5g28K",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "simultaneous"
     ],
     "simultaneous": "Yes",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-fa6f4ae767930c00efe7",
@@ -3232,7 +3232,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3256,7 +3256,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -3284,18 +3284,18 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/macrame-literary-journal-vY9pM",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "deadline"
     ],
     "deadline": "2027-11-30",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-9697d4ce51a210810557",
@@ -3314,7 +3314,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3338,7 +3338,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3362,7 +3362,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3386,7 +3386,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3410,7 +3410,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -3434,12 +3434,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/midwest-weird-DL9g3",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords"
@@ -3447,7 +3447,7 @@
     "minWords": 1000,
     "maxWords": 4000,
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-b0a2ec2f5f80766a3373",
@@ -3466,7 +3466,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -3497,7 +3497,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3518,18 +3518,18 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-new-voices-fiction-award-6GP8W",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "simultaneous"
     ],
     "simultaneous": "Yes",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-87324c97c8474bf15b1a",
@@ -3548,7 +3548,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3572,7 +3572,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3593,12 +3593,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/overheard-open-reading-period-QJ7wZ",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords"
@@ -3606,7 +3606,7 @@
     "minWords": 15000,
     "maxWords": 120000,
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-af203e4a000fd11482ce",
@@ -3625,7 +3625,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3649,7 +3649,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -3673,12 +3673,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-plentitudes-R07iK",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
     "lastListed": "2026-12-02",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords"
@@ -3686,7 +3686,7 @@
     "minWords": 1000,
     "maxWords": 5000,
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-ca748a104551472b7368",
@@ -3705,7 +3705,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -3734,7 +3734,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -3762,7 +3762,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3786,7 +3786,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -3810,15 +3810,15 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/sandpiper-review-Ti2w2",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-54620b8c0ee594610fa7",
@@ -3834,15 +3834,15 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/scop-lit-fine-arts-mag-kings-college-N0zdB",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-30db115e6a73b5f23d06",
@@ -3858,15 +3858,15 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/silver-wings-review-0jXwj",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-42ba970f9d1f109ecd32",
@@ -3882,15 +3882,15 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/slant-books-lc28U",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-b1dafb09167458c4ef0a",
@@ -3909,7 +3909,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3933,7 +3933,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -3954,12 +3954,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/sun-hit-contest-NG3MW",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "simultaneous",
       "deadline"
@@ -3967,7 +3967,7 @@
     "simultaneous": "Yes",
     "deadline": "2027-02-27",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-5c08ba9a0094d00ce39f",
@@ -3986,7 +3986,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -4010,7 +4010,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -4036,12 +4036,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/thriller-magazine-QCf8b",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords"
@@ -4049,7 +4049,7 @@
     "minWords": 1000,
     "maxWords": 7000,
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-f21177dbf2435597fe93",
@@ -4068,7 +4068,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Individual categories listed separately",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -4092,7 +4092,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Fiction eligibility not established on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -4116,7 +4116,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [
@@ -4145,7 +4145,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -4166,15 +4166,15 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/wildscape-literary-journal-O0WX8",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-5b092fe9559943d37af8",
@@ -4190,18 +4190,18 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/willows-wept-review-1E1K7",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Fiction eligibility not established on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "simultaneous"
     ],
     "simultaneous": "Yes",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-7e320018678035b0ad9b",
@@ -4220,7 +4220,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "evidence": "Fiction eligibility not established on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
     "individualChecked": "2026-12-03",
     "extractedKeys": [],
@@ -4241,12 +4241,12 @@
     "status": "review",
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/writing-teacher-h6ZGF",
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "No explicit current availability on individual page",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "verified": null,
-    "individualChecked": "2026-12-03",
+    "individualChecked": "2026-12-04",
     "extractedKeys": [
       "minWords",
       "maxWords"
@@ -4254,7 +4254,7 @@
     "minWords": 250,
     "maxWords": 1000,
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "lead-9674545170c344ea31f3",
@@ -4289,19 +4289,19 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/backsliders-DjPw9",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
     "evidence": "Individual categories listed separately",
-    "individualChecked": "2026-12-03",
-    "checked": "2026-12-03",
+    "individualChecked": "2026-12-04",
+    "checked": "2026-12-04",
     "extractedKeys": [
       "simultaneous"
     ],
     "simultaneous": "Yes",
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
-    "structuredChecked": "2026-12-03"
+    "structuredChecked": "2026-12-04"
   },
   {
     "id": "portal-ddb75c0ed6f95a40354e",
@@ -4316,7 +4316,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-bookish-magazine-NGmuJ",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4338,14 +4338,14 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/bright-flash-literary-review-iIgig",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
     "evidence": "Individual categories listed separately",
-    "individualChecked": "2026-12-03",
-    "structuredChecked": "2026-12-03",
-    "checked": "2026-12-03"
+    "individualChecked": "2026-12-04",
+    "structuredChecked": "2026-12-04",
+    "checked": "2026-12-04"
   },
   {
     "id": "portal-72c8ab84534f98ab2e3a",
@@ -4360,7 +4360,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/broad-ripple-review-vGnmj",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4382,14 +4382,14 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-brussels-review-IcwMz",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
     "evidence": "Individual categories listed separately",
-    "individualChecked": "2026-12-03",
-    "structuredChecked": "2026-12-03",
-    "checked": "2026-12-03"
+    "individualChecked": "2026-12-04",
+    "structuredChecked": "2026-12-04",
+    "checked": "2026-12-04"
   },
   {
     "id": "portal-cbbd3fb5a2efbd51c7a7",
@@ -4404,7 +4404,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/childrens-picture-books-writers-nRgxX",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4426,7 +4426,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/emergent-reader-books-children-tIGXz",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4448,7 +4448,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/flash-fiction-OJBWS",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4470,14 +4470,14 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/flash-fiction-collections-noJBg",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
     "evidence": "Individual categories listed separately",
-    "individualChecked": "2026-12-03",
-    "structuredChecked": "2026-12-03",
-    "checked": "2026-12-03"
+    "individualChecked": "2026-12-04",
+    "structuredChecked": "2026-12-04",
+    "checked": "2026-12-04"
   },
   {
     "id": "portal-6f3784d6be8540cf8c5f",
@@ -4492,7 +4492,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-itch-press-anthologies-LjZPj",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4514,7 +4514,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/loblolly-press-hJgJP",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4536,7 +4536,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-markaz-review-OGqkp",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4558,14 +4558,14 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/moocat-net-IGpZw",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
     "evidence": "Fiction eligibility not established on individual page",
-    "individualChecked": "2026-12-03",
-    "structuredChecked": "2026-12-03",
-    "checked": "2026-12-03"
+    "individualChecked": "2026-12-04",
+    "structuredChecked": "2026-12-04",
+    "checked": "2026-12-04"
   },
   {
     "id": "portal-62b816a328451b1de216",
@@ -4580,7 +4580,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/neon-and-smoke-NJNsw",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4624,7 +4624,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/the-north-lit-review-TgbDU",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4646,14 +4646,14 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/orison-prizes-poetry-fiction-eyhfu",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
     "evidence": "Individual categories listed separately",
-    "individualChecked": "2026-12-03",
-    "structuredChecked": "2026-12-03",
-    "checked": "2026-12-03"
+    "individualChecked": "2026-12-04",
+    "structuredChecked": "2026-12-04",
+    "checked": "2026-12-04"
   },
   {
     "id": "portal-65a75ff4655d775362a6",
@@ -4668,7 +4668,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/rock-salt-journal-iGZxk",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4690,7 +4690,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/salvation-south-VokSv",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4712,7 +4712,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/space-and-time-nDoUw",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4734,14 +4734,14 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
     "evidence": "Individual categories listed separately",
-    "individualChecked": "2026-12-03",
-    "structuredChecked": "2026-12-03",
-    "checked": "2026-12-03"
+    "individualChecked": "2026-12-04",
+    "structuredChecked": "2026-12-04",
+    "checked": "2026-12-04"
   },
   {
     "id": "portal-84b2404a5305652d48be",
@@ -4756,7 +4756,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/thin-places-literary-journal-DGBXu",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4778,7 +4778,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/unbound-ink-literary-magazine-ajJzX",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4800,7 +4800,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/up-north-literary-journal-Rgcmu",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4822,7 +4822,7 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/velox-books-OGjzQ",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
@@ -4844,14 +4844,14 @@
     "firstSeenUnknown": false,
     "source": "Duosuma public fiction directory",
     "submissionUrl": "https://duotrope.com/duosuma/submit/wandering-aengus-press-NtMFK",
-    "lastListed": "2026-12-03",
+    "lastListed": "2026-12-04",
     "status": "review",
     "sourceHealth": "reachable",
     "verified": null,
     "evidence": "No explicit current availability on individual page",
-    "individualChecked": "2026-12-03",
-    "structuredChecked": "2026-12-03",
-    "checked": "2026-12-03"
+    "individualChecked": "2026-12-04",
+    "structuredChecked": "2026-12-04",
+    "checked": "2026-12-04"
   },
   {
     "id": "call-772841f4bd3c932cdf18",
@@ -4862,28 +4862,26 @@
     "fee": 0,
     "name": "Incensepunk Magazine — Flash Fiction Free Open",
     "url": "https://duotrope.com/duosuma/submit/incensepunk-magazine-Dgl9s",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=cCLg8g2-Dgl9s-lIv5eir",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=cCLg8g2-Dgl9s-TlC01Q0",
     "genres": [
-      "Unclassified"
+      "Flash fiction"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "maxWords",
-      "fee",
-      "simultaneous",
-      "reprints"
+      "fee"
     ],
     "detailChecked": "2026-12-03",
-    "reprints": "Yes",
-    "simultaneous": "Yes",
+    "reprints": null,
+    "simultaneous": null,
     "maxWords": 1499,
-    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=cCLg8g2-Dgl9s-lIv5eir",
-    "requirementsEvidence": "Incensepunk Magazine: Flash Fiction | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Incensepunk Magazine: Flash Fiction Free Length Under 1,500 words Pay $25, plus lifetime “paid” subscription to Incensepunk Magazine. Stories included in annual anthology also receive pro-rata share of 50% of profits (each story’s author receiving a share from that 50% proportioned by the length of their contribution to the total length of the book) and a print copy of the anthology. See the sample contract for details. Rights First digital print plus one-time non-exclusive digital and print rights (for the annual anthology). Formatting We aren’t too picky on formatting, but don’t try to get clever with it - Substack, where the magazine is hosted, is designed to send posts as emails, which means formatting is more or less barebones. Bold/italics/underlines, special characters, and horizontal rule/divider work fine, but multiple fonts, indenting, tables, etc., are no-go. What We Want to See Sci-fi worlds that embrace the breadth of human religion Complex characters that experience doubt as well as faith Compelling journeys, whether metaphysical or adventurous A light at the end of the tunnel, even if the way there is fraught Thoughtful re-imagining of religious aesthetics in future settings. What We Aren’t Looking For Apologetics or sermonizing on any particular faith Made-up religions or unstructured spirituality Characters who are walking exemplars of their church Bashing other religions or the non-religious Transparent allegories of contemporary political issues Additional tips A few additional tips to keep in mind: Read the Incensepunk Manifesto to find out if your story is a good fit. AI-generated content is not accepted. If you do not hea",
+    "detailsSource": "https://duotrope.com/duosuma/submit/incensepunk-magazine-Dgl9s",
+    "requirementsEvidence": "Flash Fiction Free Open Length Under 1,500 words Pay $25, plus lifetime “paid” subscription to Incensepunk Magazine. Stories included in annual anthology also receive pro-rata share of 50% of profits (each story’s author receiving a share from that 50% proportioned by the length of their contribution to the total length of the book) and a print copy of the anthology. See the sample contract for details. Rights First digital print plus one-time non-exclusive digital and print rights (for the annual anthology). Formatting We aren’t too picky on formatting, but don’t try to get clever with it - Substack, where the magazine is hosted, is designed to send posts as emails, which means formatting is more or less barebones. Bold/italics/underlines, special characters, and horizontal rule/divider work fine, but multiple fonts, indenting, tables, etc., are no-go. What We Want to See Sci-fi worlds that embrace the breadth of human religion Complex characters that experience doubt as well as faith Compelling journeys, whether metaphysical or adventurous A light at the end of the tunnel, even if the way there is fraught Thoughtful re-imagining of religious aesthetics in future settings. What We Aren’t Looking For Apologetics or sermonizing on any particular faith Made-up religions or unstructured spirituality Characters who are walking exemplars of their church Bashing other religions or the non-religious Transparent allegories of contemporary political issues Additional tips A few additional tips to keep in mind: Read the Incensepunk Manifesto to find out if your story is a good fit. AI-generated content is not accepted. If you do not hear from us after three months, feel free to send a follow-up query. Here’s a preview of our contract . Note that this is just a sample; actual cont",
     "detailEnriched": "2026-12-03"
   },
   {
@@ -4897,21 +4895,29 @@
     "fee": 0,
     "name": "Incensepunk Magazine — Short Fiction Free Open",
     "url": "https://duotrope.com/duosuma/submit/incensepunk-magazine-Dgl9s",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=EVRG38F-Dgl9s-lIv5eir",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=EVRG38F-Dgl9s-TlC01Q0",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "minWords",
+      "fee",
+      "reprints",
       "maxWords",
-      "fee"
-    ]
+      "simultaneous"
+    ],
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=EVRG38F-Dgl9s-TlC01Q0",
+    "requirementsEvidence": "Incensepunk Magazine: Short Fiction | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Incensepunk Magazine: Short Fiction Free Guidelines Length About 4,000 to 6,000 words Pay $100, plus lifetime “paid” subscription to Incensepunk Magazine. Stories included in annual anthology also receive pro-rata share of 50% of profits (each story’s author receiving a share from that 50% proportioned by the length of their contribution to the total length of the book) and a print copy of the anthology. See the sample contract for details. Rights First digital print plus one-time non-exclusive digital and print rights (for the annual anthology). Formatting We aren’t too picky on formatting, but don’t try to get clever with it - Substack, where the magazine is hosted, is designed to send posts as emails, which means formatting is more or less barebones. Bold/italics/underlines, special characters, and horizontal rule/divider work fine, but multiple fonts, indenting, tables, etc., are no-go. What We Want to See Sci-fi worlds that embrace the breadth of human religion Complex characters that experience doubt as well as faith Compelling journeys, whether metaphysical or adventurous A light at the end of the tunnel, even if the way there is fraught Thoughtful re-imagining of religious aesthetics in future settings. What We Aren’t Looking For Apologetics or sermonizing on any particular faith Made-up religions or unstructured spirituality Characters who are walking exemplars of their church Bashing other religions or the non-religious Transparent allegories of contemporary political issues Additional tips A few additional tips to keep in mind: Read the Incensepunk Manifesto to find out if your story is a good fit. AI-generated content is not accept",
+    "detailChecked": "2026-12-04",
+    "reprints": "Yes",
+    "simultaneous": "Yes",
+    "detailEnriched": "2026-12-04"
   },
   {
     "id": "call-90c6f9cbf623f1b5b169",
@@ -4922,20 +4928,22 @@
     "fee": 0,
     "name": "Flash Fiction Collections — Flash Fiction Collections Open Call Free Tips are always voluntary and never required Tip Jar Option Open",
     "url": "https://duotrope.com/duosuma/submit/flash-fiction-collections-noJBg",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=0L5TGj2-noJBg-QynDO6o",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=0L5TGj2-noJBg-LrNqTNd",
     "genres": [
-      "Unclassified"
+      "Flash fiction"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-03",
+    "detailsSource": "https://duotrope.com/duosuma/submit/flash-fiction-collections-noJBg",
+    "requirementsEvidence": "Flash Fiction Collections Open Call Free Tips are always voluntary and never required Tip Jar Option Open Please use a standard font - Times New Roman, Arial, Calibri, 12 point. Double space your work and indent paragraphs with no extra line between paragraphs. At the end of the collection please identify the stories you have published with us. If any of the stories you are submitting have been published by us or elsewhere please indicate this by putting a note at the end \"First published by ..... in ..... date\" It is up to you to confirm that the rights have reverted to you. Submit"
   },
   {
     "id": "call-5b6d16f9fc60f84a9939",
@@ -4946,20 +4954,24 @@
     "fee": 0,
     "name": "Bright Flash Literary Review — Flash and Short Fiction, Memoir, Rolling Submissions, No Theme Free Open",
     "url": "https://duotrope.com/duosuma/submit/bright-flash-literary-review-iIgig",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=6VOqh8w-iIgig-T1lTVID",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=6VOqh8w-iIgig-dlyi0hC",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
+      "maxWords",
       "fee"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-03",
+    "maxWords": 1500,
+    "detailsSource": "https://duotrope.com/duosuma/submit/bright-flash-literary-review-iIgig",
+    "requirementsEvidence": "Flash and Short Fiction, Memoir, Rolling Submissions, No Theme Free Open Submissions are always OPEN! Please submit flash, short fiction or memoir, up to 1500 words. Submit"
   },
   {
     "id": "call-a1a41ba47d8fa9217688",
@@ -4969,18 +4981,20 @@
     "parentPortal": "portal-1c273b7cb691d07b981b",
     "name": "Inkhorn Review — Micro Fiction Fee: usd $5.00 Open",
     "url": "https://duotrope.com/duosuma/submit/inkhorn-review-iGX4p",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=16h737J-iGX4p-0v5RYd5",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=16h737J-iGX4p-1VRLrie",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-03",
+    "detailsSource": "https://duotrope.com/duosuma/submit/inkhorn-review-iGX4p",
+    "requirementsEvidence": "Micro Fiction Fee: usd $5.00 Open We're after stories that do their whole job in a few hundred words — a voice that sounds like a person, a turn that lands, and no line explaining what the reader should have felt. Very short work has nowhere to hide, which is the point. A piece isn't considered micro fiction just because it's short. We consider micros a form of their own, somewhere between a poem and prose. WHAT TO SEND Up to three micros in a single document, none longer than 300 words. Reading fees help us pay our contributors. If the reading fee presents a challenge for you, please watch for our free reading periods (February, May, August and November). If any piece in your submission is accepted, we refund the full submission fee once your contributor agreement is signed. Send one micro submission at a time and wait for a response before sending another. You may have one open submission across all genres. One submission per writer per submission period. During paid submission periods, one submission per writer per quarter. SIMULTANEOUS SUBMISSIONS Yes. We assume you're submitting elsewhere. Withdraw here as soon as a piece is placed. PREVIOUSLY PUBLISHED WORK We don't accept it. A personal blog, newsletter, or public social media post counts as published. Workshop and private-group sharing does not. ARTIFICIAL INTELLIGENCE We publish human writing. Please don't send work generated by AI, in whole or in part. We're not talking about your spell-checker. The line we care about is the one the Authors Guild draws in its AI Best Practices for Authors : the words and the thinking should be yours. RESPONSE TIME We aim to respond within 30 days. If it's been longer than 60 days, please query. PAYMENT Inkhorn Review pays $25 per accepted micro , sent on publication day. Payme"
   },
   {
     "id": "call-6786d10c4449e8588bf7",
@@ -4991,20 +5005,24 @@
     "simultaneous": "Yes",
     "name": "The Brussels Review — Fiction Fee: eur €5.00 Open",
     "url": "https://duotrope.com/duosuma/submit/the-brussels-review-IcwMz",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=ENTjQ8Y-IcwMz-HCVqyID",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=ENTjQ8Y-IcwMz-06OlvlR",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "simultaneous"
+      "simultaneous",
+      "maxWords"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-03",
+    "maxWords": 2999,
+    "detailsSource": "https://duotrope.com/duosuma/submit/the-brussels-review-IcwMz",
+    "requirementsEvidence": "Fiction Fee: eur €5.00 Open What we look for Stories rarely fail because they are badly written. They fail because they are not new. Send us a story only you could have written: not the subject, but the angle, the treatment, the voice. Surprise us through how you tell it, not through what happens. Genre means nothing to us. A love story set in space is a love story. A ghost is a device, not a category. Keep your characters in the story, not at the centre of every sentence. Let the energy live in what happens. If you write in the first person, your narrator must confess, not testify. A narrator who only watches the hero and reports on him is not needed. Don't explain, and don't end on a moral. Length One story of up to 7,000 words, or up to three short stories totalling no more than 7,000 words. Stories under 3,000 words are considered for web publication only. Format All stories in a single document, each clearly titled. Your contact details and a short bio at the top, under your real name. Tell us where you live, what you do, and one small fact about your life. No list of publications. Plain formatting: no decorative fonts, colour or images. English throughout. Beyond a single word or phrase, untranslated passages are not accepted. doc, docx, txt or rtf. PDF files are not accepted. Check your formatting here: Manuscript Checker Translations Include the names and contact details of both the original author and the translator. Originality Unpublished anywhere, including personal blogs, websites and social media. Simultaneous submissions Welcome. Tell us at once if the work is accepted elsewhere. Response schedule Decisions go out in the first week of June and December. Submit"
   },
   {
     "id": "call-d69953d770f08862a7e3",
@@ -5015,19 +5033,24 @@
     "fee": 0,
     "name": "Macrame Literary Journal — Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
     "url": "https://duotrope.com/duosuma/submit/macrame-literary-journal-vY9pM",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=TRr5Fgt-vY9pM-TNA7Kj2",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=TRr5Fgt-vY9pM-YEdM4JP",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
+      "maxWords",
       "fee"
-    ]
+    ],
+    "maxWords": 1500,
+    "detailsSource": "https://duotrope.com/duosuma/submit/macrame-literary-journal-vY9pM",
+    "requirementsEvidence": "Fiction Free Tips are always voluntary and never required Tip Jar Option Open Closes on Wednesday, December 30, 2026 11:59 PM PST (in 26 days) . Please send only one, previously unpublished short story per submission, up to 1500 words. Do not resubmit a story you have sent in the past, even if it has been revised. Please use 12pt font double-spaced. We reserve the right to make very minor edits prior to publication. Remove all identifying information about the author from the submission itself, as well as from the file title. You can provide the author’s name, short bio, and contact information in the appropriate space in the submission platform. Submit",
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-95b6ee42068138e7ee77",
@@ -5038,20 +5061,26 @@
     "fee": 0,
     "name": "Macrame Literary Journal — Micro-Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
     "url": "https://duotrope.com/duosuma/submit/macrame-literary-journal-vY9pM",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=DInI8gj-vY9pM-TNA7Kju",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=DInI8gj-vY9pM-YEdM4J9",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
+      "minWords",
+      "maxWords",
       "fee"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-03",
+    "minWords": 250,
+    "maxWords": 300,
+    "detailsSource": "https://duotrope.com/duosuma/submit/macrame-literary-journal-vY9pM",
+    "requirementsEvidence": "Micro-Fiction Free Tips are always voluntary and never required Tip Jar Option Open Closes on Wednesday, December 30, 2026 11:59 PM PST (in 26 days) . We are looking for strong stories within approximately 250-300 word limit. You can submit up to three micro-fiction stories per submission. Please enter the names of each micro-fiction story one at a time in the assigned fields, and then upload them all as a single file in a Word or PDF format. Please use 12pt font, double-spaced. Remove all identifying information from the document, including in the file name. Include the title and start each story on a new page. If you need to withdraw any part of your submission, please send a message indicating a specific story to withdraw. Submit"
   },
   {
     "id": "call-83ec7cc41b09e3c49678",
@@ -5062,28 +5091,26 @@
     "fee": 0,
     "name": "Silver Wings Review — Symphony of Heart Poetry Short Story & Art Contest Free Open",
     "url": "https://duotrope.com/duosuma/submit/silver-wings-review-0jXwj",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=OV079kO-0jXwj-yETXMj7",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=OV079kO-0jXwj-05HBMj7",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "maxWords",
-      "fee",
-      "simultaneous",
-      "reprints"
+      "fee"
     ],
     "detailChecked": "2026-12-03",
     "maxWords": 100,
-    "reprints": "No",
-    "simultaneous": "Yes",
-    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=OV079kO-0jXwj-yETXMj7",
-    "requirementsEvidence": "Silver Wings Review: Symphony of Heart Poetry Short Story & Art Contest | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Silver Wings Review: Symphony of Heart Poetry Short Story & Art Contest Free Deadline: Thursday, December 31, 2026 11:59 PM GMT Standard Time (in 28 days) . Theme : Love / Relationship/ Family/ Friendship / Nature / Happiness Submission Guidelines: Any submission already published elsewhere is ineligible for publication at Silver Wings Review . This includes any writing previously published on any book/printed media.If the work is found previously published, then it will be rejected immediately. For Flash Fiction/Non Fiction , you must submit no more than two pieces at a time. Word limit for each Flash Fiction/Non Fiction will be upto 4,000 words. For Short Story you can submit three Short Stories at a time. Word limit for each short story will be upto 4000 words. For poetry , you may submit up to three poems at a time. There is no limit of lines in case of poetry. For For Art Work & Photography .: Upto 5 Pieces at a time. Please format visual art/photography submissions as .jpg or .png files, preferably large format and high resolution. We need to see the original image file before any resizing / cropping / resolution changes / etc. For multiple pieces, please put the image files in a .zip folder and upload the folder, instead of multiple submissions or a PDF. Please use standard formatting guidelines. We prefer Times New Roman 12pt font, double-spaced for prose, and single-spaced for poetry. All submissions must be clearly titled and include word count. Contributors should not include their name or personal information on any part of the document itself. Include appropriate trigger warnings at the beginnin",
+    "reprints": null,
+    "simultaneous": null,
+    "detailsSource": "https://duotrope.com/duosuma/submit/silver-wings-review-0jXwj",
+    "requirementsEvidence": "Symphony of Heart Poetry Short Story & Art Contest Free Open Closes on Thursday, December 31, 2026 11:59 PM GMT Standard Time (in 27 days) . Theme : Love / Relationship/ Family/ Friendship / Nature / Happiness Submission Guidelines: Any submission already published elsewhere is ineligible for publication at Silver Wings Review . This includes any writing previously published on any book/printed media.If the work is found previously published, then it will be rejected immediately. For Flash Fiction/Non Fiction , you must submit no more than two pieces at a time. Word limit for each Flash Fiction/Non Fiction will be upto 4,000 words. For Short Story you can submit three Short Stories at a time. Word limit for each short story will be upto 4000 words. For poetry , you may submit up to three poems at a time. There is no limit of lines in case of poetry. For For Art Work & Photography .: Upto 5 Pieces at a time. Please format visual art/photography submissions as .jpg or .png files, preferably large format and high resolution. We need to see the original image file before any resizing / cropping / resolution changes / etc. For multiple pieces, please put the image files in a .zip folder and upload the folder, instead of multiple submissions or a PDF. Please use standard formatting guidelines. We prefer Times New Roman 12pt font, double-spaced for prose, and single-spaced for poetry. All submissions must be clearly titled and include word count. Contributors should not include their name or personal information on any part of the document itself. Include appropriate trigger warnings at the beginning of each piece. We will not consider work that centers either graphic violence or sex . We also will not tolerate work that promotes racism, homophobia, or other oppressive or hate",
     "detailEnriched": "2026-12-03"
   },
   {
@@ -5097,31 +5124,31 @@
     "deadline": "2026-12-31",
     "name": "The Plentitudes — 2027 Plentitudes Prizes for Fiction Fee: usd $20.00 Open",
     "url": "https://duotrope.com/duosuma/submit/the-plentitudes-R07iK",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=eLHnG8K-R07iK-d1DBhGw",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=eLHnG8K-R07iK-5N5bHJW",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "maxWords",
       "minWords",
       "fee",
-      "simultaneous",
+      "reprints",
+      "maxWords",
       "deadline",
-      "reprints"
+      "simultaneous"
     ],
-    "detailChecked": "2026-12-03",
+    "detailChecked": "2026-12-04",
     "fee": 20.0,
     "reprints": "No",
     "simultaneous": "Yes",
-    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=eLHnG8K-R07iK-d1DBhGw",
-    "requirementsEvidence": "The Plentitudes: 2027 Plentitudes Prizes for Fiction | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In The Plentitudes: 2027 Plentitudes Prizes for Fiction Fee: usd $20.00 Deadline: Thursday, December 31, 2026 11:59 PM UTC (in 28 days) . We are seeking submissions of short stories for The 2027 Plentitudes Prizes in Fiction . We are looking for pieces that are aligned with our philosophy: we believe in the power of writing—in its plentitudes of forms, styles, and modes of exploration—to move the spirit, shift the gaze, and offer new perspectives. We publish works from diverse contributors, from emerging writers to more established ones, and we especially love writing offering fresh perspectives and for the now. LGBTQ, BIPOC, and Disabled writers are particularly encouraged to submit. We are an international and multicultural journal, and welcome works from writers from all over the world. Guidelines: Short Stories of 1,000 - 5,000 words, double-spaced, 12 pt. font. Unpublished work only. No AI-generated works unless the specific usage is fully disclosed and acknowledged. Simultaneous submissions permitted but please inform us as soon as you place the piece elsewhere. Format: .doc, .pdf, or .docx file. We are a not-for-profit journal; to cover our administrative costs, we charge a reading fee of $20 per submission. Winners in each genre will receive $1,000; second-place winners will receive $300; and third-place winners will receive $200. Winners will be notified by email in March 2027 and published in the Journal's Spring 2027 Issue. Our Fiction Guest Judge is P. Paramita , author of the novel APPETITE—named one of 2026's most anticipated titles by Debutiful and Electric Literature . Learn more at: www.theplentitudes.com/prizes ",
-    "detailEnriched": "2026-12-03"
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=eLHnG8K-R07iK-5N5bHJW",
+    "requirementsEvidence": "The Plentitudes: 2027 Plentitudes Prizes for Fiction | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In The Plentitudes: 2027 Plentitudes Prizes for Fiction Fee: usd $20.00 Deadline: Thursday, December 31, 2026 11:59 PM UTC (in 27 days) . We are seeking submissions of short stories for The 2027 Plentitudes Prizes in Fiction . We are looking for pieces that are aligned with our philosophy: we believe in the power of writing—in its plentitudes of forms, styles, and modes of exploration—to move the spirit, shift the gaze, and offer new perspectives. We publish works from diverse contributors, from emerging writers to more established ones, and we especially love writing offering fresh perspectives and for the now. LGBTQ, BIPOC, and Disabled writers are particularly encouraged to submit. We are an international and multicultural journal, and welcome works from writers from all over the world. Guidelines: Short Stories of 1,000 - 5,000 words, double-spaced, 12 pt. font. Unpublished work only. No AI-generated works unless the specific usage is fully disclosed and acknowledged. Simultaneous submissions permitted but please inform us as soon as you place the piece elsewhere. Format: .doc, .pdf, or .docx file. We are a not-for-profit journal; to cover our administrative costs, we charge a reading fee of $20 per submission. Winners in each genre will receive $1,000; second-place winners will receive $300; and third-place winners will receive $200. Winners will be notified by email in March 2027 and published in the Journal's Spring 2027 Issue. Our Fiction Guest Judge is P. Paramita , author of the novel APPETITE—named one of 2026's most anticipated titles by Debutiful and Electric Literature . Learn more at: www.theplentitudes.com/prizes ",
+    "detailEnriched": "2026-12-04"
   },
   {
     "id": "call-cd8243faf250dc64175a",
@@ -5131,17 +5158,20 @@
     "parentPortal": "portal-4521b59f8cdf611590a1",
     "name": "Sunspot Literary Journal — Long form fiction, CNF, poetry, graphic novel Fee: usd $6.50 Open",
     "url": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=oeN1pF2-LIXJW-l5E73x9",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=oeN1pF2-LIXJW-6rAMZB9",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailsSource": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
+    "requirementsEvidence": "Long form fiction, CNF, poetry, graphic novel Fee: usd $6.50 Open Closes on Monday, December 14, 2026 11:59 PM UTC (in 10 days) . Single works of fiction or nonfiction, including scripts and screenplays, between 3,501 and 7,500 words can be submitted here. Graphic novels should run 5 to 17 pages. A single poem of 4 to 10 pages is accepted here. Please do not mix formats (for example, submitting a graphic novel and a poem in the same file). Also note that collections are not accepted in this open call . Submissions that do not meet these guidelines will be declined without review. Submit",
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-04c904536e37d431a4e4",
@@ -5151,18 +5181,20 @@
     "parentPortal": "portal-4521b59f8cdf611590a1",
     "name": "Sunspot Literary Journal — Flash, poetry, graphic novels, art Fee: usd $5.00 Open",
     "url": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=TRT1pFx-LIXJW-5EL73Zw",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=TRT1pFx-LIXJW-LQcMZ3S",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-04",
+    "detailsSource": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
+    "requirementsEvidence": "Flash, poetry, graphic novels, art Fee: usd $5.00 Open Closes on Tuesday, December 15, 2026 11:59 PM EST (in 11 days) . We accept all types of prose including essays, memoir, travel, teleplays, film and stage scripts. Using this form, submit: One or two pieces of flash fiction or nonfiction; total length of submission not to exceed 1,000 words OR Up to three poems, with each poem starting on a new page; total submission not to exceed three pages OR A graphic novel of 1 to 4 pages OR Artwork; total of two images In your cover letter, please indicate length and whether the piece is fiction, nonfiction, or poetry. Please do not mix submission formats (for example, provide one poem and one flash piece as a single entry). Mixed submissions will be rejected without review. Note that submissions that do not meet the guidelines will be declined without review. Do feel free to submit in separate categories by using the same form any number of times. Submit"
   },
   {
     "id": "call-2f7bd1f3c15fa17b55aa",
@@ -5173,20 +5205,22 @@
     "simultaneous": "Yes",
     "name": "The New Voices Fiction Award — The 2nd New Voices Fiction Award Fee: usd $15.00 Open",
     "url": "https://duotrope.com/duosuma/submit/the-new-voices-fiction-award-6GP8W",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=ayR7Mfw-6GP8W-dad248Z",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=ayR7Mfw-6GP8W-5L5P48Z",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "simultaneous"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-03",
+    "detailsSource": "https://duotrope.com/duosuma/submit/the-new-voices-fiction-award-6GP8W",
+    "requirementsEvidence": "The 2nd New Voices Fiction Award Fee: usd $15.00 Open Closes on Tuesday, December 15, 2026 11:59 PM EST (in 11 days) . First Place $2 0 0 Cash Prize Publication of the winning story on The Jitney Featured author interview published alongside the story Second Place $ 5 0 Cash Prize Publication in The Jitney Featured author interview published alongside the story Third Place Publication in The Jitney Eligibility Open internationally No age restrictions Writers of all backgrounds and experience levels are encouraged to submit Must be in English Submission Guidelines Fiction or creative non-fiction Any genre accepted Length: 250 words to 2,000 words Stories must be original and previously unpublished Simultaneous submissions are allowed, but authors must notify us immediately if the story is accepted elsewhere. Formatting Requirements Times New Roman 12-point font Double-spaced PDF File Standard document margins Include page numbers AI Policy Submissions must be the original work of the author. Stories generated wholly or substantially through artificial intelligence tools are not eligible. The editorial team reserves the right to disqualify any submission suspected of violating this policy. By submitting, entrants agree that if their story is selected for publication, the publisher acquires: First North American Serial Rights: Authors retain full copyright to their work. Rights revert to the author after initial publication. Submit"
   },
   {
     "id": "call-36b183a719c16c814a88",
@@ -5199,13 +5233,13 @@
     "fee": 0,
     "name": "House of Long Shadows — Gothic Fiction Free Tips are always voluntary and never required Tip Jar Option Open",
     "url": "https://duotrope.com/duosuma/submit/house-of-long-shadows-DgPg2",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=E1V7GgX-DgPg2-dcDh5le",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=E1V7GgX-DgPg2-tNqnAvH",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
@@ -5214,7 +5248,9 @@
       "maxWords",
       "fee"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-03",
+    "detailsSource": "https://duotrope.com/duosuma/submit/house-of-long-shadows-DgPg2",
+    "requirementsEvidence": "Gothic Fiction Free Tips are always voluntary and never required Tip Jar Option Open Submit Gothic fiction, 2,000–10,000 words (flexible), any genre. We encourage you to review the full Submission Guidelines on our Substack. Submit Cookie Consent: This site uses secure first-party cookies for essential, preference-setting, and statistical purposes. We do not use any marketing, advertising, or third-party cookies. Read our full cookie policy . Accept All Cookies Allow Essential Cookies Only Powered by Duosuma: Duotrope's Submission Manager About Duosuma | How to Submit | Get Help | Opportunities Go to Duotrope, our writers' resource | About Duotrope Terms of Use | Your Data Rights Privacy Policy | Cookies Policy Links for House of Long Shadows Go to their website See Duotrope listing"
   },
   {
     "id": "call-e7897aef71e8700bd199",
@@ -5226,20 +5262,23 @@
     "fee": 0,
     "name": "Backsliders — Exvangelical Short Fiction Free Open",
     "url": "https://duotrope.com/duosuma/submit/backsliders-DjPw9",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=n0t7m9K-DjPw9-qneo10t",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=n0t7m9K-DjPw9-nclr51A",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "simultaneous",
       "fee"
-    ]
+    ],
+    "detailsSource": "https://duotrope.com/duosuma/submit/backsliders-DjPw9",
+    "requirementsEvidence": "Exvangelical Short Fiction Free Open First things first... Do not use AI to write or create anything that you submit to us (or at all... AI sucks). We cannot state this strongly enough. AI is the enemy of creativity, the murderer of art. Create your own art. If we suspect that you have used AI in your submission we will delete it on the spot. What We’re Looking For / Not Looking For: Think about our tag (The Intersection of Freedom and Loss) as you write or choose an existing piece to submit. We love nuance. Read the magazine. Read early stories and poems and look at early art posted here. They represent the tone we’re looking for. This is not an avenue for bashing, insulting, getting revenge upon, etc. Don’t use names of real people, churches, etc. We are not looking for hatred, either toward the church or toward God. Try to find humor, grace, or at least some lightness. This is not an anti-christian space. We like what Jesus said, just not what many of his followers say. Other Stuff You Should Know: We can’t pay for submissions right now. We want to hear from you. “You” means anyone. When we say, ‘Fiction’ we mean literary, genre, whatever! When we say, ‘Nonfiction’ we do not mean a page from your autobiography WIP. Think creative Nonfiction, not an op-ed or research paper. Get controversial if you want to. Use salty language if you want to. But good grief, don’t aim to shock. Don’t get sexy. Don’t include violence, hatred, dehumanization, bigotry, etc. We’re sure none of that needs to be said, but, you know, the internet … We know how much it sucks to get rejection letters. We’re writers too. If you get one, please know how much we appreciated your submission and please submit again. It is our goal to eventually do quarterly print issues featuring the published piece",
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-d0314599d977088ce86e",
@@ -5247,26 +5286,27 @@
     "creationDateV21": true,
     "kind": "portalCall",
     "parentPortal": "portal-4fa0383e6bba4ceaa51e",
-    "maxWords": 100,
-    "minWords": 100,
+    "maxWords": null,
+    "minWords": null,
     "fee": 0,
     "name": "Flash Phantoms — Horror stories of 100 words in English Free Tips are always voluntary and never required Tip Jar Option Open",
     "url": "https://duotrope.com/duosuma/submit/flash-phantoms-Cgdu4",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=nI6gzWp-Cgdu4-hQIVDl1",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=nI6gzWp-Cgdu4-QTO1DYC",
     "genres": [
       "Horror"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "maxWords",
-      "minWords",
       "fee"
-    ]
+    ],
+    "detailsSource": "https://duotrope.com/duosuma/submit/flash-phantoms-Cgdu4",
+    "requirementsEvidence": "Horror stories of 100 words in English Free Tips are always voluntary and never required Tip Jar Option Open Subject of email must read Submission - Story Title - First name, Last name . Please include a cover letter with a BRIEF bio , including some of your proudest publication achievements. If you've never been published before, it's no big deal. We welcome newbies as well as seasoned writers. Stories must be double-spaced, 12pt. We accept simultaneous submissions but immediately withdraw your story if accepted elsewhere. Send one story at a time, please. Make sure your story is free of grammatical errors. We DO NOT accept any written work created by AI. *DON'T CHEAT!* Submit",
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-b57bcd68154ded828336",
@@ -5278,20 +5318,22 @@
     "fee": 0,
     "name": "Flash Phantoms — Horror stories of up to 1,000 words in English Free Tips are always voluntary and never required Tip Jar Option Open",
     "url": "https://duotrope.com/duosuma/submit/flash-phantoms-Cgdu4",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=T56g3wm-Cgdu4-hQIVDl1",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=T56g3wm-Cgdu4-QTO1DYC",
     "genres": [
       "Horror"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "maxWords",
       "fee"
-    ]
+    ],
+    "detailsSource": "https://duotrope.com/duosuma/submit/flash-phantoms-Cgdu4",
+    "requirementsEvidence": "Horror stories of up to 1,000 words in English Free Tips are always voluntary and never required Tip Jar Option Open Subject of email must read Submission - Story Title - First name, Last name . Please include a cover letter with a BRIEF bio , including some of your proudest publication achievements. If you've never been published before, it's no big deal. We welcome newbies as well as seasoned writers. Stories must be double-spaced, 12pt. We accept simultaneous submissions but immediately withdraw your story if accepted elsewhere. Send one story at a time, please. Make sure your story is free of grammatical errors. We DO NOT accept any written work created by AI. *DON'T CHEAT!* Submit Cookie Consent: This site uses secure first-party cookies for essential, preference-setting, and statistical purposes. We do not use any marketing, advertising, or third-party cookies. Read our full cookie policy . Accept All Cookies Allow Essential Cookies Only Powered by Duosuma: Duotrope's Submission Manager About Duosuma | How to Submit | Get Help | Opportunities Go to Duotrope, our writers' resource | About Duotrope Terms of Use | Your Data Rights Privacy Policy | Cookies Policy Links for Flash Phantoms Go to their website See Duotrope listing"
   },
   {
     "id": "call-ee1ad7d1af7bd0690fc2",
@@ -5302,19 +5344,25 @@
     "simultaneous": "Yes",
     "name": "Jitney Books — The 2nd New Voices Fiction Award Fee: usd $15.00 Open",
     "url": "https://duotrope.com/duosuma/submit/jitney-books-5g28K",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=t1T7PJX-5g28K-0Qt2K8x",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=t1T7PJX-5g28K-CoI2K8x",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
+      "reprints",
       "simultaneous"
-    ]
+    ],
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=t1T7PJX-5g28K-CoI2K8x",
+    "requirementsEvidence": "Jitney Books: The 2nd New Voices Fiction Award | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Jitney Books: The 2nd New Voices Fiction Award Fee: usd $15.00 Deadline: Tuesday, December 15, 2026 11:59 PM EST (in 11 days) . First Place $2 0 0 Cash Prize Publication of the winning story on The Jitney Featured author interview published alongside the story Second Place $ 5 0 Cash Prize Publication in The Jitney Featured author interview published alongside the story Third Place Publication in The Jitney Eligibility Open internationally No age restrictions Writers of all backgrounds and experience levels are encouraged to submit Must be in English Submission Guidelines Fiction or creative non-fiction Any genre accepted Length: 250 words to 2,000 words Stories must be original and previously unpublished Simultaneous submissions are allowed, but authors must notify us immediately if the story is accepted elsewhere. Formatting Requirements Times New Roman 12-point font Double-spaced PDF File Standard document margins Include page numbers AI Policy Submissions must be the original work of the author. Stories generated wholly or substantially through artificial intelligence tools are not eligible. The editorial team reserves the right to disqualify any submission suspected of violating this policy. By submitting, entrants agree that if their story is selected for publication, the publisher acquires: First North American Serial Rights: Authors retain full copyright to their work. Rights revert to the author after initial publication. Categories: Fiction/Nonfiction File type: .pdf Number of Pieces: 1 piece Anonymous submissions are not required. Simultaneous submissions are allowed. Reprints are not allowed. Multiple entries are not all",
+    "detailChecked": "2026-12-04",
+    "reprints": "No",
+    "detailEnriched": "2026-12-04"
   },
   {
     "id": "call-c1dc0ddcfe0a230d8426",
@@ -5325,20 +5373,24 @@
     "simultaneous": "Yes",
     "name": "The Orison Prizes in Poetry & Fiction — 2027 Orison Fiction Prize Fee: usd $25.00 Open",
     "url": "https://duotrope.com/duosuma/submit/orison-prizes-poetry-fiction-eyhfu",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=AyDHp2U-eyhfu-Or57FWX",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=AyDHp2U-eyhfu-Eo6mFWB",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
+      "fee",
       "simultaneous"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-03",
+    "fee": 25.0,
+    "detailsSource": "https://duotrope.com/duosuma/submit/orison-prizes-poetry-fiction-eyhfu",
+    "requirementsEvidence": "2027 Orison Fiction Prize Fee: usd $25.00 Open Closes on Thursday, April 1, 2027 11:59 PM EDT (in 118 days) . Original English work only; no translations. Do not include your name anywhere in your manuscript file or file name, but only in the Duosuma cover letter and biographical note fields. Individual poems and stories or excerpts may have been previously published in periodicals and/or chapbooks, but the manuscript as a whole must not have been published in book form, whether digital or in print. Self-published manuscripts are considered previously published and are not eligible . Please include any publication acknowledgments in your cover letter, listing any periodicals where individual pieces from your manuscript first appeared. Acknowledgments should not appear in the manuscript file. Poetry manuscripts must be 50-100 pages of poems (each poem beginning on a new page; page count does not include front- and back-matter). Fiction manuscripts must have a minimum word count of 30,000. Fiction manuscripts may consist of short stories, a novel, a novella, flash/micro fiction, or any combination of forms, as long as the manuscript meets the 30,000 word minimum. Simultaneous submissions are accepted; please withdraw your manuscript through Duosuma immediately should you accept an offer for publication elsewhere. Multiple manuscripts may be submitted; each manuscript must be submitted separately and be accompanied by a separate entry fee. Hybrid work, including work that incorporates visual elements, is acceptable. However, we cannot consider manuscripts with interior color pages . Orison Books is committed to running ethical and transparent contests. Current or former students of the judge or the lead genre editor, or anyone with a close personal relationship with that j"
   },
   {
     "id": "call-0df74005ff7992ba3655",
@@ -5353,12 +5405,12 @@
     "genres": [
       "Unclassified"
     ],
-    "status": "open",
-    "verified": "2026-12-03",
+    "status": "review",
+    "verified": null,
     "checked": "2026-12-03",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
-    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "evidence": "Category not confirmed on latest check",
     "extractedKeys": [
       "fee"
     ],
@@ -5372,27 +5424,28 @@
     "parentPortal": "portal-5a14975fe12750dcf28e",
     "fee": 0,
     "simultaneous": "Yes",
-    "maxWords": 400,
-    "minWords": 400,
+    "maxWords": 399,
+    "minWords": null,
     "name": "The Itch Lit — The Itch | Micro Fiction & CNF | Under 400 Words Free Tips are always voluntary and never required Tip Jar Option Open",
     "url": "https://duotrope.com/duosuma/submit/the-itch-lit-0jBOk",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=nRomKXG-0jBOk-N65YhDY",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=nRomKXG-0jBOk-TyN5LNI",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee",
       "simultaneous",
-      "maxWords",
-      "minWords"
+      "maxWords"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-03",
+    "detailsSource": "https://duotrope.com/duosuma/submit/the-itch-lit-0jBOk",
+    "requirementsEvidence": "The Itch | Micro Fiction & CNF | Under 400 Words Free Tips are always voluntary and never required Tip Jar Option Open Free to submit 400 words or fewer. We’re looking for tiny pieces that still feel whole. Send us fiction or creative nonfiction with voice, tension, movement, surprise, emotional weight—or some other reason we keep thinking about it after the last line. We like compression that creates pressure. We like implication.Strange little turns. Precise details. Work that trusts the reader. A small piece does not have to be a small idea. Guidelines Fiction and creative nonfiction welcome Submit one piece 400 words maximum Previously unpublished work only Simultaneous submissions are welcome Please withdraw promptly if your work is accepted elsewhere One submission at a time, please No AI-generated creative work There is no submission fee for this call. If accepted, your work will be published in The Itch Lit . Give us 400 words or fewer. Make them itch. Submit"
   },
   {
     "id": "call-83d90e67180e1ed5334d",
@@ -5403,20 +5456,22 @@
     "fee": 0,
     "name": "The Itch Lit — Fiction Free Open",
     "url": "https://duotrope.com/duosuma/submit/the-itch-lit-0jBOk",
-    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=6ARm2p7-0jBOk-N65YhDY",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=6ARm2p7-0jBOk-TyN5LNI",
     "genres": [
       "Unclassified"
     ],
     "status": "open",
-    "verified": "2026-12-03",
-    "checked": "2026-12-03",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-03",
+    "detailsSource": "https://duotrope.com/duosuma/submit/the-itch-lit-0jBOk",
+    "requirementsEvidence": "Fiction Free Open Some stories entertain. Some stories explain. The stories we love most do neither. They linger. They follow us into grocery stores and waiting rooms. They wake us at three in the morning. They demand another draft. Another reading. Another look. The Itch exists for writing that refuses to leave. We publish work that burrows beneath the skin—flash fiction, creative nonfiction, poetry, and hybrid forms that surprise, unsettle, delight, or haunt. If we're still thinking about it tomorrow, we want it. Submit"
   },
   {
     "id": "call-6a3a423eed937995eb3b",
@@ -5504,7 +5559,7 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-707bd29a0841ff07358e",
@@ -5583,7 +5638,7 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-d5ede2912913db5431f0",
@@ -5729,7 +5784,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-168189e2656f6c1945fb",
@@ -5753,7 +5809,7 @@
     "extractedKeys": [
       "fee"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-23074d5de2e59a549c05",
@@ -5777,7 +5833,7 @@
     "extractedKeys": [
       "fee"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-b535880d903d485896e7",
@@ -5877,7 +5933,7 @@
       "maxWords",
       "minWords"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-ee62e8eb9439468d5fa4",
@@ -5954,7 +6010,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-7a61acecccf3ff474a92",
@@ -6006,7 +6063,8 @@
     "sourceHealth": "reachable",
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
-    "extractedKeys": []
+    "extractedKeys": [],
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-54e8ffd3bb3dd331ab4a",
@@ -6051,7 +6109,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-79220a66a1d34ef5a73d",
@@ -6109,7 +6168,7 @@
       "deadline",
       "opens"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-00ef8a5c0d4606df7521",
@@ -6135,7 +6194,7 @@
       "minWords",
       "maxWords"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-5512d48dabd818428869",
@@ -6179,7 +6238,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-1452633adcfdfc67a5fd",
@@ -6201,9 +6261,14 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
+      "reprints",
       "simultaneous"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-04",
+    "reprints": "Yes",
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=1tA7g26-6aU38-16EPzMu",
+    "requirementsEvidence": "Midsummer Dream House: Internet Angelz - Horror [Fiction] | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Midsummer Dream House: Internet Angelz - Horror [Fiction] Fee: usd $7.00 Deadline: Monday, December 7, 2026 11:59 PM PST (in 3 days, 16 hours) . Internet Angelz is an imprint of Midsummer Dream House. [ Visit Internet Angelz ]. Internet Angelz is an online horror press that publishes spooky / odd [strange] creepy / crawly (terrifying) & more. [SUBMISSIONS OPEN WED-MON] Genres accepted include general horror, thrillers and psychological suspense, speculative horror, supernatural and/or ghost stories, paranormal, dystopian, comedic horror, dark fantasy, gothic and cosmic horror, post-apocalyptic fiction, sci-fi or absurdist horror, alternate universe, and hybrid, experimental, or other works that include an element of horror. We accept micro fiction, flash fiction and fiction. Micro fiction: Submit 1-3 words between 10-100 words each. Flash fiction: Submit 1-2 works between 100-1,000 words each. Fiction: Submit 1 work under 10,000 words. Simultaneous submissions are accepted. If your work is accepted elsewhere, please withdraw it. We accept previously published work. Multiple submissions are allowed. Include a 3rd person bio under 100 words with your submission. Work created with AI or by AI is not accepted. You must be 18 years of age or over to submit. We are unable to accommodate fictional works that require specialized spacing or formatting. Internet Angelz acquires online rights and retains archival rights for work accepted for publication. There is no payment for accepted work. Response time is 1-3 months. Category: Fiction File types: .doc, .docx Number of Pieces: Up to 3 pieces per submission. Single File: Not requi",
+    "detailEnriched": "2026-12-04"
   },
   {
     "id": "lead-ade8b939860d0de3186a",
@@ -6294,7 +6359,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-41ba8feb6b73b51d31b3",
@@ -6416,7 +6482,7 @@
     "extractedKeys": [
       "fee"
     ],
-    "detailChecked": "2026-12-03"
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "call-611c8b82f0d8d25468ec",
@@ -6515,7 +6581,8 @@
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
       "fee"
-    ]
+    ],
+    "detailChecked": "2026-12-04"
   },
   {
     "id": "market-hell-itself",
@@ -6537,7 +6604,7 @@
     "added": "2026-12-03",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [
       "minWords",
@@ -6566,7 +6633,7 @@
     "added": "2026-12-03",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "simultaneous": "Yes",
     "extractedKeys": [
@@ -6598,7 +6665,7 @@
     "added": "2026-12-03",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -6623,7 +6690,7 @@
     "added": "2026-12-03",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "simultaneous": "No",
     "extractedKeys": [
@@ -6693,7 +6760,7 @@
     "added": "2026-12-03",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "simultaneous": null,
     "extractedKeys": [],
@@ -6718,7 +6785,7 @@
     "added": "2026-12-03",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -6740,12 +6807,12 @@
     "payment": null,
     "fee": null,
     "deadline": null,
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "status": "open",
     "added": "2026-12-03",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "reprints": "Yes",
     "extractedKeys": [
@@ -6773,12 +6840,12 @@
     "payment": null,
     "fee": null,
     "deadline": null,
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "status": "open",
     "added": "2026-12-03",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -6804,7 +6871,7 @@
     "added": "2026-12-03",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "evidence": "robots exclusion",
     "sourceHealth": "unavailable"
   },
@@ -6826,7 +6893,7 @@
     "added": "2026-12-03",
     "creationDateV21": true,
     "firstSeenUnknown": false,
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "sourceHealth": "reachable",
     "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
@@ -6853,10 +6920,10 @@
     "profileDate": "2026-12-03",
     "profileNote": "Literary emphasis; speculative eligibility not established. Reprints unpaid.",
     "profileStale": false,
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Official portal states both regular categories open year round",
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
   },
   {
     "id": "profile-fractured-micro",
@@ -6878,9 +6945,52 @@
     "profileDate": "2026-12-03",
     "profileNote": "Literary emphasis; speculative eligibility not established. Reprints unpaid.",
     "profileStale": false,
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceHealth": "reachable",
     "evidence": "Official portal states both regular categories open year round",
-    "checked": "2026-12-03"
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "lead-96b2fce52a38d2cc4506",
+    "name": "Simon Stream: Now Accepting Manuscript Submissions",
+    "url": "https://authorspublish.com/simon-stream",
+    "genres": [
+      "Unclassified"
+    ],
+    "minWords": null,
+    "maxWords": null,
+    "paid": null,
+    "payment": null,
+    "fee": null,
+    "deadline": null,
+    "verified": null,
+    "status": "review",
+    "added": "2026-12-04",
+    "source": "Authors Publish",
+    "published": "2026-11-19",
+    "kind": "lead"
+  },
+  {
+    "id": "call-953e1e0becca6776630b",
+    "added": "2026-12-04",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-4521b59f8cdf611590a1",
+    "name": "Sunspot Literary Journal — Short stories, nonfiction Fee: usd $5.00 Open",
+    "url": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=edrvkTK-LIXJW-LQcMZ3K",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-04",
+    "checked": "2026-12-04",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [],
+    "detailsSource": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
+    "requirementsEvidence": "Short stories, nonfiction Fee: usd $5.00 Open Closes on Tuesday, December 15, 2026 11:59 PM UTC (in 11 days) . We accept all types of fiction and nonfiction including essays, memoir, travel, teleplays, film and stage scripts. Using this form, submit a single work of fiction or nonfiction, no longer than 3,500 words. In your cover letter, please indicate length and whether the piece is fiction, nonfiction, or poetry. Note that submissions that do not meet the guidelines will be declined without review. Do feel free to submit in separate categories by using the same form any number of times. Submit",
+    "detailChecked": "2026-12-04"
   }
 ]

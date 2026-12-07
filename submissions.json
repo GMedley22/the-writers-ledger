@@ -40,16 +40,18 @@
     "payment": "$0.05/word for winner",
     "fee": null,
     "deadline": "2026-12-15",
-    "verified": "2026-12-07",
-    "status": "closed",
+    "verified": null,
+    "status": "review",
     "url": "https://www.thephantompulse.com/submissions/",
     "checked": "2026-12-07",
-    "evidence": "we are currently closed",
+    "evidence": "HTTP Error 429: Too Many Requests",
     "added": null,
-    "sourceHealth": "reachable",
+    "sourceHealth": "unavailable",
     "firstSeenUnknown": true,
     "creationDateV21": true,
-    "statusChanged": "2026-12-07"
+    "statusChanged": "2026-12-07",
+    "sourceError": "HTTP Error 429: Too Many Requests",
+    "sourceFailure": "Rate limited"
   },
   {
     "id": "uncharted-excerpt-2026",
@@ -515,27 +517,29 @@
       "Science fiction",
       "Fantasy"
     ],
-    "minWords": 50,
+    "minWords": null,
     "maxWords": null,
     "paid": null,
     "payment": null,
     "fee": null,
     "deadline": null,
     "verified": null,
-    "status": "likely",
+    "status": "review",
     "checked": "2026-12-07",
-    "evidence": "Official guidelines indicate fiction submission route; current window unconfirmed",
-    "simultaneous": "No",
+    "evidence": "<urlopen error timed out>",
+    "simultaneous": null,
     "extractedKeys": [
       "minWords",
       "simultaneous"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
     "added": null,
-    "sourceHealth": "reachable",
+    "sourceHealth": "unavailable",
     "firstSeenUnknown": true,
     "statusChanged": "2026-12-07",
-    "creationDateV21": true
+    "creationDateV21": true,
+    "sourceError": "<urlopen error timed out>",
+    "sourceFailure": "Timeout"
   },
   {
     "id": "lead-98e2515303ccfbeab376",
@@ -851,11 +855,11 @@
     "payment": "5 cents per word",
     "fee": null,
     "deadline": null,
-    "verified": "2026-12-07",
-    "status": "closed",
+    "verified": null,
+    "status": "review",
     "added": null,
     "checked": "2026-12-07",
-    "sourceHealth": "reachable",
+    "sourceHealth": "unavailable",
     "extractedKeys": [
       "minWords",
       "maxWords",
@@ -863,7 +867,7 @@
       "paid"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "evidence": "we are currently closed",
+    "evidence": "<urlopen error timed out>",
     "firstSeenUnknown": true,
     "creationDateV21": true,
     "statusChanged": "2026-12-07",
@@ -884,7 +888,9 @@
     "feeRequired": null,
     "feeCurrency": null,
     "monitorMode": null,
-    "monitorNote": null
+    "monitorNote": null,
+    "sourceError": "<urlopen error timed out>",
+    "sourceFailure": "Timeout"
   },
   {
     "id": "market-lightspeed",
@@ -1250,7 +1256,8 @@
     "statusRule": "no_calls",
     "publicationType": "Magazine / journal",
     "profileStale": false,
-    "opens": null
+    "opens": null,
+    "statusChanged": "2026-12-07"
   },
   {
     "id": "market-the-threepenny-review",
@@ -1944,7 +1951,8 @@
     "statusRule": "west_branch",
     "publicationType": "Magazine / journal",
     "profileStale": false,
-    "opens": null
+    "opens": null,
+    "statusChanged": "2026-12-07"
   },
   {
     "id": "market-otherside",
@@ -2431,11 +2439,11 @@
     "verified": null,
     "individualChecked": "2026-12-07",
     "extractedKeys": [
+      "feeRequired",
       "paid",
       "paymentSource",
-      "feeEvidence",
       "paymentEvidence",
-      "feeRequired",
+      "feeEvidence",
       "payment"
     ],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
@@ -2468,11 +2476,11 @@
     "verified": null,
     "individualChecked": "2026-12-07",
     "extractedKeys": [
+      "feeRequired",
       "paid",
       "paymentSource",
-      "feeEvidence",
       "paymentEvidence",
-      "feeRequired",
+      "feeEvidence",
       "payment"
     ],
     "detailsSource": "Individual portal text; confirm category, fees and eligibility before submitting",
@@ -5245,10 +5253,10 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "fee",
+      "feeEvidence"
     ],
     "detailChecked": "2026-12-07",
     "detailsSource": "https://duotrope.com/duosuma/submit/inkhorn-review-iGX4p",
@@ -5278,12 +5286,12 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "simultaneous",
-      "feeEvidence",
-      "fee",
-      "maxWords",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "maxWords",
+      "fee",
+      "feeEvidence",
+      "simultaneous"
     ],
     "detailChecked": "2026-12-07",
     "maxWords": 2999,
@@ -5407,14 +5415,14 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "reprints",
-      "simultaneous",
-      "feeEvidence",
-      "fee",
-      "maxWords",
       "feeRequired",
       "deadline",
+      "reprints",
       "feeCurrency",
+      "maxWords",
+      "fee",
+      "feeEvidence",
+      "simultaneous",
       "minWords"
     ],
     "detailChecked": "2026-12-07",
@@ -5447,10 +5455,10 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "fee",
+      "feeEvidence"
     ],
     "detailsSource": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
     "requirementsEvidence": "Long form fiction, CNF, poetry, graphic novel Fee: usd $6.50 Open Closes on Monday, December 14, 2026 11:59 PM UTC (in 7 days, 20 hours) . Single works of fiction or nonfiction, including scripts and screenplays, between 3,501 and 7,500 words can be submitted here. Graphic novels should run 5 to 17 pages. A single poem of 4 to 10 pages is accepted here. Please do not mix formats (for example, submitting a graphic novel and a poem in the same file). Also note that collections are not accepted in this open call . Submissions that do not meet these guidelines will be declined without review. Submit",
@@ -5479,10 +5487,10 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "fee",
+      "feeEvidence"
     ],
     "detailChecked": "2026-12-07",
     "detailsSource": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
@@ -5512,11 +5520,11 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "simultaneous",
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "fee",
+      "feeEvidence",
+      "simultaneous"
     ],
     "detailChecked": "2026-12-07",
     "detailsSource": "https://duotrope.com/duosuma/submit/the-new-voices-fiction-award-6GP8W",
@@ -5659,12 +5667,12 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "reprints",
-      "simultaneous",
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "reprints",
+      "fee",
+      "feeEvidence",
+      "simultaneous"
     ],
     "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=t1T7PJX-5g28K-D0D2k8X",
     "requirementsEvidence": "Jitney Books: The 2nd New Voices Fiction Award | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Jitney Books: The 2nd New Voices Fiction Award Fee: usd $15.00 Deadline: Tuesday, December 15, 2026 11:59 PM EST (in 9 days) . First Place $2 0 0 Cash Prize Publication of the winning story on The Jitney Featured author interview published alongside the story Second Place $ 5 0 Cash Prize Publication in The Jitney Featured author interview published alongside the story Third Place Publication in The Jitney Eligibility Open internationally No age restrictions Writers of all backgrounds and experience levels are encouraged to submit Must be in English Submission Guidelines Fiction or creative non-fiction Any genre accepted Length: 250 words to 2,000 words Stories must be original and previously unpublished Simultaneous submissions are allowed, but authors must notify us immediately if the story is accepted elsewhere. Formatting Requirements Times New Roman 12-point font Double-spaced PDF File Standard document margins Include page numbers AI Policy Submissions must be the original work of the author. Stories generated wholly or substantially through artificial intelligence tools are not eligible. The editorial team reserves the right to disqualify any submission suspected of violating this policy. By submitting, entrants agree that if their story is selected for publication, the publisher acquires: First North American Serial Rights: Authors retain full copyright to their work. Rights revert to the author after initial publication. Categories: Fiction/Nonfiction File type: .pdf Number of Pieces: 1 piece Anonymous submissions are not required. Simultaneous submissions are allowed. Reprints are not allowed. Multiple entries are not allo",
@@ -5696,11 +5704,11 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "simultaneous",
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "fee",
+      "feeEvidence",
+      "simultaneous"
     ],
     "detailChecked": "2026-12-07",
     "fee": 25.0,
@@ -5811,13 +5819,13 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
+      "feeRequired",
       "paid",
       "paymentSource",
-      "feeEvidence",
       "feeCurrency",
-      "fee",
       "paymentEvidence",
-      "feeRequired",
+      "fee",
+      "feeEvidence",
       "payment"
     ],
     "detailChecked": "2026-12-07",
@@ -5852,14 +5860,14 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
+      "feeRequired",
+      "genres",
       "paid",
       "paymentSource",
-      "feeEvidence",
-      "genres",
       "feeCurrency",
-      "fee",
       "paymentEvidence",
-      "feeRequired",
+      "fee",
+      "feeEvidence",
       "payment"
     ],
     "detailChecked": "2026-12-07",
@@ -5895,15 +5903,15 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
+      "feeRequired",
+      "genres",
       "paid",
       "paymentSource",
-      "feeEvidence",
-      "genres",
       "feeCurrency",
-      "fee",
       "paymentEvidence",
-      "feeRequired",
       "maxWords",
+      "fee",
+      "feeEvidence",
       "payment"
     ],
     "detailChecked": "2026-12-03",
@@ -5938,13 +5946,13 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
+      "feeRequired",
       "paid",
       "paymentSource",
-      "feeEvidence",
       "feeCurrency",
-      "fee",
       "paymentEvidence",
-      "feeRequired",
+      "fee",
+      "feeEvidence",
       "payment"
     ],
     "detailChecked": "2026-12-07",
@@ -5978,12 +5986,12 @@
     "source": "Duosuma individual category",
     "evidence": "Awaiting fresh category verification",
     "extractedKeys": [
-      "reprints",
-      "simultaneous",
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "reprints",
+      "fee",
+      "feeEvidence",
+      "simultaneous"
     ],
     "detailChecked": "2026-12-03",
     "reprints": "No",
@@ -6015,10 +6023,10 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "fee",
+      "feeEvidence"
     ],
     "detailChecked": "2026-12-07",
     "reprints": null,
@@ -6050,10 +6058,10 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "fee",
+      "feeEvidence"
     ],
     "detailChecked": "2026-12-07",
     "detailsSource": "https://duotrope.com/duosuma/submit/neon-and-smoke-NJNsw",
@@ -6168,11 +6176,11 @@
     "source": "Duosuma individual category",
     "evidence": "Awaiting fresh category verification",
     "extractedKeys": [
-      "simultaneous",
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "fee",
+      "feeEvidence",
+      "simultaneous"
     ],
     "detailChecked": "2026-12-03",
     "fee": 8.0,
@@ -6201,12 +6209,12 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "simultaneous",
-      "feeEvidence",
-      "genres",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "genres",
+      "feeCurrency",
+      "fee",
+      "feeEvidence",
+      "simultaneous"
     ],
     "detailChecked": "2026-12-07",
     "detailsSource": "https://duotrope.com/duosuma/submit/the-itch-press-anthologies-LjZPj",
@@ -6545,16 +6553,16 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "paid",
-      "payment",
-      "paymentSource",
-      "feeEvidence",
-      "genres",
-      "fee",
-      "maxWords",
       "feeRequired",
+      "genres",
+      "paid",
+      "paymentSource",
+      "feeCurrency",
       "paymentEvidence",
-      "feeCurrency"
+      "maxWords",
+      "fee",
+      "feeEvidence",
+      "payment"
     ],
     "detailChecked": "2026-12-04",
     "maxWords": 1000,
@@ -6589,16 +6597,16 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "paid",
-      "payment",
-      "paymentSource",
-      "feeEvidence",
-      "genres",
-      "fee",
-      "maxWords",
       "feeRequired",
+      "genres",
+      "paid",
+      "paymentSource",
+      "feeCurrency",
       "paymentEvidence",
-      "feeCurrency"
+      "maxWords",
+      "fee",
+      "feeEvidence",
+      "payment"
     ],
     "detailChecked": "2026-12-05",
     "maxWords": 2500,
@@ -6664,13 +6672,13 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "paid",
-      "simultaneous",
-      "feeEvidence",
+      "feeRequired",
       "genres",
+      "paid",
       "feeCurrency",
       "fee",
-      "feeRequired",
+      "feeEvidence",
+      "simultaneous",
       "payment"
     ],
     "detailChecked": "2026-12-07",
@@ -6704,12 +6712,12 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "feeEvidence",
-      "fee",
-      "opens",
       "feeRequired",
       "deadline",
-      "feeCurrency"
+      "opens",
+      "feeCurrency",
+      "fee",
+      "feeEvidence"
     ],
     "detailChecked": "2026-12-07",
     "fee": 25.0,
@@ -6740,11 +6748,11 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "feeEvidence",
-      "fee",
-      "maxWords",
       "feeRequired",
       "feeCurrency",
+      "maxWords",
+      "fee",
+      "feeEvidence",
       "minWords"
     ],
     "detailChecked": "2026-12-07",
@@ -6774,11 +6782,11 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "feeEvidence",
-      "genres",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "genres",
+      "feeCurrency",
+      "fee",
+      "feeEvidence"
     ],
     "detailChecked": "2026-12-07",
     "detailsSource": "https://duotrope.com/duosuma/submit/history-through-fiction-short-stories-laz87",
@@ -6834,12 +6842,12 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "feeEvidence",
-      "simultaneous",
-      "genres",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "genres",
+      "feeCurrency",
+      "fee",
+      "feeEvidence",
+      "simultaneous"
     ],
     "detailChecked": "2026-12-07",
     "reprints": null,
@@ -7025,11 +7033,11 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "simultaneous",
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "fee",
+      "feeEvidence",
+      "simultaneous"
     ],
     "detailChecked": "2026-12-07",
     "detailsSource": "https://duotrope.com/duosuma/submit/the-jitney-njp89",
@@ -7085,7 +7093,7 @@
     "checked": "2026-12-03",
     "sourceHealth": "unknown",
     "source": "Duosuma individual category",
-    "evidence": "Category not confirmed on latest check",
+    "evidence": "Awaiting fresh category verification",
     "extractedKeys": [
       "fee"
     ],
@@ -7170,10 +7178,10 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "fee",
+      "feeEvidence"
     ],
     "detailChecked": "2026-12-07",
     "detailsSource": "https://duotrope.com/duosuma/submit/thriller-mag-press-novel-submissions-IG7mu",
@@ -7462,26 +7470,28 @@
       "Fantasy"
     ],
     "minWords": null,
-    "maxWords": 4999,
+    "maxWords": null,
     "paid": null,
     "payment": null,
     "fee": null,
     "deadline": null,
-    "verified": "2026-12-07",
-    "status": "open",
+    "verified": null,
+    "status": "review",
     "added": "2026-12-03",
     "creationDateV21": true,
     "firstSeenUnknown": false,
     "checked": "2026-12-07",
-    "sourceHealth": "reachable",
-    "reprints": "Yes",
+    "sourceHealth": "unavailable",
+    "reprints": null,
     "extractedKeys": [
       "reprints",
       "maxWords"
     ],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "evidence": "Official submission status open; short fiction explicitly welcomed",
-    "statusChanged": "2026-12-07"
+    "evidence": "<urlopen error timed out>",
+    "statusChanged": "2026-12-07",
+    "sourceError": "<urlopen error timed out>",
+    "sourceFailure": "Timeout"
   },
   {
     "id": "market-uncharted-magazine",
@@ -7575,7 +7585,8 @@
     "statusRule": "no_calls",
     "publicationType": "Magazine / journal",
     "profileStale": false,
-    "opens": null
+    "opens": null,
+    "statusChanged": "2026-12-07"
   },
   {
     "id": "market-whisper-house-press",
@@ -7720,10 +7731,10 @@
     "source": "Duosuma individual category",
     "evidence": "Fiction category explicitly marked Open with a submission link",
     "extractedKeys": [
-      "feeEvidence",
-      "fee",
       "feeRequired",
-      "feeCurrency"
+      "feeCurrency",
+      "fee",
+      "feeEvidence"
     ],
     "detailsSource": "https://duotrope.com/duosuma/submit/sunspot-literary-journal-LIXJW",
     "requirementsEvidence": "Short stories, nonfiction Fee: usd $5.00 Open Closes on Tuesday, December 15, 2026 11:59 PM UTC (in 8 days) . We accept all types of fiction and nonfiction including essays, memoir, travel, teleplays, film and stage scripts. Using this form, submit a single work of fiction or nonfiction, no longer than 3,500 words. In your cover letter, please indicate length and whether the piece is fiction, nonfiction, or poetry. Note that submissions that do not meet the guidelines will be declined without review. Do feel free to submit in separate categories by using the same form any number of times. Submit",
@@ -8324,20 +8335,16 @@
     "fee": 0,
     "deadline": null,
     "verified": null,
-    "status": "likely",
+    "status": "review",
     "added": "2026-12-07",
     "creationDateV21": true,
     "firstSeenUnknown": false,
     "checked": "2026-12-07",
     "sourceHealth": "reachable",
     "simultaneous": "Yes",
-    "extractedKeys": [
-      "minWords",
-      "maxWords",
-      "simultaneous"
-    ],
+    "extractedKeys": [],
     "detailsSource": "Automated extraction from guidelines; confirm before submitting",
-    "evidence": "Official general submission route exists; current form availability not verified",
+    "evidence": "Current category availability not established",
     "reprints": "No",
     "eligibilityNote": null,
     "excludedGenres": null,
@@ -8448,5 +8455,60 @@
     "opens": null,
     "sourceHealth": "reachable",
     "evidence": "Within published postal reading period; confirm current postal instructions"
+  },
+  {
+    "id": "portal-8401edace4c1eb87e9c9",
+    "name": "Havik: The Las Positas College Journal of Arts & Literature",
+    "url": "https://duotrope.com/duosuma/submit/havik-las-positas-college-journal-arts-Djmx9",
+    "genres": [
+      "Unclassified"
+    ],
+    "kind": "portalLead",
+    "added": "2026-12-07",
+    "creationDateV21": true,
+    "firstSeenUnknown": false,
+    "source": "Duosuma public fiction directory",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/havik-las-positas-college-journal-arts-Djmx9",
+    "lastListed": "2026-12-07",
+    "status": "review",
+    "sourceHealth": "reachable",
+    "verified": null,
+    "evidence": "Individual categories listed separately",
+    "individualChecked": "2026-12-07",
+    "structuredChecked": "2026-12-07",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "call-770e4d793fad5f0c135c",
+    "added": "2026-12-07",
+    "creationDateV21": true,
+    "kind": "portalCall",
+    "parentPortal": "portal-8401edace4c1eb87e9c9",
+    "maxWords": 5000,
+    "fee": 0,
+    "name": "Havik: The Las Positas College Journal of Arts & Literature — Fiction - 2026 Free Open",
+    "url": "https://duotrope.com/duosuma/submit/havik-las-positas-college-journal-arts-Djmx9",
+    "submissionUrl": "https://duotrope.com/duosuma/submit/form.aspx?id=riNJF9w-Djmx9-TlebG7O",
+    "genres": [
+      "Unclassified"
+    ],
+    "status": "open",
+    "verified": "2026-12-07",
+    "checked": "2026-12-07",
+    "sourceHealth": "reachable",
+    "source": "Duosuma individual category",
+    "evidence": "Fiction category explicitly marked Open with a submission link",
+    "extractedKeys": [
+      "maxWords",
+      "fee",
+      "simultaneous",
+      "reprints"
+    ],
+    "detailsSource": "https://duotrope.com/duosuma/submit/form.aspx?id=riNJF9w-Djmx9-TlebG7O",
+    "requirementsEvidence": "Havik: The Las Positas College Journal of Arts & Literature: Fiction - 2026 | Duosuma by Duotrope Skip to Content Duosuma ® Duotrope's Submission Manager Sign Up Log In Havik: The Las Positas College Journal of Arts & Literature: Fiction - 2026 Free Deadline: Tuesday, December 15, 2026 11:59 PM PST (in 8 days) . Category for fictional creative literary works. Maximum of 3 fiction submissions per person. Maximum of 5,000 words per submission. Please submit each work as a separate file. Fanfiction submissions are prohibited. Formatting, grammar, and spelling errors will be considered in judging works. However, all work will be copyedited per our house style — errors will not automatically disqualify a piece. If you include another person's work within your own, please cite it at the end. File name should be only the title of the piece. Do not include any other information. Do not include your name in the body of the work. All work will be reviewed and selected anonymously. Failure to follow guidelines will result in automatic disqualification. AI generated work is prohibited. Please take care to read our General Requirements on our website . Category: Fiction File types: .doc, .docx, .odt, .rtf, .txt Number of Pieces: 1 piece Anonymous submissions are required (no identifying information in files) . Simultaneous submissions are allowed. Reprints are not allowed. Multiple entries are allowed. AI-assisted works are not allowed. Quota: A quota has been set for this project. Submissions will close when it has been reached. 0% of quota met Return to overview / See other calls You are not logged in . You need to log in before you can submit. Sign up if you haven't already. (A subscription is not required to submit.) Cookie Consent: This site uses secure first-party cookies for ",
+    "detailChecked": "2026-12-07",
+    "reprints": "No",
+    "simultaneous": "Yes",
+    "detailEnriched": "2026-12-07"
   }
 ]

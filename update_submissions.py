@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/3.2'
+AGENT='WritersLedgerPersonalMonitor/3.3'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -409,31 +409,115 @@ def enrich_open_categories(existing):
 
 # Researched category-specific requirements; availability remains independently monitored.
 PROFILES = [
- dict(id='market-flash-fiction-online', name='Flash Fiction Online', url='https://www.flashfictiononline.com/submission-guidelines/', genres=['Fantasy','Horror','Science fiction','Literary fiction','Speculative fiction'], minWords=500,maxWords=1000,paid=True,payment='$100 per original story (2026)',fee=0,simultaneous='Yes', profileSource='https://www.patreon.com/flashfictiononline/posts/submission-open-149513801',profileDate='2026-12-03',profileNote='2026 general fiction call; check current call for changes.'),
+ dict(id='market-flash-fiction-online', name='Flash Fiction Online', url='https://ffo.submittable.com/submit', genres=['Fantasy','Horror','Science fiction','Literary fiction','Speculative fiction'], minWords=500,maxWords=1000,paid=True,payment='$100 per original story (2026)',fee=0,simultaneous='Yes', profileSource='https://www.patreon.com/flashfictiononline/posts/submission-open-149513801',profileDate='2026-12-06',profileNote='2026 terms from publisher announcement. General submissions closed December 3; planned reopening January 1, 2027; confirm new terms.',statusRule='ffo',submissionUrl='https://ffo.submittable.com/submit'),
  dict(id='profile-fractured-flash',name='Fractured Lit — Flash Fiction',url='https://fracturedlit.submittable.com/submit',genres=['Literary fiction'],minWords=401,maxWords=1000,paid=True,payment='$75 per original story',fee=0,simultaneous='Yes',reprints='Yes',profileSource='https://fracturedlit.submittable.com/submit',profileDate='2026-12-03',profileNote='Literary emphasis; speculative eligibility not established. Reprints unpaid.'),
  dict(id='profile-fractured-micro',name='Fractured Lit — Micro Fiction',url='https://fracturedlit.submittable.com/submit',genres=['Literary fiction'],maxWords=400,paid=True,payment='$50 per original story',fee=0,simultaneous='Yes',reprints='Yes',profileSource='https://fracturedlit.submittable.com/submit',profileDate='2026-12-03',profileNote='Literary emphasis; speculative eligibility not established. Reprints unpaid.')]
 
-def apply_profiles(existing):
+# Each record covers a single fiction category; unknown fees are deliberately null.
+def research(ident,name,url,genres,notes,**fields):
+    return dict(id=ident,name=name,url=url,genres=genres.split('|'),profileSource=url,
+                profileDate='2026-12-06',profileNote=notes,**fields)
+
+PROFILES += [
+ research('market-the-dark','The Dark','https://www.thedarkmagazine.com/submission-guidelines/','Horror|Dark fantasy','Original fiction; reprints from qualifying print markets only.',minWords=2000,maxWords=6000,paid=True,payment='5 cents per word',reprints='Yes',simultaneous='No'),
+ research('market-baffling','Baffling','https://www.bafflingmag.com/submissions','Science fiction|Fantasy|Horror','Queer speculative fiction; December 2026 theme: swamp. Check theme and future windows.',maxWords=1199,paid=True,payment='8 cents per word',reprints='No',simultaneous='Yes',eligibilityNote='Queer speculative fiction; current theme must fit',statusRule='baffling'),
+ research('market-factor-four-magazine','Factor Four Magazine','https://factorfourmag.com/submissionsinfo/','Science fiction|Fantasy|Supernatural','Speculative flash; current fiction status must be checked separately from art.',maxWords=1000,simultaneous='No',statusRule='factor'),
+ research('market-small-wonders','Small Wonders','https://smallwondersmag.com/submissions/','Fantasy|Science fiction|Horror','Original flash; reprints have different length and pay. Poetry/art openings do not establish fiction availability.',maxWords=1000,paid=True,payment='10 cents per word',reprints='Yes',statusRule='small'),
+ research('market-every-day-fiction','Every Day Fiction','https://everydayfiction.submittable.com/submit','All genres','General fiction queue; adult readership, no fan fiction; payment in Canadian dollars.',maxWords=1000,paid=True,payment='CAD $3 per story',reprints='No',simultaneous='No',statusRule='edf'),
+ research('market-the-colored-lens','The Colored Lens','https://thecoloredlens.com/?page_id=137752','Speculative fiction|Dark fantasy|Fantasy|Science fiction|Historical fiction','Speculative element required; 500–5,000 preferred, not a minimum; payment varies by length.',maxWords=10000,paid=True,payment='$10 flash / $20 short story',statusRule='colored'),
+ research('market-365tomorrows','365tomorrows','https://365tomorrows.com/submission/','Science fiction|Speculative fiction','Original speculative or science fiction only.',maxWords=600,paid=False,payment='Unpaid',reprints='No',statusRule='365'),
+ research('market-hawthorn-ash','Hawthorn & Ash','https://ironfaeriepublishing.com/hawthorn-ash/','Fantasy|Speculative fiction|Horror','Annual anthology; no science fiction; up to one 500-word story and five drabbles. Deadline is AWST.',minWords=100,maxWords=500,paid=True,payment='AUD $1–$5 per piece (publisher stated range)',reprints='No',simultaneous='No',publicationType='Anthology',excludedGenres=['Science fiction'],statusRule='hawthorn'),
+ research('market-the-dread-machine','The Dread Machine','https://www.thedreadmachine.com/submit/','Science fiction|Speculative fiction','Dark futuristic fiction; sword-and-sorcery is a hard sell. Original fiction length; reprints have separate terms.',maxWords=4000,reprints='Yes',simultaneous='Yes',eligibilityNote='Dark futuristic or slipstream focus',statusRule='dread'),
+ research('market-apep-press','Apep Press','https://apeppress.com/submissions/','Horror','Long fiction only; whimsical dark fantasy excluded. Query with synopsis and first three chapters.',minWords=7500,maxWords=120000,paid=True,payment='$100 advance against royalties',simultaneous='Yes',publicationType='Book publisher'),
+ research('market-flame-tree-press','Flame Tree Press','https://www.flametreepress.com/submissions/','Science fiction|Fantasy|Horror|Supernatural','Novel guidelines only; anthology calls are separate.',minWords=70000,maxWords=120000,publicationType='Book publisher'),
+ research('market-smokelong-quarterly','SmokeLong Quarterly','https://www.smokelong.com/guidelines/','Literary fiction','General flash; free periods alternate with paid periods. Current fee not assumed.',maxWords=1000,paid=True,payment='$100 / $150 with audio',simultaneous='Yes',reprints='No'),
+ research('market-uncharted-magazine','Uncharted Magazine','https://www.unchartedmag.com/submit/','Science fiction|Fantasy|Thriller|Mystery|Horror','Regular short fiction, not competitions; reprints unpaid.',minWords=1000,maxWords=5000,paid=True,payment='$200 original fiction',fee=0,reprints='Yes',simultaneous='Yes',statusRule='uncharted'),
+ research('profile-craft-flash','CRAFT — Flash Fiction','https://www.craftliterary.com/submit/','Literary fiction','Literary craft emphasis; speculative genre acceptance not established. Regular submissions, not feedback or contests.',maxWords=1000,paid=True,payment='$100 original flash',fee=0,simultaneous='Yes',reprints='No',statusRule='craft'),
+ research('profile-craft-short','CRAFT — Short Fiction','https://www.craftliterary.com/submit/','Literary fiction','Regular short fiction, not feedback or contests; literary emphasis.',minWords=1001,maxWords=6000,paid=True,payment='$200 original short fiction',fee=0,simultaneous='Yes',reprints='No',statusRule='craft'),
+ research('market-mystery-tribune','Mystery Tribune','https://mysterytribune.submittable.com/submit','Crime|Mystery|Thriller|Suspense','Regular print/online fiction; no stated hard minimum or maximum; typical length 3,000–6,000 words. Payment not established.',reprints='No',simultaneous='Yes',statusRule='mysteryregular',submissionUrl='https://mysterytribune.submittable.com/submit/79921/fiction'),
+ research('profile-mystery-tribune-flash','Mystery Tribune — Flash Fiction','https://mysterytribune.submittable.com/submit','Crime|Mystery|Thriller|Suspense','Website flash; dark crime, noir and suspense; unsolicited flash unpaid.',maxWords=999,paid=False,payment='Unpaid',simultaneous='Yes',reprints='No',statusRule='mysteryflash',submissionUrl='https://mysterytribune.submittable.com/submit/131578/flash-fiction'),
+ research('market-dark-flash-fiction','Dark Flash Fiction','https://medium.com/dark-flash-fiction/submission-guidelines-for-dark-flash-fiction-46de3c7a4f50','Horror|Thriller|Dark fantasy','Medium publication; 500 words preferred. Payment and fee not stated.',maxWords=500,statusRule='darkflash'),
+]
+# Replace the parent market URL only where the reviewed page is explicitly the same scope.
+# New market records retain stable IDs and are checked by the normal engine.
+profile_markets={p['id']:p for p in PROFILES if p['id'].startswith('market-')}
+SOURCES=[(n,profile_markets.get('market-'+re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-'),{}).get('url',u),g) for n,u,g in SOURCES]
+registered={'market-'+re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-') for n,_,_ in SOURCES}
+SOURCES += [(p['name'],p['url'],'|'.join(p['genres'])) for p in profile_markets.values() if p['id'] not in registered]
+
+def researched_status(rule,page):
+    t=' '.join(page.lower().replace('’',"'").split())
+    closed=bool(re.search(r'(?:fiction|stories|submissions) (?:are )?(?:currently |temporarily )?closed|not (?:currently )?accepting (?:fiction|stories|submissions)|closed to (?:fiction|submissions)',t))
+    if rule=='ffo':
+        if 'closed for general submissions' in t or 'no open calls for submissions' in t:
+            return 'closed','Official submission portal reports no general calls'
+        return 'review','Check live general submission category and new reading-period requirements'
+    if rule=='small':
+        # This page uses an explicit category list, so poetry/art alone is not open fiction.
+        m=re.search(r'currently open for:(.*?)small wonders publishes',t)
+        if m:
+            return ('review','Fiction availability listed; verify actual category') if 'fiction' in m[1] else ('closed','Current category list excludes fiction')
+    if rule=='factor' and re.search(r'stories:\s*closed',t): return 'closed','Publisher marks story submissions closed'
+    if rule=='dread' and closed: return 'closed','Publisher marks submissions closed'
+    if rule=='baffling' and 'december 2026' in t and 'swamp' in t and '15th' in t:
+        if TODAY<'2026-12-08': return 'upcoming','Official December 8–15 window; verify theme'
+        if TODAY>'2026-12-15': return 'review','Previously researched window ended; verify next call'
+        return 'likely','Within announced December window; confirm active form and theme'
+    if closed: return 'review','Possible closure or mixed categories on profile page'
+    if rule=='edf' and 'ongoing submissions queue for regular submissions' in t and 'submit to regular submissions' in t: return 'open','Regular fiction submission queue listed'
+    if rule=='365' and "we're open to submissions of original science or speculative fiction" in t: return 'open','Publisher explicitly accepts original speculative submissions'
+    if rule=='craft' and 'creative categories are open year-round' in t and 'flash fiction, for work up to' in t: return 'open','Publisher lists year-round regular fiction'
+    if rule=='uncharted' and 'all fiction categories are open year round' in t.replace('year-round','year round'): return 'open','Regular fiction categories listed as year-round'
+    if rule=='mysteryregular' and 'submit to fiction' in t and 'no set maximum length or minimum length' in t: return 'likely','Regular fiction category listed; current window not explicit'
+    if rule=='mysteryflash' and 'daily / flash fiction: all year round' in t and 'submit to flash fiction' in t: return 'open','Regular flash category listed year-round with submission action'
+    if rule=='darkflash' and 'submissions are always open' in t: return 'open','Publisher explicitly lists always-open flash'
+    if rule=='colored' and 'please submit to us using our google form' in t: return 'likely','Publisher provides fiction form; live availability not explicit'
+    if rule=='hawthorn' and 'submissions are accepted every year from january 15' in t and 'december 18' in t and 'briar & bracken' in t:
+        if TODAY<'2026-01-15': return 'upcoming','Published annual window not yet begun'
+        if TODAY<'2026-12-18': return 'open','Published 2026 anthology window is active'
+        if TODAY=='2026-12-18': return 'likely','Closing day in AWST; verify exact local time'
+        return 'review','2026 anthology window ended; verify next volume'
+    return 'review','Current category availability not established'
+
+def apply_profiles(existing, page_cache=None):
+    page_cache={} if page_cache is None else page_cache
     for p in PROFILES:
         r=existing.setdefault(p['id'],dict(id=p['id'],status='review',added=TODAY,creationDateV21=True))
+        # Explicit null values prevent a different category's automatic extraction
+        # from supplying a fee, limit, or payment to the researched category.
+        for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints','eligibilityNote','excludedGenres'):
+            r[k]=p.get(k)
         r.update(p)
+        r.setdefault('publicationType','Magazine / journal')
         age=(dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(p['profileDate'])).days
         r['profileStale']=age>90
         if age>90:
             for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints'): r[k]=None
             r['genres']=['Unclassified']
-        if p['id'].startswith('profile-fractured-'):
-            r['status']='review'; r['verified']=None
+        rule=p.get('statusRule')
+        fractured=p['id'].startswith('profile-fractured-')
+        if rule or fractured:
+            r.update(status='review',verified=None,checked=TODAY,deadline=None,opens=None)
             try:
-                t=' '.join(fetch(p['url']).lower().split()); r['sourceHealth']='reachable'
-                if 'both micro and flash categories are open year round' in t and 'do not charge any submission fees' in t and not re.search(r'(?:micro|flash) (?:fiction |categories )?(?:submissions )?(?:are |is )?(?:currently )?closed',t):
-                    r['status']='open'; r['verified']=TODAY; r['evidence']='Official portal states both regular categories open year round'
-            except Exception as e: r['sourceHealth']='unavailable'; r['evidence']=str(e)
-            r['checked']=TODAY
-    # Parent contains mixed categories; avoid counting it as a separate open opportunity.
-    if 'market-fractured-lit' in existing:
-        existing['market-fractured-lit']['status']='review'
-        existing['market-fractured-lit']['verified']=None
+                if p['url'] not in page_cache: page_cache[p['url']]=fetch(p['url'])
+                t=page_cache[p['url']]
+                r['sourceHealth']='reachable'
+                if fractured:
+                    n=' '.join(t.lower().split())
+                    status,evidence='review','Regular category availability not established'
+                    if 'both micro and flash categories are open year round' in n and 'do not charge any submission fees' in n and not re.search(r'(?:micro|flash) (?:fiction |categories )?(?:submissions )?(?:are |is )?(?:currently )?closed',n):
+                        status,evidence='open','Official portal lists regular micro and flash categories year-round'
+                else: status,evidence=researched_status(rule,t)
+                r.update(status=status,evidence=evidence,verified=TODAY if status in ('open','closed') else None)
+                if rule=='ffo' and status=='closed' and 'january 1, 2027' in t.lower() and TODAY<'2027-01-01': r['opens']='2027-01-01'
+                if rule=='hawthorn' and status in ('open','likely'): r['deadline']='2026-12-18'
+                if rule=='baffling' and status in ('upcoming','likely'):
+                    r.update(opens='2026-12-08',deadline='2026-12-15')
+            except Exception as e: r.update(sourceHealth='unavailable',evidence=str(e))
+    # Parent pages contain multiple categories, so never count them as separate open calls.
+    for ident in ('market-fractured-lit','market-craft'):
+        if ident in existing:
+            existing[ident].update(status='review',verified=None,evidence='See category-specific profiles; parent is a reference only')
 
 
 def main():
@@ -456,6 +540,7 @@ def main():
     discover_portals(existing)
     verify_individuals(existing)
     enrich_open_categories(existing)
+    page_cache={}
     for r in existing.values():
         if r.get('kind') in ('portalLead','portalCall') or r['id'].startswith('profile-'): continue
         if r.get('kind')=='lead':
@@ -467,7 +552,7 @@ def main():
         previous=r.get('status')
         r['checked']=TODAY
         try:
-            page=fetch(r['url']); r['sourceHealth']='reachable'
+            page=fetch(r['url']); page_cache[r['url']]=page; r['sourceHealth']='reachable'
             status,evidence=classify(page, r['name'])
             profile=independent_profile(r['name'],page)
             if profile: status,evidence=profile
@@ -500,7 +585,7 @@ def main():
             r['status']='review'; r['evidence']=str(e); r['verified']=None; r['sourceHealth']='unavailable'; print(r['name'],str(e))
         if previous != r.get('status'): r['statusChanged']=TODAY
         print(r['name'],r['status'],r.get('evidence'))
-    apply_profiles(existing)
+    apply_profiles(existing,page_cache)
     from collections import Counter
     print('Open evidence by source:',dict(Counter(r.get('source','Official guidelines') for r in existing.values() if r.get('status')=='open')))
     print('Status totals:',dict(Counter(r.get('status') for r in existing.values())))

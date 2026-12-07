@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/3.4'
+AGENT='WritersLedgerPersonalMonitor/3.5'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -78,7 +78,14 @@ class Page(HTMLParser):
         if not self.skip: self.parts.append(data)
 def get(url):
     req=urllib.request.Request(url,headers={'User-Agent':AGENT})
-    with urllib.request.urlopen(req,timeout=15) as r: return r.read(1500000).decode('utf-8','replace')
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req,timeout=15) as r: return r.read(1500000).decode('utf-8','replace')
+        except (urllib.error.URLError,TimeoutError,ConnectionResetError) as e:
+            message=str(e).lower()
+            transient=(isinstance(e,urllib.error.HTTPError) and e.code in (502,503,504) and not e.headers.get('Retry-After')) or (not isinstance(e,urllib.error.HTTPError) and any(x in message for x in ('unexpected_eof_while_reading','timed out','connection reset')))
+            if not transient or attempt: raise
+            time.sleep(2)
 def permitted_get(url):
     u=urllib.parse.urlsplit(url); robots=u.scheme+'://'+u.netloc+'/robots.txt'; rp=urllib.robotparser.RobotFileParser()
     try: rp.parse(get(robots).splitlines())
@@ -381,6 +388,7 @@ def source_failure_kind(message):
     if re.search(r'\b429\b',t): return 'Rate limited'
     if re.search(r'\b5\d\d\b',t): return 'Temporary server error'
     if 'timed out' in t or 'timeout' in t: return 'Timeout'
+    if 'unexpected_eof_while_reading' in t: return 'TLS connection interrupted'
     if 'certificate' in t or 'ssl' in t: return 'TLS / certificate error'
     if 'name or service not known' in t or 'name resolution' in t or 'getaddrinfo' in t: return 'DNS / domain lookup'
     if 'connection' in t or 'network' in t: return 'Connection failure'
@@ -499,7 +507,7 @@ PROFILES = [
 
 # Each record covers a single fiction category; unknown fees are deliberately null.
 def research(ident,name,url,genres,notes,**fields):
-    return dict(id=ident,name=name,url=url,genres=genres.split('|'),profileSource=url,
+    return dict(id=ident,name=name,url=url,genres=genres.split('|'),profileSource=fields.pop('profileSource',url),
                 profileDate='2026-12-06',profileNote=notes,**fields)
 
 PROFILES += [
@@ -507,7 +515,7 @@ PROFILES += [
  research('market-the-future-fire','The Future Fire','https://futurefire.net/guidelines/fiction.html','Speculative fiction','Progressive and socially aware speculative fiction; check editorial focus. No minimum; original or reprinted work.',maxWords=17500,paid=True,payment='$10 flash / $20 longer story',reprints='Yes',simultaneous='No',statusRule='futurefire'),
  research('market-the-dark','The Dark','https://www.thedarkmagazine.com/submission-guidelines/','Horror|Dark fantasy','Original fiction; reprints from qualifying print markets only.',minWords=2000,maxWords=6000,paid=True,payment='5 cents per word',reprints='Yes',simultaneous='No'),
  research('market-baffling','Baffling','https://www.bafflingmag.com/submissions','Science fiction|Fantasy|Horror','Queer speculative fiction; December 2026 theme: swamp. Check theme and future windows.',maxWords=1199,paid=True,payment='8 cents per word',reprints='No',simultaneous='Yes',eligibilityNote='Queer speculative fiction; current theme must fit',statusRule='baffling'),
- research('market-factor-four-magazine','Factor Four Magazine','https://factorfourmag.com/submissionsinfo/','Science fiction|Fantasy|Supernatural','Speculative flash; current fiction status must be checked separately from art.',maxWords=1000,simultaneous='No',statusRule='factor'),
+ research('market-factor-four-magazine','Factor Four Magazine','https://factor4magazine.com/','Science fiction|Fantasy|Supernatural','Speculative flash; manager reports closure when offline. Original fiction only; AI-assisted work ineligible.',profileSource='https://factorfourmag.com/submissionsinfo/',maxWords=1000,paid=True,payment='11 US cents per word (published guidelines)',reprints='No',simultaneous='No',statusRule='factor'),
  research('market-small-wonders','Small Wonders','https://smallwondersmag.com/submissions/','Fantasy|Science fiction|Horror','Original flash; reprints have different length and pay. Poetry/art openings do not establish fiction availability.',maxWords=1000,paid=True,payment='10 cents per word',reprints='Yes',statusRule='small'),
  research('market-every-day-fiction','Every Day Fiction','https://everydayfiction.submittable.com/submit','All genres','General fiction queue; adult readership, no fan fiction; payment in Canadian dollars.',maxWords=1000,paid=True,payment='CAD $3 per story',submissionUrl='https://everydayfiction.submittable.com/submit/72094/regular-submissions',feeEvidence='Regular queue lists no amount; other submission types may charge; fee unconfirmed',reprints='No',simultaneous='No',statusRule='edf'),
  research('market-the-colored-lens','The Colored Lens','https://thecoloredlens.com/?page_id=137752','Speculative fiction|Dark fantasy|Fantasy|Science fiction|Historical fiction','Speculative element required; 500–5,000 preferred, not a minimum; payment varies by length.',maxWords=10000,paid=True,payment='$10 flash / $20 short story',statusRule='colored'),
@@ -522,7 +530,15 @@ PROFILES += [
  research('profile-craft-short','CRAFT — Short Fiction','https://www.craftliterary.com/submit/','Literary fiction','Regular short fiction, not feedback or contests; literary emphasis.',minWords=1001,maxWords=6000,paid=True,payment='$200 original short fiction',fee=0,simultaneous='Yes',reprints='No',statusRule='craft'),
  research('market-mystery-tribune','Mystery Tribune','https://mysterytribune.submittable.com/submit','Crime|Mystery|Thriller|Suspense','Regular print/online fiction; no stated hard minimum or maximum; typical length 3,000–6,000 words. Payment not established.',reprints='No',simultaneous='Yes',statusRule='mysteryregular',submissionUrl='https://mysterytribune.submittable.com/submit/79921/fiction'),
  research('profile-mystery-tribune-flash','Mystery Tribune — Flash Fiction','https://mysterytribune.submittable.com/submit','Crime|Mystery|Thriller|Suspense','Website flash; dark crime, noir and suspense; unsolicited flash unpaid.',maxWords=999,paid=False,payment='Unpaid',simultaneous='Yes',reprints='No',statusRule='mysteryflash',submissionUrl='https://mysterytribune.submittable.com/submit/131578/flash-fiction'),
- research('market-dark-flash-fiction','Dark Flash Fiction','https://medium.com/dark-flash-fiction/submission-guidelines-for-dark-flash-fiction-46de3c7a4f50','Horror|Thriller|Dark fantasy','Medium publication; 500 words preferred. Payment and fee not stated.',maxWords=500,statusRule='darkflash'),
+ research('market-dark-flash-fiction','Dark Flash Fiction','https://medium.com/dark-flash-fiction/submission-guidelines-for-dark-flash-fiction-46de3c7a4f50','Horror|Thriller|Dark fantasy','Medium publication; 500 words preferred. Payment and fee not stated.',maxWords=500,monitorMode='manual',monitorNote='Medium denied automated access; no independent official submission page verified. Check manually; current status unknown.'),
+ research('market-tough','Tough','https://redneckpress.submittable.com/submit','Crime|Mystery','Regular crime short stories; speculative elements only when central to crime. Longer categories separate.',minWords=1500,maxWords=7500,statusRule='no_calls'),
+ research('market-a-public-space','A Public Space','https://apublicspace.org/about/resources','Literary fiction','Official resources page lists periodic reading windows; current fiction window not established.',statusRule='aps'),
+ research('market-the-fiction-desk','The Fiction Desk','https://www.thefictiondesk.com/submissions/short-story-submission-guidelines.php','All genres','Regular and themed short-story calls; submission fee per story. AI writing or AI grammar correction prohibited.',minWords=1000,maxWords=15000,paid=True,payment='GBP £25 per 1,000 words',fee=5,feeCurrency='GBP',feeRequired=True,monitorMode='fee-excluded',monitorNote='Publisher requires GBP £5 per story. Hidden from listings and matching until fee policy is reviewed.'),
+ research('market-granta','Granta','https://granta.submittable.com/submit','Literary fiction','Regular full-length prose; limited waivers for low-income authors, not a generally free route.',profileSource='https://granta.com/submissions/',fee=3.50,feeCurrency='GBP',feeRequired=True,monitorMode='fee-excluded',monitorNote='Regular prose fee GBP £3.50; limited low-income waiver program. Hidden from listings and matching.'),
+ research('market-the-georgia-review','The Georgia Review','https://thegeorgiareview.submittable.com/submit','Literary fiction','Regular online route charges $3 unless already a subscriber. Free postal route listed separately.',fee=3,feeCurrency='USD',feeRequired=True,monitorMode='fee-excluded',monitorNote='Online processing fee USD $3, except existing subscribers. Separate free postal record remains monitored.'),
+ research('profile-georgia-review-postal','The Georgia Review — Postal Fiction','https://thegeorgiareview.submittable.com/submit','Literary fiction','Paper fiction submissions have no publisher fee; postage is the author’s responsibility. No current UGA students or AI-assisted writing. See paper instructions and address.',paid=True,payment='Pays contributors; verify fiction rate',fee=0,feeRequired=False,reprints='No',simultaneous='Yes',statusRule='georgia_postal'),
+ research('market-west-branch','West Branch','https://westbranchsubmissions.bucknell.edu/','Literary fiction','Usual Aug 1–Apr 1 reading period; up to 30 prose pages or three flash pieces totaling under 15 pages. No AI-created or AI-developed work.',paid=True,payment='10 US cents per word, max $200',fee=0,feeSource='https://www.pw.org/literary_magazines/west_branch',feeEvidence='Publisher-supplied directory states no fee',reprints='No',simultaneous='Yes',statusRule='west_branch'),
+ research('market-the-fabulist','The Fabulist','https://thefabulistwordsart.submittable.com/submit','Fantasy|Speculative fiction','Periodic calls for speculative work; no realist fiction. Check individual call and AI policy.',profileSource='https://fabulistmagazine.com/about/submissions/',paid=True,payment='$100 fiction honorarium (published guidelines)',statusRule='no_calls'),
 ]
 # Replace the parent market URL only where the reviewed page is explicitly the same scope.
 # New market records retain stable IDs and are checked by the normal engine.
@@ -543,7 +559,21 @@ def researched_status(rule,page):
         m=re.search(r'currently open for:(.*?)small wonders publishes',t)
         if m:
             return ('review','Fiction availability listed; verify actual category') if 'fiction' in m[1] else ('closed','Current category list excludes fiction')
-    if rule=='factor' and re.search(r'stories:\s*closed',t): return 'closed','Publisher marks story submissions closed'
+    if rule=='factor' and (re.search(r'stories:\s*closed',t) or 'no new submissions are being accepted' in t or 'temporarily closed submissions' in t): return 'closed','Publisher manager explicitly reports no new submissions'
+    if rule=='no_calls' and ('no open calls for submissions' in t or 'all submissions closed' in t): return 'closed','Official submission portal explicitly reports no open calls'
+    if rule=='aps': return 'review','Reading periods are periodic; current fiction call not established'
+    if rule=='georgia_postal':
+        if closed: return 'review','Possible closure; confirm postal reading window'
+        if 'august 15 to may 15' in t and 'paper submissions do not require a submission fee' in t:
+            md=TODAY[5:]
+            return ('likely','Within published postal reading period; confirm current postal instructions') if md>='08-15' or md<='05-15' else ('closed','Outside published postal reading period')
+        return 'review','Postal schedule or fee policy not established'
+    if rule=='west_branch':
+        if closed: return 'review','Possible closure; confirm current reading period'
+        if 'normally read unsolicited manuscripts between august 1st and april 1st' in t:
+            md=TODAY[5:]
+            return ('likely','Within normal reading period; confirm active fiction intake') if md>='08-01' or md<='04-01' else ('review','Outside normal reading period; verify current status')
+        return 'review','Current reading period not established'
     if rule=='dread' and closed: return 'closed','Publisher marks submissions closed'
     if rule=='baffling' and 'december 2026' in t and 'swamp' in t and '15th' in t:
         if TODAY<'2026-12-08': return 'upcoming','Official December 8–15 window; verify theme'
@@ -573,15 +603,20 @@ def apply_profiles(existing, page_cache=None):
         r=existing.setdefault(p['id'],dict(id=p['id'],status='review',added=TODAY,creationDateV21=True))
         # Explicit null values prevent a different category's automatic extraction
         # from supplying a fee, limit, or payment to the researched category.
-        for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints','eligibilityNote','excludedGenres','feeSource','feeEvidence','paymentSource','paymentEvidence','conditionalGenres','feeRequired'):
+        for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints','eligibilityNote','excludedGenres','feeSource','feeEvidence','paymentSource','paymentEvidence','conditionalGenres','feeRequired','feeCurrency','monitorMode','monitorNote'):
             r[k]=p.get(k)
         r.update(p)
         r.setdefault('publicationType','Magazine / journal')
         age=(dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(p['profileDate'])).days
         r['profileStale']=age>90
-        if age>90:
+        if age>90 and p.get('monitorMode')!='fee-excluded':
             for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints','feeSource','feeEvidence','paymentSource','paymentEvidence','feeRequired'): r[k]=None
             r['genres']=['Unclassified']
+        if p.get('monitorMode'):
+            r.update(status='review',verified=None,sourceHealth='unknown',evidence=p['monitorNote'],deadline=None,opens=None,monitorReviewed=p['profileDate'])
+            r.pop('portalHealth',None); r.pop('portalFailure',None)
+            continue
+        r.pop('monitorReviewed',None)
         rule=p.get('statusRule')
         fractured=p['id'].startswith('profile-fractured-')
         if rule or fractured:
@@ -589,6 +624,7 @@ def apply_profiles(existing, page_cache=None):
             try:
                 if p['url'] not in page_cache: page_cache[p['url']]=fetch(p['url'])
                 t=page_cache[p['url']]
+                if isinstance(t,Exception): raise t
                 r['sourceHealth']='reachable'
                 if fractured:
                     n=' '.join(t.lower().split())
@@ -597,11 +633,15 @@ def apply_profiles(existing, page_cache=None):
                         status,evidence='open','Official portal lists regular micro and flash categories year-round'
                 else: status,evidence=researched_status(rule,t)
                 r.update(status=status,evidence=evidence,verified=TODAY if status in ('open','closed') else None)
+                if rule=='georgia_postal' and 'paper submissions do not require a submission fee' not in t.lower():
+                    r['fee']=None; r['feeRequired']=None
                 if rule=='ffo' and status=='closed' and 'january 1, 2027' in t.lower() and TODAY<'2027-01-01': r['opens']='2027-01-01'
                 if rule=='hawthorn' and status in ('open','likely'): r['deadline']='2026-12-18'
                 if rule=='baffling' and status in ('upcoming','likely'):
                     r.update(opens='2026-12-08',deadline='2026-12-15')
-            except Exception as e: r.update(sourceHealth='unavailable',evidence=str(e),sourceError=str(e))
+            except Exception as e:
+                page_cache[p['url']]=e
+                r.update(sourceHealth='unavailable',evidence=str(e),sourceError=str(e))
     # Parent pages contain multiple categories, so never count them as separate open calls.
     for ident in ('market-fractured-lit','market-craft'):
         if ident in existing:
@@ -639,6 +679,9 @@ def main():
         # Legacy markets without creation dates must not be counted as new.
         r.setdefault('firstSeenUnknown',not bool(r.get('added')))
         previous=r.get('status')
+        if profile_markets.get(r['id'],{}).get('monitorMode'):
+            # Preserve last actual check date; apply_profiles sets current manual disposition.
+            continue
         r['checked']=TODAY
         try:
             page=fetch(r['url']); page_cache[r['url']]=page; r['sourceHealth']='reachable'
@@ -669,7 +712,7 @@ def main():
                 r['detailsSource']='Automated extraction from guidelines; confirm before submitting'
             r['status']=status; r['evidence']=evidence; r['verified']=TODAY if evidence and status in ('open','closed') else None
         except Exception as e:
-            
+            page_cache[r['url']]=e
             for k in r.get('extractedKeys',[]): r[k]=None
             r['status']='review'; r['evidence']=str(e); r['verified']=None; r['sourceHealth']='unavailable'; r['sourceError']=str(e); print(r['name'],str(e))
         if previous != r.get('status'): r['statusChanged']=TODAY

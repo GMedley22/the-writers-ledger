@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/3.3'
+AGENT='WritersLedgerPersonalMonitor/3.4'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -185,7 +185,7 @@ def extract(text):
     if flat and not m and not re.search(r'\b(?:prize|winner|unpaid|non-paying|reprints)\b',text,re.I): out.update(payment=flat.group(0),paid=True)
     if re.search(r'\b(?:no submission fees?|no reading fees?|no entry fees?)\b',text,re.I) and not re.search(r'\b(?:submission|reading|entry) fee\s*(?:of|is|:)?\s*\$',text,re.I): out['fee']=0
     fee=unique(r'\b(?:submission|reading|entry) fee\s*(?:of|is|:)?\s*\$\s*(\d+(?:\.\d{1,2})?)')
-    if fee and 'fee' not in out and not re.search(r'\b(?:free|waived|waiver|no fee)\b',text,re.I): out['fee']=float(fee.group(1))
+    if fee and 'fee' not in out and not re.search(r'\b(?:free|waived|waiver|no fee|optional)\b',text,re.I): out['fee']=float(fee.group(1))
     for key,term in [('reprints','reprints'),('simultaneous','simultaneous submissions')]:
         yes=re.search(r'\b'+term+r'\s+(?:are\s+)?(?:accepted|allowed|welcome)\b',text,re.I)
         no=re.search(r'\b(?:no '+term+r'|'+term+r'\s+(?:are\s+)?not\s+(?:accepted|allowed))\b',text,re.I)
@@ -196,6 +196,13 @@ def extract(text):
             for fmt in ('%B %d %Y','%b %d %Y'):
                 try: out[key]=dt.datetime.strptime(m.group(1).replace(',',''),fmt).date().isoformat(); break
                 except ValueError: pass
+    # Only clear mandatory phrases; don't treat optional paid feedback as a fee.
+    if out.get('fee',0)>0:
+        out['feeRequired']=True
+    elif out.get('fee')==0:
+        out['feeRequired']=False
+    elif re.search(r'\b(?:a |the )?(?:submission|reading|entry|publication|processing) fee is required\b|\b(?:must|required to) purchase (?:a |an |the )?(?:copy|book|subscription)\b',text,re.I) and not re.search(r'\b(?:optional|waiver|waived|free submissions?|no (?:submission|reading|entry) fees?)\b',text,re.I):
+        out['feeRequired']=True
     return out
 
 
@@ -230,7 +237,7 @@ def enrich_anthologies(existing):
             r['sourceHealth']='reachable'
             print('Anthology announcement checked:',r['name'],fields)
         except Exception as e:
-            r['sourceHealth']='unavailable'; print('Anthology unavailable:',r['name'],str(e))
+            r['sourceHealth']='unavailable'; r['sourceError']=str(e); print('Anthology unavailable:',r['name'],str(e))
 
 
 DIRECTORY='https://duotrope.com/duosuma/submit/opportunities/fiction'
@@ -313,6 +320,80 @@ class CallSections(HTMLParser):
         self.current['title' if self.heading else 'body'].append(data)
         if self.anchor is not None: self.anchor[1].append(data)
 
+def category_fee(title):
+    """Parse a fee badge only from a single category heading, not its mixed body."""
+    pattern=r"\bfee\s*:\s*(?:(USD|GBP|EUR|CAD|AUD|NZD|INR|ZAR|JPY|CHF|SEK|NOK|DKK|HKD|SGD)\s*)?(US\$|CA\$|A\$|NZ\$|[$£€¥])?\s*(\d+(?:[.,]\d{1,2})?)(?![\d.,])"
+    found=set()
+    for m in re.finditer(pattern,title,re.I):
+        code,symbol,amount=m.groups()
+        if not code and not symbol: continue
+        if not code: code={'£':'GBP','€':'EUR','US$':'USD','CA$':'CAD','A$':'AUD','NZ$':'NZD'}.get(symbol)
+        found.add((float(amount.replace(',','.')),code.upper() if code else None))
+    if len(found)==1:
+        amount,code=found.pop()
+        return dict(fee=amount,feeCurrency=code,feeRequired=amount>0,feeEvidence='Explicit category fee badge')
+    if not found and re.search(r'\bfee\s*:\s*(?:none|free|no fee)\b',title,re.I):
+        return dict(fee=0,feeCurrency=None,feeRequired=False,feeEvidence='Explicit category fee badge')
+    if not found and re.search(r'\b(?:charges fees|fee required|mandatory (?:submission |reading |entry )?fee|fee-based|purchase required)\b',title,re.I) and not re.search(r'\b(?:no fees?|free|optional)\b',title,re.I):
+        return dict(feeRequired=True,feeEvidence='Explicit category fee or purchase requirement')
+    return {}
+
+def portal_identity(existing,parent,title,target):
+    # Fees and Open badges change; the form URL identifies the underlying call.
+    same=[x for x in existing.values() if x.get('parentPortal')==parent and x.get('submissionUrl')==target]
+    if same:
+        same.sort(key=lambda x:(x.get('added') or '9999',x['id']))
+        for duplicate in same[1:]:
+            duplicate.update(status='review',verified=None,duplicateOf=same[0]['id'],evidence='Duplicate form; see original listing')
+        return same[0]['id']
+    return 'call-'+hashlib.sha256((parent+'|'+title).encode()).hexdigest()[:20]
+
+def migrate_portal_fees(existing):
+    for r in existing.values():
+        if r.get('kind') not in ('portalCall','portalLead'): continue
+        if r.get('duplicateOf'): r.update(status='review',verified=None)
+        # Backfill captured badges even when a portal was not in today's batch.
+        fields=category_fee(r.get('name',''))
+        if fields:
+            r.update(fields)
+            r['extractedKeys']=list(set(r.get('extractedKeys',[]))|set(fields))
+        # Directory-backed payment status, distinct from the official fee badge.
+        name=r.get('name','').split(' — ',1)[0]
+        directory={'Bristol Noir':'https://duotrope.com/magazine/bristol-noir-34326','Bristol Futurist':'https://duotrope.com/magazine/bristol-futurist-36196'}
+        if name in directory and 0 <= (dt.date.fromisoformat(TODAY)-dt.date(2026,12,6)).days <=90:
+            if r.get('fee')!=0:
+                r['feeRequired']=True
+                r.setdefault('feeEvidence','Directory reports mandatory fees or purchases')
+                r['extractedKeys']=list(set(r.get('extractedKeys',[]))|{'feeRequired','feeEvidence'})
+            if r.get('paid') is None or r.get('paymentEvidence')=='Directory profile reports no monetary payment':
+                r.update(paid=False,payment='Unpaid (directory reports)',paymentSource=directory[name],paymentEvidence='Directory profile reports no monetary payment')
+                r['extractedKeys']=list(set(r.get('extractedKeys',[]))|{'paid','payment','paymentSource','paymentEvidence'})
+        elif r.get('paymentEvidence')=='Directory profile reports no monetary payment':
+            if r.get('feeEvidence')=='Directory reports mandatory fees or purchases':
+                r.pop('feeRequired',None); r.pop('feeEvidence',None)
+            for k in ('paid','payment','paymentSource','paymentEvidence'): r[k]=None
+
+def source_failure_kind(message):
+    t=str(message or '').lower()
+    if 'robots' in t: return 'Robots exclusion'
+    if re.search(r'\b(?:404|410)\b',t): return 'Page not found / gone'
+    if re.search(r'\b(?:401|403)\b',t): return 'Access restricted'
+    if re.search(r'\b429\b',t): return 'Rate limited'
+    if re.search(r'\b5\d\d\b',t): return 'Temporary server error'
+    if 'timed out' in t or 'timeout' in t: return 'Timeout'
+    if 'certificate' in t or 'ssl' in t: return 'TLS / certificate error'
+    if 'name or service not known' in t or 'name resolution' in t or 'getaddrinfo' in t: return 'DNS / domain lookup'
+    if 'connection' in t or 'network' in t: return 'Connection failure'
+    return 'Unclassified failure'
+
+def tag_source_failures(existing):
+    for r in existing.values():
+        if r.get('sourceHealth')=='unavailable':
+            r['sourceFailure']=source_failure_kind(r.get('sourceError') or r.get('evidence'))
+        else:
+            r.pop('sourceFailure',None); r.pop('sourceError',None)
+        if r.get('portalHealth')!='unavailable': r.pop('portalFailure',None)
+
 def structured_calls(html,url):
     parser=CallSections(); parser.feed(html); calls=[]
     for section in parser.sections:
@@ -335,6 +416,7 @@ def structured_calls(html,url):
                 n=int(m[1].replace(',',''))
                 if 0<n<=1000000: fields.update(minWords=n,maxWords=n)
             if re.search(r'\bfree\b',title,re.I) and not re.search(r'\b(?:fee required|charges fees)\b',title,re.I): fields['fee']=0
+            fields.update(category_fee(title))
             if fields.get('deadline','9999')<TODAY or fields.get('opens','0000')>TODAY: continue
             calls.append((title,target,fields,body)); break
     return calls
@@ -348,19 +430,21 @@ def verify_individuals(existing):
     for r in queue:
         r.update(individualChecked=TODAY,structuredChecked=TODAY,checked=TODAY)
         for old in existing.values():
-            if old.get('parentPortal')==r['id']: old.update(status='review',verified=None,evidence='Category not confirmed on latest check')
+            if old.get('parentPortal')==r['id']: old.update(status='review',verified=None,sourceHealth='unknown',evidence='Category not confirmed on latest check')
         try:
             html=permitted_get(r['url']); page=Page(); page.feed(html); plain=' '.join(page.parts)
             calls=structured_calls(html,r['url']); status,evidence=individual_status(plain)
             r.update(sourceHealth='reachable',status='review' if calls else status,verified=None,evidence=('Individual categories listed separately' if calls else evidence))
             for title,target,fields,body in calls:
-                ident='call-'+hashlib.sha256((r['id']+'|'+title).encode()).hexdigest()[:20]
+                ident=portal_identity(existing,r['id'],title,target)
                 child=existing.setdefault(ident,dict(id=ident,added=TODAY,creationDateV21=True,kind='portalCall',parentPortal=r['id']))
                 for k in child.get('extractedKeys',[]): child[k]=None
-                child.update(fields); child.update(name=r['name']+' — '+title,url=r['url'],submissionUrl=target,genres=fields.get('genres',anthology_genres(r['name']+' '+title)),status='open',verified=TODAY,checked=TODAY,sourceHealth='reachable',source='Duosuma individual category',evidence='Fiction category explicitly marked Open with a submission link',extractedKeys=list(fields),detailsSource=r['url'],requirementsEvidence=(title+' '+body)[:1800])
+                old_name=child.get('name'); new_name=r['name']+' — '+title
+                if old_name and old_name!=new_name: child['previousNames']=list(dict.fromkeys(child.get('previousNames',[])+[old_name]))[-10:]
+                child.update(fields); child.pop('duplicateOf',None); child.update(name=new_name,url=r['url'],submissionUrl=target,genres=fields.get('genres',anthology_genres(r['name']+' '+title)),status='open',verified=TODAY,checked=TODAY,sourceHealth='reachable',source='Duosuma individual category',evidence='Fiction category explicitly marked Open with a submission link',extractedKeys=list(fields),detailsSource=r['url'],requirementsEvidence=(title+' '+body)[:1800])
             print('Structured portal:',r['name'],'confirmed categories:',len(calls))
         except Exception as e:
-            r.update(status='review',sourceHealth='unavailable',verified=None,evidence=str(e)); print('Structured portal unavailable:',r['name'],e)
+            r.update(status='review',sourceHealth='unavailable',verified=None,evidence=str(e),sourceError=str(e)); print('Structured portal unavailable:',r['name'],e)
     print('Structured portal checks:',len(queue),'of',len(rows))
 
 
@@ -419,14 +503,16 @@ def research(ident,name,url,genres,notes,**fields):
                 profileDate='2026-12-06',profileNote=notes,**fields)
 
 PROFILES += [
+ research('market-flash-fiction-magazine','Flash Fiction Magazine','https://flashfictionmagazine.com/submissions/','Unclassified','General flash; regular submissions are free; optional feedback fees separate. Directory reports unpaid; genre specifics not stated.',minWords=300,maxWords=1000,paid=False,payment='Unpaid (directory reports)',paymentSource='https://www.chillsubs.com/magazine/flash-fiction-magazine',fee=0,simultaneous='Yes',reprints='No',submissionUrl='https://flashfictionmagazine.com/general-submission-form/',statusRule='flashmag'),
+ research('market-the-future-fire','The Future Fire','https://futurefire.net/guidelines/fiction.html','Speculative fiction','Progressive and socially aware speculative fiction; check editorial focus. No minimum; original or reprinted work.',maxWords=17500,paid=True,payment='$10 flash / $20 longer story',reprints='Yes',simultaneous='No',statusRule='futurefire'),
  research('market-the-dark','The Dark','https://www.thedarkmagazine.com/submission-guidelines/','Horror|Dark fantasy','Original fiction; reprints from qualifying print markets only.',minWords=2000,maxWords=6000,paid=True,payment='5 cents per word',reprints='Yes',simultaneous='No'),
  research('market-baffling','Baffling','https://www.bafflingmag.com/submissions','Science fiction|Fantasy|Horror','Queer speculative fiction; December 2026 theme: swamp. Check theme and future windows.',maxWords=1199,paid=True,payment='8 cents per word',reprints='No',simultaneous='Yes',eligibilityNote='Queer speculative fiction; current theme must fit',statusRule='baffling'),
  research('market-factor-four-magazine','Factor Four Magazine','https://factorfourmag.com/submissionsinfo/','Science fiction|Fantasy|Supernatural','Speculative flash; current fiction status must be checked separately from art.',maxWords=1000,simultaneous='No',statusRule='factor'),
  research('market-small-wonders','Small Wonders','https://smallwondersmag.com/submissions/','Fantasy|Science fiction|Horror','Original flash; reprints have different length and pay. Poetry/art openings do not establish fiction availability.',maxWords=1000,paid=True,payment='10 cents per word',reprints='Yes',statusRule='small'),
- research('market-every-day-fiction','Every Day Fiction','https://everydayfiction.submittable.com/submit','All genres','General fiction queue; adult readership, no fan fiction; payment in Canadian dollars.',maxWords=1000,paid=True,payment='CAD $3 per story',reprints='No',simultaneous='No',statusRule='edf'),
+ research('market-every-day-fiction','Every Day Fiction','https://everydayfiction.submittable.com/submit','All genres','General fiction queue; adult readership, no fan fiction; payment in Canadian dollars.',maxWords=1000,paid=True,payment='CAD $3 per story',submissionUrl='https://everydayfiction.submittable.com/submit/72094/regular-submissions',feeEvidence='Regular queue lists no amount; other submission types may charge; fee unconfirmed',reprints='No',simultaneous='No',statusRule='edf'),
  research('market-the-colored-lens','The Colored Lens','https://thecoloredlens.com/?page_id=137752','Speculative fiction|Dark fantasy|Fantasy|Science fiction|Historical fiction','Speculative element required; 500–5,000 preferred, not a minimum; payment varies by length.',maxWords=10000,paid=True,payment='$10 flash / $20 short story',statusRule='colored'),
- research('market-365tomorrows','365tomorrows','https://365tomorrows.com/submission/','Science fiction|Speculative fiction','Original speculative or science fiction only.',maxWords=600,paid=False,payment='Unpaid',reprints='No',statusRule='365'),
- research('market-hawthorn-ash','Hawthorn & Ash','https://ironfaeriepublishing.com/hawthorn-ash/','Fantasy|Speculative fiction|Horror','Annual anthology; no science fiction; up to one 500-word story and five drabbles. Deadline is AWST.',minWords=100,maxWords=500,paid=True,payment='AUD $1–$5 per piece (publisher stated range)',reprints='No',simultaneous='No',publicationType='Anthology',excludedGenres=['Science fiction'],statusRule='hawthorn'),
+ research('market-365tomorrows','365tomorrows','https://365tomorrows.com/submission/','Science fiction|Speculative fiction','Science-fiction focus; pure fantasy may be a poor fit. Original fiction only.',maxWords=600,paid=False,payment='Unpaid',fee=0,feeSource='https://www.chillsubs.com/magazine/365-tomorrows',feeEvidence='Directory lists no fee; official submission form has no fee displayed',conditionalGenres=['Dark fantasy','Fantasy','Horror','Supernatural'],reprints='No',statusRule='365'),
+ research('market-hawthorn-ash','Hawthorn & Ash','https://ironfaeriepublishing.com/hawthorn-ash/','Fantasy|Speculative fiction|Horror','Annual anthology; no science fiction; up to one 500-word story and five drabbles. Deadline is AWST; general publisher guide asks authors to have a social media presence.',minWords=100,maxWords=500,paid=True,payment='AUD $1–$5 per piece (publisher stated range)',fee=0,feeSource='https://www.chillsubs.com/magazine/hawthorn-ash',feeEvidence='Directory lists no fee; publisher states no charge to publish and gives email route; confirm before sending',reprints='No',simultaneous='No',publicationType='Anthology',excludedGenres=['Science fiction'],statusRule='hawthorn'),
  research('market-the-dread-machine','The Dread Machine','https://www.thedreadmachine.com/submit/','Science fiction|Speculative fiction','Dark futuristic fiction; sword-and-sorcery is a hard sell. Original fiction length; reprints have separate terms.',maxWords=4000,reprints='Yes',simultaneous='Yes',eligibilityNote='Dark futuristic or slipstream focus',statusRule='dread'),
  research('market-apep-press','Apep Press','https://apeppress.com/submissions/','Horror','Long fiction only; whimsical dark fantasy excluded. Query with synopsis and first three chapters.',minWords=7500,maxWords=120000,paid=True,payment='$100 advance against royalties',simultaneous='Yes',publicationType='Book publisher'),
  research('market-flame-tree-press','Flame Tree Press','https://www.flametreepress.com/submissions/','Science fiction|Fantasy|Horror|Supernatural','Novel guidelines only; anthology calls are separate.',minWords=70000,maxWords=120000,publicationType='Book publisher'),
@@ -470,6 +556,8 @@ def researched_status(rule,page):
     if rule=='uncharted' and 'all fiction categories are open year round' in t.replace('year-round','year round'): return 'open','Regular fiction categories listed as year-round'
     if rule=='mysteryregular' and 'submit to fiction' in t and 'no set maximum length or minimum length' in t: return 'likely','Regular fiction category listed; current window not explicit'
     if rule=='mysteryflash' and 'daily / flash fiction: all year round' in t and 'submit to flash fiction' in t: return 'open','Regular flash category listed year-round with submission action'
+    if rule=='flashmag' and 'click here to start your submission' in t and 'we will never charge submission fees' in t: return 'likely','Official general submission route exists; current form availability not verified'
+    if rule=='futurefire' and 'welcomes submissions of speculative fiction' in t and 'please send your story as an email attachment' in t: return 'likely','Official fiction guidelines provide email route; current window not explicit'
     if rule=='darkflash' and 'submissions are always open' in t: return 'open','Publisher explicitly lists always-open flash'
     if rule=='colored' and 'please submit to us using our google form' in t: return 'likely','Publisher provides fiction form; live availability not explicit'
     if rule=='hawthorn' and 'submissions are accepted every year from january 15' in t and 'december 18' in t and 'briar & bracken' in t:
@@ -485,14 +573,14 @@ def apply_profiles(existing, page_cache=None):
         r=existing.setdefault(p['id'],dict(id=p['id'],status='review',added=TODAY,creationDateV21=True))
         # Explicit null values prevent a different category's automatic extraction
         # from supplying a fee, limit, or payment to the researched category.
-        for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints','eligibilityNote','excludedGenres'):
+        for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints','eligibilityNote','excludedGenres','feeSource','feeEvidence','paymentSource','paymentEvidence','conditionalGenres','feeRequired'):
             r[k]=p.get(k)
         r.update(p)
         r.setdefault('publicationType','Magazine / journal')
         age=(dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(p['profileDate'])).days
         r['profileStale']=age>90
         if age>90:
-            for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints'): r[k]=None
+            for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints','feeSource','feeEvidence','paymentSource','paymentEvidence','feeRequired'): r[k]=None
             r['genres']=['Unclassified']
         rule=p.get('statusRule')
         fractured=p['id'].startswith('profile-fractured-')
@@ -513,7 +601,7 @@ def apply_profiles(existing, page_cache=None):
                 if rule=='hawthorn' and status in ('open','likely'): r['deadline']='2026-12-18'
                 if rule=='baffling' and status in ('upcoming','likely'):
                     r.update(opens='2026-12-08',deadline='2026-12-15')
-            except Exception as e: r.update(sourceHealth='unavailable',evidence=str(e))
+            except Exception as e: r.update(sourceHealth='unavailable',evidence=str(e),sourceError=str(e))
     # Parent pages contain multiple categories, so never count them as separate open calls.
     for ident in ('market-fractured-lit','market-craft'):
         if ident in existing:
@@ -540,6 +628,7 @@ def main():
     discover_portals(existing)
     verify_individuals(existing)
     enrich_open_categories(existing)
+    migrate_portal_fees(existing)
     page_cache={}
     for r in existing.values():
         if r.get('kind') in ('portalLead','portalCall') or r['id'].startswith('profile-'): continue
@@ -563,7 +652,7 @@ def main():
                     if portal: status,evidence=portal
                     r['portalHealth']='reachable'
                 except Exception as e:
-                    r['portalHealth']='unavailable'; print('Portal unavailable:',r['name'],str(e))
+                    r['portalHealth']='unavailable'; r['portalFailure']=str(e); print('Portal unavailable:',r['name'],str(e))
             if r['name']=='OTHERSIDE' and re.search(r'currently open to[^.]{0,100}original fiction',page,re.I) and not re.search(r'currently closed',page,re.I):
                 status,evidence='open','Official guidelines explicitly list original fiction as currently open'
 
@@ -582,10 +671,11 @@ def main():
         except Exception as e:
             
             for k in r.get('extractedKeys',[]): r[k]=None
-            r['status']='review'; r['evidence']=str(e); r['verified']=None; r['sourceHealth']='unavailable'; print(r['name'],str(e))
+            r['status']='review'; r['evidence']=str(e); r['verified']=None; r['sourceHealth']='unavailable'; r['sourceError']=str(e); print(r['name'],str(e))
         if previous != r.get('status'): r['statusChanged']=TODAY
         print(r['name'],r['status'],r.get('evidence'))
     apply_profiles(existing,page_cache)
+    tag_source_failures(existing)
     from collections import Counter
     print('Open evidence by source:',dict(Counter(r.get('source','Official guidelines') for r in existing.values() if r.get('status')=='open')))
     print('Status totals:',dict(Counter(r.get('status') for r in existing.values())))

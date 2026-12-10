@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/3.6'
+AGENT='WritersLedgerPersonalMonitor/3.7'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -218,7 +218,7 @@ def anthology_title(title):
     return bool(re.search(r'\banthology\b',title,re.I) and not re.search(r'\b(?:anthologies|roundup|round-up|weekly|monthly|list of|\d+\s+(?:calls|markets|antholog))\b',title,re.I))
 
 def anthology_genres(title):
-    patterns={'Horror':r'horror|ghost stories|folk horror|supernatural horror','Science fiction':r'science fiction|sci-fi|space opera','Fantasy':r'fantasy','Mystery':r'mystery|detective','Thriller':r'thriller','Crime':r'crime|noir','Romance':r'romance','Historical fiction':r'historical fiction','Western':r'western fiction|western stories','Literary fiction':r'literary fiction','Speculative fiction':r'speculative fiction','Adventure':r'adventure fiction|adventure stories','Flash fiction':r'flash fiction|microfiction|drabbles?','Young adult':r'young adult|YA fiction'}
+    patterns={'Horror':r'horror|ghost stories|folk horror|supernatural horror','Dark fantasy':r'dark fantasy','Supernatural':r'supernatural fiction|supernatural stories','Science fiction':r'science fiction|sci-fi|space opera','Fantasy':r'fantasy','Mystery':r'mystery|detective','Thriller':r'thriller','Crime':r'crime|noir','Romance':r'romance','Historical fiction':r'historical fiction','Western':r'western fiction|western stories','Literary fiction':r'literary fiction','Speculative fiction':r'speculative fiction','Adventure':r'adventure fiction|adventure stories','Flash fiction':r'flash fiction|microfiction|drabbles?','Young adult':r'young adult|YA fiction'}
     return [g for g,pat in patterns.items() if re.search(r'\b(?:'+pat+r')\b',title,re.I)] or ['Unclassified']
 
 def enrich_anthologies(existing):
@@ -402,13 +402,105 @@ def tag_source_failures(existing):
             r.pop('sourceFailure',None); r.pop('sourceError',None)
         if r.get('portalHealth')!='unavailable': r.pop('portalFailure',None)
 
+
+def clean_category_title(title):
+    """Strip only recognizable trailing portal badges, never the actual call name."""
+    t=re.sub(r'\s+Tips are always voluntary and never required\s+Tip Jar Option\b','',title,flags=re.I)
+    t=re.sub(r'\s+Tip Jar Option\b','',t,flags=re.I)
+    t=re.sub(r'\s+(?:Open|Closed|Upcoming)\s*$','',t,flags=re.I)
+    t=re.sub(r'\s+Fee\s*:\s*(?:[A-Z]{3}\s*)?(?:US\$|CA\$|A\$|NZ\$|[$£€¥])?\s*\d+(?:[.,]\d+)?\s*$','',t,flags=re.I)
+    return re.sub(r'\s+Free\s*$','',t,flags=re.I).strip()
+
+def fiction_scope(title):
+    """Return fiction, non-fiction-only, or unknown; mixed calls remain eligible."""
+    text=clean_category_title(title).lower().replace('‑','-').replace('–','-').replace('—','-')
+    stripped=re.sub(r'\b(?:creative\s+non[-\s]?fiction|non[-\s]?fiction|cnf|fan fiction not accepted)\b',' ',text)
+    positive=bool(re.search(r'\b(?:fiction|short stor(?:y|ies)|(?:horror|ghost|fantasy|mystery|crime) stor(?:y|ies)|novellas?|novels?|drabbles?|microfiction)\b',stripped))
+    negative=bool(re.search(r'\b(?:non[-\s]?fiction|cnf|poetry|poems?|essays?|visual art|photography|book reviews?|screenplays?|scripts?|interviews?|translations|artwork)\b',text))
+    if positive: return 'fiction'
+    return 'non-fiction-only' if negative else 'unknown'
+
+def title_requirements(title):
+    t=clean_category_title(title)
+    fields={}
+    # Category titles are more reliable than the surrounding project text.
+    m=re.search(r'\b(?:exactly|precisely)\s+([\d,]+)\s+words\b|\b(?:stories|fiction|drabbles)\s+of\s+([\d,]+)\s+words\b',t,re.I)
+    if m:
+        n=int(next(x for x in m.groups() if x).replace(',',''))
+        if 0<n<=1000000: fields.update(minWords=n,maxWords=n)
+    m=re.search(r'\b([\d,]+)[- ]words?\s+(?:max(?:imum)?|or fewer|or less)\b',t,re.I)
+    if m:
+        n=int(m[1].replace(',',''))
+        if 0<n<=1000000:
+            fields['maxWords']=n
+            if not re.search(r'\b(?:exactly|precisely)\b',t,re.I): fields.pop('minWords',None)
+    # Do not confuse a format (flash, drabble) with a genre.
+    genres=[g for g in anthology_genres(t) if g not in ('Flash fiction','Unclassified')]
+    if re.search(r'\bdark fantasy\b',t,re.I):
+        genres=[g for g in genres if g!='Fantasy']+['Dark fantasy']
+    if re.search(r'\b(?:all genres|any genre)\b',t,re.I): genres=['All genres']
+    if genres: fields['genres']=list(dict.fromkeys(genres))
+    return fields
+
+def quality_cleanup(existing):
+    # Non-destructive: preserve all IDs, URLs, and history for auditability.
+    for r in existing.values():
+        r.pop('qualityExcluded',None)
+        r.pop('qualityReason',None)
+        if r.get('qualityDuplicate'):
+            r.pop('duplicateOf',None)
+            r.pop('qualityDuplicate',None)
+        if r.get('kind')=='portalCall':
+            raw=r.get('categoryTitle') or r.get('name','').split(' — ',1)[-1]
+            r['categoryTitle']=raw
+            parent=existing.get(r.get('parentPortal'),{})
+            publisher=parent.get('name') or r.get('name','').split(' — ',1)[0]
+            r['displayName']=publisher+' — '+clean_category_title(raw)
+            if fiction_scope(raw)=='non-fiction-only':
+                r.update(qualityExcluded=True,qualityReason='Non-fiction-only category')
+                continue
+            hints=title_requirements(raw)
+            for k in ('minWords','maxWords'):
+                if k in hints: r[k]=hints[k]
+            if hints.get('genres'): r['genres']=hints['genres']
+            elif not r.get('genres') or set(r['genres'])<= {'Flash fiction','Unclassified'}:
+                r['genres']=['Unclassified']
+            if r.get('minWords') is not None and r.get('maxWords') is not None and r['minWords']>r['maxWords']:
+                r['minWords']=r['maxWords']=None
+            if re.search(r'\b(?:flash fiction|microfiction|drabbles?)\b',raw,re.I): r['storyFormat']='Flash / micro fiction'
+    # Identical individual submission form: do not merge different categories
+    # on a publisher's shared guidelines/landing page.
+    groups={}
+    for r in existing.values():
+        if r.get('kind')=='portalCall' and r.get('submissionUrl') and not r.get('qualityExcluded'):
+            groups.setdefault(canonical_link(r['submissionUrl']),[]).append(r)
+    for rows in groups.values():
+        rows.sort(key=lambda r:(r.get('status')!='open',r.get('verified')!=TODAY,bool(r.get('duplicateOf')),r.get('added') or '9999',r['id']))
+        primary=rows[0]
+        if primary.get('duplicateOf') in {r['id'] for r in rows}: primary.pop('duplicateOf',None)
+        for r in rows[1:]:
+            r.update(duplicateOf=primary['id'],qualityDuplicate=True,qualityReason='Same individual submission form')
+    parents={r.get('parentPortal') for r in existing.values() if r.get('kind')=='portalCall' and not r.get('qualityExcluded') and not r.get('duplicateOf')}
+    for r in existing.values():
+        if r.get('kind')=='portalLead' and r['id'] in parents:
+            r.update(qualityExcluded=True,qualityReason='Publisher project; individual categories listed separately')
+    for ident in ('market-fractured-lit','market-craft'):
+        if ident in existing:
+            existing[ident].update(qualityExcluded=True,qualityReason='Parent guidelines; researched fiction categories listed separately')
+    # Known same-scope legacy aliases; preserve distinct contests, postal routes and formats.
+    aliases={'Uncharted Magazine — General fiction':'market-uncharted-magazine'}
+    for r in existing.values():
+        target=aliases.get(r.get('name'))
+        if target in existing and r['id']!=target:
+            r.update(duplicateOf=target,qualityDuplicate=True,qualityReason='Same regular fiction call as researched record')
+
+
 def structured_calls(html,url):
     parser=CallSections(); parser.feed(html); calls=[]
     for section in parser.sections:
         title=' '.join(' '.join(section['title']).split()); body=' '.join(' '.join(section['body']).split())
         if not re.search(r'\bopen\b',title,re.I) or re.search(r'\b(?:closed|not open|upcoming|quick links)\b',title,re.I): continue
-        if not re.search(r'\b(?:fiction|short stor(?:y|ies)|horror stor(?:y|ies)|novellas?|novels?|drabbles?)\b',title,re.I): continue
-        if re.search(r'\bnon[- ]?fiction\b',title,re.I) and not re.search(r'\b(?:short stories|novels?|novellas?|drabbles?)\b',title,re.I): continue
+        if fiction_scope(title)!='fiction': continue
         if re.search(r'\b(?:not currently open|no longer open|opens soon|by invitation|invited authors only)\b',title+' '+body,re.I): continue
         if re.search(r'\b(?:invite only|invitation only|not accepting|closed to submissions|submissions (?:are )?closed)\b',title+' '+body,re.I): continue
         for href,label in section['links']:
@@ -419,13 +511,14 @@ def structured_calls(html,url):
             fields=extract(title+' '+body)
             fields.update(scoped_requirements(title+' '+body,fields))
             fields.update(policy_fields(title+' '+body))
+            fields.update(title_requirements(title))
             if re.search(r'\b(?:themed\b|theme\s*:|prompt\s*:)',title,re.I): fields['themeRequired']=True
             # Bare numbers are ambiguous; preserve explicit ranges and bounds.
             m=re.search(r'\b(?:exactly|precisely)\s+([\d,]+)\s+words\b',title,re.I)
             if m and 'minWords' not in fields and 'maxWords' not in fields:
                 n=int(m[1].replace(',',''))
                 if 0<n<=1000000: fields.update(minWords=n,maxWords=n)
-            if re.search(r'\bfree\b',title,re.I) and not re.search(r'\b(?:fee required|charges fees)\b',title,re.I): fields['fee']=0
+            if re.search(r'\bFree(?:\s+Tips are always voluntary and never required\s+Tip Jar Option)?\s+Open\s*$',title,re.I) and not re.search(r'\b(?:fee required|charges fees)\b',title,re.I): fields.update(fee=0,feeRequired=False)
             fields.update(category_fee(title))
             if fields.get('deadline','9999')<TODAY or fields.get('opens','0000')>TODAY: continue
             calls.append((title,target,fields,body)); break
@@ -451,7 +544,7 @@ def verify_individuals(existing):
                 for k in child.get('extractedKeys',[]): child[k]=None
                 old_name=child.get('name'); new_name=r['name']+' — '+title
                 if old_name and old_name!=new_name: child['previousNames']=list(dict.fromkeys(child.get('previousNames',[])+[old_name]))[-10:]
-                child.update(fields); child.pop('duplicateOf',None); child.update(name=new_name,url=r['url'],submissionUrl=target,genres=fields.get('genres',anthology_genres(r['name']+' '+title)),status='open',verified=TODAY,checked=TODAY,sourceHealth='reachable',source='Duosuma individual category',evidence='Fiction category explicitly marked Open with a submission link',extractedKeys=list(fields),detailsSource=r['url'],requirementsEvidence=(title+' '+body)[:1800])
+                child.update(fields); child.pop('duplicateOf',None); child.update(name=new_name,categoryTitle=title,url=r['url'],submissionUrl=target,genres=fields.get('genres',['Unclassified']),status='open',verified=TODAY,checked=TODAY,sourceHealth='reachable',source='Duosuma individual category',evidence='Fiction category explicitly marked Open with a submission link',extractedKeys=list(fields),detailsSource=r['url'],requirementsEvidence=(title+' '+body)[:1800])
             print('Structured portal:',r['name'],'confirmed categories:',len(calls))
         except Exception as e:
             r.update(status='review',sourceHealth='unavailable',verified=None,evidence=str(e),sourceError=str(e)); print('Structured portal unavailable:',r['name'],e)
@@ -498,7 +591,7 @@ def enrich_open_categories(existing):
         try:
             page=fetch(url)
             # A category-specific page must identify the same category; avoid login pages and mixed calls.
-            title=re.sub(r'\bopen\b','',r['name'].split(' — ',1)[-1],flags=re.I).strip(' -–—:()')
+            title=clean_category_title(r.get('categoryTitle') or r['name'].split(' — ',1)[-1])
             if len(title)<8 or title.lower() not in page.lower() or re.search(r'\b(?:closed to submissions|not accepting submissions|submissions are closed)\b',page,re.I): continue
             if re.search(r'\b(?:poetry submissions|nonfiction submissions|contest submissions)\b',page,re.I): continue
             fields=extract(page); fields.update(scoped_requirements(page,fields))
@@ -554,6 +647,17 @@ PROFILES += [
  research('profile-phantom-pulse-contest-2026','The Phantom Pulse — December 2026 Flash Contest','https://www.thephantompulse.com/submissions/','Horror|Science fiction','Contest only, not the general magazine queue. One winner; listed payment applies to winner, not all entrants. Fee not stated. Deadline Pacific Time.',profileDate='2026-12-10',maxWords=1000,paid=None,payment='Winner: 5 US cents per word',reprints='No',simultaneous='No',publicationType='Contest',themeRequired=True,theme='Crowded spacecraft or inhabited alien world; space horror',themeTags=['crowded spaceship','crowded spacecraft','inhabited alien planet','crowded space station','space horror'],aiPolicy='AI-created or AI-developed work prohibited',statusRule='phantom2026'),
  research('market-100-word-story','100 Word Story','https://100wordstory.org/submit/','All genres','Exact 100 words; regular reading fee $2, limited free submissions for eligible underrepresented writers.',profileDate='2026-12-10',minWords=100,maxWords=100,fee=2,feeCurrency='USD',feeRequired=True,monitorMode='fee-excluded',monitorNote='USD $2 standard fee; eligibility-based waivers are not general fee-free access.'),
 ]
+
+# v3.7: publisher-verified requirements, no automatic upgrade of open status.
+PROFILES += [
+ research('market-asimov-s','Asimov’s','https://asimovs.com/contact-us/writers-guidelines/','Science fiction','Character-focused science fiction. 1,000–20,000 words is the usual range, not a strict exclusion. No reprints or simultaneous submissions. Current fee not stated.',profileDate='2026-12-10',preferredMinWords=1000,preferredMaxWords=20000,paid=True,payment='8–10 US cents per word up to 7,500; 8 cents thereafter',reprints='No',simultaneous='No'),
+ research('market-analog','Analog','https://analogsf.com/contact-us/writers-guidelines/','Science fiction','Regular science fiction; science or technology must be essential to the plot. Approximately 20,000 words for short fiction; serials are a separate category. Fee not stated.',profileDate='2026-12-10',preferredMaxWords=20000,paid=True,payment='8–10 US cents per word (short fiction)',simultaneous='No'),
+ research('profile-analog-serial','Analog — Serials','https://analogsf.com/contact-us/writers-guidelines/','Science fiction','Serial fiction is separately described. Include synopsis and disclosure of publishing commitments. Current intake not independently confirmed.',profileDate='2026-12-10',minWords=40000,maxWords=80000,paid=True,payment='6 US cents per word',simultaneous='No',statusRule='analogserial'),
+ research('market-ellery-queen-s-mystery-magazine','Ellery Queen’s Mystery Magazine','https://elleryqueenmysterymagazine.com/contact-us/writers-guidelines/','Mystery|Crime|Suspense','Preferred 2,500–8,000 words, but work outside that range is considered. Original fiction must not have been published in the US; check reprint eligibility and fee.',profileDate='2026-12-10',preferredMinWords=2500,preferredMaxWords=8000,paid=True,payment='6–8 US cents per word (original fiction)'),
+ research('market-alfred-hitchcock-s-mystery-magazine','Alfred Hitchcock’s Mystery Magazine','https://alfredhitchcockmysterymagazine.com/contact-us/writers-guidelines/','Mystery|Crime|Thriller|Suspense','Crime or threat of crime must be central. Supernatural work only when crime is central; payment and length not explicitly stated on reviewed guidelines.',profileDate='2026-12-10',conditionalGenres=['Horror','Supernatural','Dark fantasy'],eligibilityNote='Crime or threat of crime must be central'),
+ research('market-beneath-ceaseless-skies','Beneath Ceaseless Skies','https://www.beneath-ceaseless-skies.com/submissions/','Fantasy|Adventure','Literary adventure fantasy in a secondary or non-contemporary setting; contemporary urban fantasy excluded. Publisher announced a 15,000-word limit; no current fee explicitly verified.',profileDate='2026-12-10',maxWords=15000,paid=True,payment='8 US cents per word',eligibilityNote='Secondary-world or non-contemporary fantastical setting required'),
+]
+
 # Replace the parent market URL only where the reviewed page is explicitly the same scope.
 # New market records retain stable IDs and are checked by the normal engine.
 profile_markets={p['id']:p for p in PROFILES if p['id'].startswith('market-')}
@@ -562,6 +666,7 @@ registered={'market-'+re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-') for n,_,_ i
 SOURCES += [(p['name'],p['url'],'|'.join(p['genres'])) for p in profile_markets.values() if p['id'] not in registered]
 
 def researched_status(rule,page):
+    if rule=='analogserial': return 'review','Separate serial guidelines; current serial intake not independently verified'
     t=' '.join(page.lower().replace('’',"'").split())
     closed=bool(re.search(r'(?:fiction|stories|submissions) (?:are )?(?:currently |temporarily )?closed|not (?:currently )?accepting (?:fiction|stories|submissions)|closed to (?:fiction|submissions)',t))
     if rule=='words101':
@@ -638,14 +743,14 @@ def apply_profiles(existing, page_cache=None):
         r=existing.setdefault(p['id'],dict(id=p['id'],status='review',added=TODAY,creationDateV21=True))
         # Explicit null values prevent a different category's automatic extraction
         # from supplying a fee, limit, or payment to the researched category.
-        for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints','eligibilityNote','excludedGenres','feeSource','feeEvidence','paymentSource','paymentEvidence','conditionalGenres','feeRequired','feeCurrency','monitorMode','monitorNote','themeRequired','theme','themeTags','aiPolicy'):
+        for k in ('minWords','maxWords','preferredMinWords','preferredMaxWords','paid','payment','fee','simultaneous','reprints','eligibilityNote','excludedGenres','feeSource','feeEvidence','paymentSource','paymentEvidence','conditionalGenres','feeRequired','feeCurrency','monitorMode','monitorNote','themeRequired','theme','themeTags','aiPolicy'):
             r[k]=p.get(k)
         r.update(p)
         r.setdefault('publicationType','Magazine / journal')
         age=(dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(p['profileDate'])).days
         r['profileStale']=age>90
         if age>90 and p.get('monitorMode')!='fee-excluded':
-            for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints','feeSource','feeEvidence','paymentSource','paymentEvidence','feeRequired'): r[k]=None
+            for k in ('minWords','maxWords','preferredMinWords','preferredMaxWords','paid','payment','fee','simultaneous','reprints','feeSource','feeEvidence','paymentSource','paymentEvidence','feeRequired'): r[k]=None
             r['genres']=['Unclassified']
         if p.get('monitorMode'):
             r.update(status='review',verified=None,sourceHealth='unknown',evidence=p['monitorNote'],deadline=None,opens=None,monitorReviewed=p['profileDate'])
@@ -755,6 +860,7 @@ def main():
             r['status']='review'; r['evidence']=str(e); r['verified']=None; r['sourceHealth']='unavailable'; r['sourceError']=str(e); print(r['name'],str(e))
         print(r['name'],r['status'],r.get('evidence'))
     apply_profiles(existing,page_cache)
+    quality_cleanup(existing)
     for ident,r in existing.items():
         if r.get('status')!=prior_status.get(ident): r['statusChanged']=TODAY
         if r.get('status')=='open' and prior_status.get(ident)!='open': r['openedRecorded']=TODAY

@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/3.5'
+AGENT='WritersLedgerPersonalMonitor/3.6'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -418,6 +418,8 @@ def structured_calls(html,url):
             if u.scheme!='https' or u.netloc not in ('duotrope.com','www.duotrope.com'): continue
             fields=extract(title+' '+body)
             fields.update(scoped_requirements(title+' '+body,fields))
+            fields.update(policy_fields(title+' '+body))
+            if re.search(r'\b(?:themed\b|theme\s*:|prompt\s*:)',title,re.I): fields['themeRequired']=True
             # Bare numbers are ambiguous; preserve explicit ranges and bounds.
             m=re.search(r'\b(?:exactly|precisely)\s+([\d,]+)\s+words\b',title,re.I)
             if m and 'minWords' not in fields and 'maxWords' not in fields:
@@ -456,6 +458,13 @@ def verify_individuals(existing):
     print('Structured portal checks:',len(queue),'of',len(rows))
 
 
+
+def policy_fields(text):
+    t=' '.join(text.lower().replace('’',"'").split())
+    # Only explicit negative rules in confirmed category text; silence is unknown.
+    if re.search(r"(?:no|do not accept|will not accept|will not consider|prohibit(?:s|ed)?)\s+(?:any\s+)?(?:works? |stories? |fiction |submissions? )?(?:written|created|generated|developed|assisted|co-written) (?:by|using|with) (?:generative )?ai",t) or re.search(r"\bno ai[- ](?:generated|assisted)\b",t):
+        return {'aiPolicy':'Restricted — read exact publisher policy before submitting'}
+    return {}
 
 def scoped_requirements(text, fields):
     out={}
@@ -508,19 +517,19 @@ PROFILES = [
 # Each record covers a single fiction category; unknown fees are deliberately null.
 def research(ident,name,url,genres,notes,**fields):
     return dict(id=ident,name=name,url=url,genres=genres.split('|'),profileSource=fields.pop('profileSource',url),
-                profileDate='2026-12-06',profileNote=notes,**fields)
+                profileDate=fields.pop('profileDate','2026-12-06'),profileNote=notes,**fields)
 
 PROFILES += [
  research('market-flash-fiction-magazine','Flash Fiction Magazine','https://flashfictionmagazine.com/submissions/','Unclassified','General flash; regular submissions are free; optional feedback fees separate. Directory reports unpaid; genre specifics not stated.',minWords=300,maxWords=1000,paid=False,payment='Unpaid (directory reports)',paymentSource='https://www.chillsubs.com/magazine/flash-fiction-magazine',fee=0,simultaneous='Yes',reprints='No',submissionUrl='https://flashfictionmagazine.com/general-submission-form/',statusRule='flashmag'),
  research('market-the-future-fire','The Future Fire','https://futurefire.net/guidelines/fiction.html','Speculative fiction','Progressive and socially aware speculative fiction; check editorial focus. No minimum; original or reprinted work.',maxWords=17500,paid=True,payment='$10 flash / $20 longer story',reprints='Yes',simultaneous='No',statusRule='futurefire'),
  research('market-the-dark','The Dark','https://www.thedarkmagazine.com/submission-guidelines/','Horror|Dark fantasy','Original fiction; reprints from qualifying print markets only.',minWords=2000,maxWords=6000,paid=True,payment='5 cents per word',reprints='Yes',simultaneous='No'),
- research('market-baffling','Baffling','https://www.bafflingmag.com/submissions','Science fiction|Fantasy|Horror','Queer speculative fiction; December 2026 theme: swamp. Check theme and future windows.',maxWords=1199,paid=True,payment='8 cents per word',reprints='No',simultaneous='Yes',eligibilityNote='Queer speculative fiction; current theme must fit',statusRule='baffling'),
- research('market-factor-four-magazine','Factor Four Magazine','https://factor4magazine.com/','Science fiction|Fantasy|Supernatural','Speculative flash; manager reports closure when offline. Original fiction only; AI-assisted work ineligible.',profileSource='https://factorfourmag.com/submissionsinfo/',maxWords=1000,paid=True,payment='11 US cents per word (published guidelines)',reprints='No',simultaneous='No',statusRule='factor'),
+ research('market-baffling','Baffling','https://www.bafflingmag.com/submissions','Science fiction|Fantasy|Horror','Queer speculative fiction; December 2026 theme: swamp. Check theme and future windows.',maxWords=1199,paid=True,payment='8 cents per word',reprints='No',simultaneous='Yes',eligibilityNote='Queer speculative fiction; current theme must fit',themeRequired=True,theme='Swamp (December 2026)',themeTags=['swamp','marsh','wetland','bog'],statusRule='baffling'),
+ research('market-factor-four-magazine','Factor Four Magazine','https://factor4magazine.com/','Science fiction|Fantasy|Supernatural','Speculative flash; manager reports closure when offline. Original fiction only; AI-assisted work ineligible.',profileSource='https://factorfourmag.com/submissionsinfo/',maxWords=1000,paid=True,payment='11 US cents per word (published guidelines)',reprints='No',simultaneous='No',statusRule='factor',aiPolicy='AI writing or assistance restricted — check publisher rules'),
  research('market-small-wonders','Small Wonders','https://smallwondersmag.com/submissions/','Fantasy|Science fiction|Horror','Original flash; reprints have different length and pay. Poetry/art openings do not establish fiction availability.',maxWords=1000,paid=True,payment='10 cents per word',reprints='Yes',statusRule='small'),
  research('market-every-day-fiction','Every Day Fiction','https://everydayfiction.submittable.com/submit','All genres','General fiction queue; adult readership, no fan fiction; payment in Canadian dollars.',maxWords=1000,paid=True,payment='CAD $3 per story',submissionUrl='https://everydayfiction.submittable.com/submit/72094/regular-submissions',feeEvidence='Regular queue lists no amount; other submission types may charge; fee unconfirmed',reprints='No',simultaneous='No',statusRule='edf'),
  research('market-the-colored-lens','The Colored Lens','https://thecoloredlens.com/?page_id=137752','Speculative fiction|Dark fantasy|Fantasy|Science fiction|Historical fiction','Speculative element required; 500–5,000 preferred, not a minimum; payment varies by length.',maxWords=10000,paid=True,payment='$10 flash / $20 short story',statusRule='colored'),
  research('market-365tomorrows','365tomorrows','https://365tomorrows.com/submission/','Science fiction|Speculative fiction','Science-fiction focus; pure fantasy may be a poor fit. Original fiction only.',maxWords=600,paid=False,payment='Unpaid',fee=0,feeSource='https://www.chillsubs.com/magazine/365-tomorrows',feeEvidence='Directory lists no fee; official submission form has no fee displayed',conditionalGenres=['Dark fantasy','Fantasy','Horror','Supernatural'],reprints='No',statusRule='365'),
- research('market-hawthorn-ash','Hawthorn & Ash','https://ironfaeriepublishing.com/hawthorn-ash/','Fantasy|Speculative fiction|Horror','Annual anthology; no science fiction; up to one 500-word story and five drabbles. Deadline is AWST; general publisher guide asks authors to have a social media presence.',minWords=100,maxWords=500,paid=True,payment='AUD $1–$5 per piece (publisher stated range)',fee=0,feeSource='https://www.chillsubs.com/magazine/hawthorn-ash',feeEvidence='Directory lists no fee; publisher states no charge to publish and gives email route; confirm before sending',reprints='No',simultaneous='No',publicationType='Anthology',excludedGenres=['Science fiction'],statusRule='hawthorn'),
+ research('market-hawthorn-ash','Hawthorn & Ash','https://ironfaeriepublishing.com/hawthorn-ash/','Fantasy|Speculative fiction|Horror','Annual anthology; no science fiction; up to one 500-word story and five drabbles. Deadline is AWST; general publisher guide asks authors to have a social media presence.',minWords=100,maxWords=500,paid=True,payment='AUD $1–$5 per piece (publisher stated range)',fee=0,feeSource='https://www.chillsubs.com/magazine/hawthorn-ash',feeEvidence='Directory lists no fee; publisher states no charge to publish and gives email route; confirm before sending',reprints='No',simultaneous='No',publicationType='Anthology',excludedGenres=['Science fiction'],eligibilityNote='Publisher asks for author social media presence; only 100-word drabbles or 500-word stories expressly described in submission cap; confirm intermediate lengths',statusRule='hawthorn'),
  research('market-the-dread-machine','The Dread Machine','https://www.thedreadmachine.com/submit/','Science fiction|Speculative fiction','Dark futuristic fiction; sword-and-sorcery is a hard sell. Original fiction length; reprints have separate terms.',maxWords=4000,reprints='Yes',simultaneous='Yes',eligibilityNote='Dark futuristic or slipstream focus',statusRule='dread'),
  research('market-apep-press','Apep Press','https://apeppress.com/submissions/','Horror','Long fiction only; whimsical dark fantasy excluded. Query with synopsis and first three chapters.',minWords=7500,maxWords=120000,paid=True,payment='$100 advance against royalties',simultaneous='Yes',publicationType='Book publisher'),
  research('market-flame-tree-press','Flame Tree Press','https://www.flametreepress.com/submissions/','Science fiction|Fantasy|Horror|Supernatural','Novel guidelines only; anthology calls are separate.',minWords=70000,maxWords=120000,publicationType='Book publisher'),
@@ -533,12 +542,17 @@ PROFILES += [
  research('market-dark-flash-fiction','Dark Flash Fiction','https://medium.com/dark-flash-fiction/submission-guidelines-for-dark-flash-fiction-46de3c7a4f50','Horror|Thriller|Dark fantasy','Medium publication; 500 words preferred. Payment and fee not stated.',maxWords=500,monitorMode='manual',monitorNote='Medium denied automated access; no independent official submission page verified. Check manually; current status unknown.'),
  research('market-tough','Tough','https://redneckpress.submittable.com/submit','Crime|Mystery','Regular crime short stories; speculative elements only when central to crime. Longer categories separate.',minWords=1500,maxWords=7500,statusRule='no_calls'),
  research('market-a-public-space','A Public Space','https://apublicspace.org/about/resources','Literary fiction','Official resources page lists periodic reading windows; current fiction window not established.',statusRule='aps'),
- research('market-the-fiction-desk','The Fiction Desk','https://www.thefictiondesk.com/submissions/short-story-submission-guidelines.php','All genres','Regular and themed short-story calls; submission fee per story. AI writing or AI grammar correction prohibited.',minWords=1000,maxWords=15000,paid=True,payment='GBP £25 per 1,000 words',fee=5,feeCurrency='GBP',feeRequired=True,monitorMode='fee-excluded',monitorNote='Publisher requires GBP £5 per story. Hidden from listings and matching until fee policy is reviewed.'),
+ research('market-the-fiction-desk','The Fiction Desk','https://www.thefictiondesk.com/submissions/short-story-submission-guidelines.php','All genres','Regular and themed short-story calls; submission fee per story. AI writing or AI grammar correction prohibited.',minWords=1000,maxWords=15000,paid=True,payment='GBP £25 per 1,000 words',fee=5,feeCurrency='GBP',feeRequired=True,monitorMode='fee-excluded',monitorNote='Publisher requires GBP £5 per story. Hidden from listings and matching until fee policy is reviewed.',aiPolicy='AI writing or assistance restricted — check publisher rules'),
  research('market-granta','Granta','https://granta.submittable.com/submit','Literary fiction','Regular full-length prose; limited waivers for low-income authors, not a generally free route.',profileSource='https://granta.com/submissions/',fee=3.50,feeCurrency='GBP',feeRequired=True,monitorMode='fee-excluded',monitorNote='Regular prose fee GBP £3.50; limited low-income waiver program. Hidden from listings and matching.'),
  research('market-the-georgia-review','The Georgia Review','https://thegeorgiareview.submittable.com/submit','Literary fiction','Regular online route charges $3 unless already a subscriber. Free postal route listed separately.',fee=3,feeCurrency='USD',feeRequired=True,monitorMode='fee-excluded',monitorNote='Online processing fee USD $3, except existing subscribers. Separate free postal record remains monitored.'),
- research('profile-georgia-review-postal','The Georgia Review — Postal Fiction','https://thegeorgiareview.submittable.com/submit','Literary fiction','Paper fiction submissions have no publisher fee; postage is the author’s responsibility. No current UGA students or AI-assisted writing. See paper instructions and address.',paid=True,payment='Pays contributors; verify fiction rate',fee=0,feeRequired=False,reprints='No',simultaneous='Yes',statusRule='georgia_postal'),
- research('market-west-branch','West Branch','https://westbranchsubmissions.bucknell.edu/','Literary fiction','Usual Aug 1–Apr 1 reading period; up to 30 prose pages or three flash pieces totaling under 15 pages. No AI-created or AI-developed work.',paid=True,payment='10 US cents per word, max $200',fee=0,feeSource='https://www.pw.org/literary_magazines/west_branch',feeEvidence='Publisher-supplied directory states no fee',reprints='No',simultaneous='Yes',statusRule='west_branch'),
- research('market-the-fabulist','The Fabulist','https://thefabulistwordsart.submittable.com/submit','Fantasy|Speculative fiction','Periodic calls for speculative work; no realist fiction. Check individual call and AI policy.',profileSource='https://fabulistmagazine.com/about/submissions/',paid=True,payment='$100 fiction honorarium (published guidelines)',statusRule='no_calls'),
+ research('profile-georgia-review-postal','The Georgia Review — Postal Fiction','https://thegeorgiareview.submittable.com/submit','Literary fiction','Paper fiction submissions have no publisher fee; postage is the author’s responsibility. No current UGA students or AI-assisted writing. See paper instructions and address.',paid=True,payment='Pays contributors; verify fiction rate',fee=0,feeRequired=False,reprints='No',simultaneous='Yes',statusRule='georgia_postal',aiPolicy='AI writing or assistance restricted — check publisher rules'),
+ research('market-west-branch','West Branch','https://westbranchsubmissions.bucknell.edu/','Literary fiction','Usual Aug 1–Apr 1 reading period; up to 30 prose pages or three flash pieces totaling under 15 pages. No AI-created or AI-developed work.',paid=True,payment='10 US cents per word, max $200',fee=0,feeSource='https://www.pw.org/literary_magazines/west_branch',feeEvidence='Publisher-supplied directory states no fee',reprints='No',simultaneous='Yes',statusRule='west_branch',aiPolicy='AI writing or assistance restricted — check publisher rules'),
+ research('market-the-fabulist','The Fabulist','https://thefabulistwordsart.submittable.com/submit','Fantasy|Speculative fiction','Periodic calls for speculative work; no realist fiction. Check individual call and AI policy.',profileSource='https://fabulistmagazine.com/about/submissions/',paid=True,payment='$100 fiction honorarium (published guidelines)',statusRule='no_calls',aiPolicy='AI writing or assistance restricted — check publisher rules'),
+ research('market-101-words','101 Words','https://101words.org/submit-your-stories/','All genres','Exactly 101 words excluding title. One submission per calendar month; no children’s fiction or erotica. Current general payment not established.',profileDate='2026-12-10',minWords=101,maxWords=101,fee=0,feeRequired=False,reprints='No',simultaneous='Yes',statusRule='words101'),
+ research('market-midsummer-nights','Midsummer Nights','https://ironfaeriepublishing.com/midsummer-nights/','Fantasy|Speculative fiction|Horror','Online Shakespeare-inspired fiction; annual window closes in AWST. Publisher requests author social media presence; verify before submitting.',profileDate='2026-12-10',minWords=750,maxWords=1500,paid=True,payment='AUD $7.50–$15 per story (publisher stated range)',reprints='Yes',simultaneous='No',themeRequired=True,theme='Shakespeare-inspired speculative fiction',themeTags=['shakespeare','shakespearean'],eligibilityNote='Publisher requests author social media presence',statusRule='midsummer'),
+ research('market-flash-point-science-fiction','Flash Point Science Fiction','https://flashpointsf.com/submissions/','Science fiction|Fantasy|Speculative fiction','Published guidelines state extended hiatus beginning November 7, 2026. Check for new reading period.',profileDate='2026-12-10',minWords=100,maxWords=1000,paid=True,payment='2 US cents per word',aiPolicy='AI-generated work prohibited; check exact policy',statusRule='flashpoint'),
+ research('profile-phantom-pulse-contest-2026','The Phantom Pulse — December 2026 Flash Contest','https://www.thephantompulse.com/submissions/','Horror|Science fiction','Contest only, not the general magazine queue. One winner; listed payment applies to winner, not all entrants. Fee not stated. Deadline Pacific Time.',profileDate='2026-12-10',maxWords=1000,paid=None,payment='Winner: 5 US cents per word',reprints='No',simultaneous='No',publicationType='Contest',themeRequired=True,theme='Crowded spacecraft or inhabited alien world; space horror',themeTags=['crowded spaceship','crowded spacecraft','inhabited alien planet','crowded space station','space horror'],aiPolicy='AI-created or AI-developed work prohibited',statusRule='phantom2026'),
+ research('market-100-word-story','100 Word Story','https://100wordstory.org/submit/','All genres','Exact 100 words; regular reading fee $2, limited free submissions for eligible underrepresented writers.',profileDate='2026-12-10',minWords=100,maxWords=100,fee=2,feeCurrency='USD',feeRequired=True,monitorMode='fee-excluded',monitorNote='USD $2 standard fee; eligibility-based waivers are not general fee-free access.'),
 ]
 # Replace the parent market URL only where the reviewed page is explicitly the same scope.
 # New market records retain stable IDs and are checked by the normal engine.
@@ -550,6 +564,27 @@ SOURCES += [(p['name'],p['url'],'|'.join(p['genres'])) for p in profile_markets.
 def researched_status(rule,page):
     t=' '.join(page.lower().replace('’',"'").split())
     closed=bool(re.search(r'(?:fiction|stories|submissions) (?:are )?(?:currently |temporarily )?closed|not (?:currently )?accepting (?:fiction|stories|submissions)|closed to (?:fiction|submissions)',t))
+    if rule=='words101':
+        if closed: return 'review','Possible closure; verify active form'
+        if 'exactly 101 words' in t and 'submit my story' in t: return 'likely','Official regular submission form and exact length published; verify active intake'
+        return 'review','Submission form not confirmed'
+    if rule=='flashpoint':
+        if 'extended hiatus starting november 7, 2026' in t and TODAY>='2026-11-07' and not re.search(r'(?:reopen|re-open|now open)',t): return 'closed','Publisher states extended hiatus'
+        return 'review','Check current flash fiction reading window'
+    if rule=='midsummer':
+        if closed: return 'review','Possible closure; verify current window'
+        if 'centered around the work of shakespeare' in t and 'january 15' in t and 'december 18' in t:
+            md=TODAY[5:]
+            if '01-15'<=md<'12-18': return 'likely','Within announced annual reading window; check AWST and active route'
+            if md=='12-18': return 'likely','Closing day AWST; verify exact cutoff'
+        return 'review','Current annual window not confirmed'
+    if rule=='phantom2026':
+        if 'flash fiction contest 2026' in t and 'december 15th, 2026' in t and 'december 1st, 2026' in t and 'too many people on this ship' in t:
+            if TODAY<'2026-12-01': return 'upcoming','Published contest opening date'
+            if TODAY<'2026-12-15': return 'likely','Published contest window; verify active form and theme'
+            if TODAY=='2026-12-15': return 'likely','Closing day Pacific Time; confirm exact cutoff'
+            return 'closed','Published 2026 contest deadline passed'
+        return 'review','Current contest text not established'
     if rule=='ffo':
         if 'closed for general submissions' in t or 'no open calls for submissions' in t:
             return 'closed','Official submission portal reports no general calls'
@@ -603,7 +638,7 @@ def apply_profiles(existing, page_cache=None):
         r=existing.setdefault(p['id'],dict(id=p['id'],status='review',added=TODAY,creationDateV21=True))
         # Explicit null values prevent a different category's automatic extraction
         # from supplying a fee, limit, or payment to the researched category.
-        for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints','eligibilityNote','excludedGenres','feeSource','feeEvidence','paymentSource','paymentEvidence','conditionalGenres','feeRequired','feeCurrency','monitorMode','monitorNote'):
+        for k in ('minWords','maxWords','paid','payment','fee','simultaneous','reprints','eligibilityNote','excludedGenres','feeSource','feeEvidence','paymentSource','paymentEvidence','conditionalGenres','feeRequired','feeCurrency','monitorMode','monitorNote','themeRequired','theme','themeTags','aiPolicy'):
             r[k]=p.get(k)
         r.update(p)
         r.setdefault('publicationType','Magazine / journal')
@@ -636,6 +671,8 @@ def apply_profiles(existing, page_cache=None):
                 if rule=='georgia_postal' and 'paper submissions do not require a submission fee' not in t.lower():
                     r['fee']=None; r['feeRequired']=None
                 if rule=='ffo' and status=='closed' and 'january 1, 2027' in t.lower() and TODAY<'2027-01-01': r['opens']='2027-01-01'
+                if rule=='midsummer' and status=='likely': r['deadline']=TODAY[:4]+'-12-18'
+                if rule=='phantom2026' and status in ('likely','upcoming'): r.update(opens='2026-12-01',deadline='2026-12-15')
                 if rule=='hawthorn' and status in ('open','likely'): r['deadline']='2026-12-18'
                 if rule=='baffling' and status in ('upcoming','likely'):
                     r.update(opens='2026-12-08',deadline='2026-12-15')
@@ -658,6 +695,7 @@ def main():
             r['creationDateV21']=True
 
     existing={r['id']:r for r in rows}
+    prior_status={r['id']:r.get('status') for r in rows}
     for name,url,genres in SOURCES:
         ident='market-'+re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')
         existing.setdefault(ident,dict(id=ident,name=name,url=url,genres=genres.split('|'),minWords=None,maxWords=None,paid=None,payment=None,fee=None,deadline=None,verified=None,status='review',added=TODAY))
@@ -715,9 +753,11 @@ def main():
             page_cache[r['url']]=e
             for k in r.get('extractedKeys',[]): r[k]=None
             r['status']='review'; r['evidence']=str(e); r['verified']=None; r['sourceHealth']='unavailable'; r['sourceError']=str(e); print(r['name'],str(e))
-        if previous != r.get('status'): r['statusChanged']=TODAY
         print(r['name'],r['status'],r.get('evidence'))
     apply_profiles(existing,page_cache)
+    for ident,r in existing.items():
+        if r.get('status')!=prior_status.get(ident): r['statusChanged']=TODAY
+        if r.get('status')=='open' and prior_status.get(ident)!='open': r['openedRecorded']=TODAY
     tag_source_failures(existing)
     from collections import Counter
     print('Open evidence by source:',dict(Counter(r.get('source','Official guidelines') for r in existing.values() if r.get('status')=='open')))

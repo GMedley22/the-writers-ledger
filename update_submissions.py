@@ -1,11 +1,11 @@
 """Personal fiction market monitor. Unknown is not open. No paid services."""
-import hashlib, email.utils, xml.etree.ElementTree as ET
+import hashlib, email.utils, os, tempfile, xml.etree.ElementTree as ET
 import datetime as dt, json, re, time, urllib.request, urllib.error, urllib.parse, urllib.robotparser
 from html.parser import HTMLParser
 from pathlib import Path
 P=Path(__file__).with_name('submissions.json')
 TODAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
-AGENT='WritersLedgerPersonalMonitor/3.7'
+AGENT='WritersLedgerPersonalMonitor/3.8'
 # Candidate official guideline URLs; availability is evaluated at runtime.
 SOURCES=[
 ('Clarkesworld','https://clarkesworldmagazine.com/submissions/','Science fiction|Fantasy'),
@@ -790,8 +790,35 @@ def apply_profiles(existing, page_cache=None):
             existing[ident].update(status='review',verified=None,evidence='See category-specific profiles; parent is a reference only')
 
 
+def validate_database(rows):
+    if not isinstance(rows,list) or not rows:
+        raise ValueError("Database is empty or not a list")
+    ids=set()
+    for r in rows:
+        if not isinstance(r,dict) or any(not isinstance(r.get(k),str) or not r[k].strip() for k in ('id','name','url')):
+            raise ValueError("Malformed database record")
+        if r['id'] in ids:
+            raise ValueError("Duplicate record ID: "+r['id'])
+        ids.add(r['id'])
+        if r.get('genres') is not None and (not isinstance(r['genres'],list) or not all(isinstance(g,str) for g in r['genres'])):
+            raise ValueError("Invalid genres: "+r['id'])
+
+def write_database(rows):
+    validate_database(rows)
+    fd,path=tempfile.mkstemp(prefix='.ledger-',suffix='.json',dir=P.parent)
+    try:
+        with os.fdopen(fd,'w',encoding='utf-8') as f:
+            json.dump(rows,f,ensure_ascii=False,indent=2,allow_nan=False)
+            f.write('\n')
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(path,P)
+    finally:
+        if os.path.exists(path): os.unlink(path)
+
 def main():
-    rows=json.loads(P.read_text())
+    rows=json.loads(P.read_text(encoding='utf-8'))
+    validate_database(rows)
     # One-time migration: legacy market creation dates were unreliable.
     for r in rows:
         if r.get('kind')!='lead' and not r.get('creationDateV21'):
@@ -868,5 +895,5 @@ def main():
     from collections import Counter
     print('Open evidence by source:',dict(Counter(r.get('source','Official guidelines') for r in existing.values() if r.get('status')=='open')))
     print('Status totals:',dict(Counter(r.get('status') for r in existing.values())))
-    P.write_text(json.dumps(list(existing.values()),ensure_ascii=False,indent=2)+'\n')
+    write_database(list(existing.values()))
 if __name__=='__main__': main()

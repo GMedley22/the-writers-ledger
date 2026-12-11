@@ -3,39 +3,73 @@ on:
   schedule:
     - cron: '23 14 * * *'
   workflow_dispatch:
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - update_submissions.py
+      - submissions.json
+      - .github/workflows/update.yml
 concurrency:
   group: ledger-update
   cancel-in-progress: false
+permissions:
+  contents: read
 jobs:
   update:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 45
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python update_submissions.py
-      - run: |
+      - name: Check engine and refresh (daily or manual)
+        run: |
+          python -m py_compile update_submissions.py
+          if [ "${{ github.event_name }}" != "push" ]; then
+            python update_submissions.py
+          fi
+      - name: Validate database
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          rows = json.loads(Path('submissions.json').read_text(encoding='utf-8'))
+          assert isinstance(rows, list) and rows, "Database must be a nonempty list"
+          assert all(isinstance(r, dict) and all(isinstance(r.get(k), str) and r[k].strip() for k in ('id', 'name', 'url')) for r in rows), "Invalid record"
+          assert len({r['id'] for r in rows}) == len(rows), "Duplicate ID"
+          PY
+      - name: Commit refreshed database
+        run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add submissions.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update submission statuses'
-            git push
+            git push origin main
           fi
+      - name: Stage only public website files
+        run: |
           mkdir -p _site
           cp index.html submissions.json _site/
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - uses: actions/deploy-pages@v4
         id: deployment
-
